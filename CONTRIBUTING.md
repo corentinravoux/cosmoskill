@@ -55,6 +55,7 @@ From the repository root, before opening a pull request:
 ```bash
 python3 tools/assign_keys.py
 python3 tools/sync_blocks.py
+python3 tools/build_coverage.py
 python3 plugin/skills/observational-cosmology/scripts/verify_sources.py plugin/skills/<skill>
 python3 tools/check_keys.py --against <last release tag>
 python3 tools/check_numbers.py --skill <skill> --list

@@ -124,7 +124,7 @@ Answer at the lowest level that answers the question, then stop.
 | L1 | this file only | the headline values, the state of the domain, the list a referee checks, the errors that recur |
 | L2 | one file of `references/` | what this file does not hold: other values, their history, the size of each systematic, methods, releases |
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
-| L4 | the cited paper itself | what L1 to L3 quote; required before a number goes into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
+| L4 | the cited paper itself | what L1 to L3 quote; required before a value is written as checked into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
 Sizes, in thousands of tokens: L1 3k; history-of-measurements 4k; open 6k; methods 11k; primary-anisotropies 7k; results 9k; surveys 5k; systematics 11k; deep/beams-calibration-polarisation 9k; deep/component-separation 6k; deep/damping-tail-light-relics 6k; deep/high-ell-likelihoods 8k; deep/lensing-reconstruction 9k; deep/low-ell-polarisation-tau 8k.
 
@@ -143,8 +143,24 @@ Not swept for newer papers since the snapshot at the top of this file.
   if the script cannot run, or reports that arXiv cannot be reached, do not
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
-  cannot be read, say that L4 was required and not done; never give its
-  content from memory.
+  cannot be read, say that L4 was not done.
+- Whether the skills cite a paper: Grep its arXiv ID in
+  `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage.tsv`
+  before answering from memory. A line gives the paper and the places that
+  cite it, lowest level first: read the one the question needs. A place
+  settles a check at its level, named with its file and key; L4 confirms it.
+- No line: the skills do not cite the paper, which is no evidence about it.
+  Answer as you would without the skills: what you know of the paper,
+  marked `memory, not read`, with how sure you are (50–100 %), and what to
+  read to settle it. If you do not know the paper, say you cannot verify
+  it; a guess is not a verdict. An arXiv ID recalled from memory is often
+  wrong: be less sure of the ID than of the result.
+- A value from memory never goes into a manuscript, a proposal or a
+  referee report as checked: write it there as "to check against <paper>".
+  If the asker wants strict provenance, give no content from memory.
+- When you check claims, give each verdict its source (L1–L3 with the file
+  and key, L4 with the paper and place, or `memory, not read`) and how sure
+  you are.
 - Papers newer than the sweep date above, papers that cite a given paper,
   and papers not on arXiv are outward tasks. Only when the question asks for
   them, follow `references/adapters.md` of the hub `observational-cosmology`.
@@ -171,5 +187,6 @@ name of the reference file without extension:
 `[cosmoskill L<level> · <base, personal, project, or several joined by +> · cosmo-cmb/<file>#<key>]`
 The key is the comment under the heading of the section used; leave `#<key>`
 out if you did not read that heading. At L4, put the paper and the place
-read instead: `arXiv:<id>, <abstract or section>`.
+read instead: `arXiv:<id>, <abstract or section>`. For an answer from
+memory, write `[cosmoskill — not cited by the skills; memory, not read]`.
 <!-- cosmoskill:block:end -->

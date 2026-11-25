@@ -120,7 +120,7 @@ def parse(document: str) -> list[tuple[str, int, str]]:
 def no_route(ident: str, error) -> None:
     print(f"arXiv cannot be reached from this machine ({error}); do not retry. "
           f"Read https://arxiv.org/abs/{ident} with a web tool if you have one; "
-          "otherwise say that L4 was required and not done.", file=sys.stderr)
+          "otherwise say that L4 was not done.", file=sys.stderr)
 
 
 def download(ident: str, refresh: bool) -> tuple[str, str]:

@@ -241,7 +241,7 @@ Claude to update a domain loads it. `python3 tools/refresh_status.py --due 90`
 lists what is due. After editing:
 
 ```bash
-python3 tools/assign_keys.py && python3 tools/sync_blocks.py
+python3 tools/assign_keys.py && python3 tools/sync_blocks.py && python3 tools/build_coverage.py
 python3 plugin/skills/observational-cosmology/scripts/verify_sources.py plugin/skills/cosmo-<domain>
 python3 tools/check_keys.py --against <last release>
 python3 tools/check_numbers.py --skill cosmo-<domain> --list   # must print nothing

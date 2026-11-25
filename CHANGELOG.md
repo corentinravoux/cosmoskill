@@ -5,6 +5,36 @@ statements compared at source) and the plans that set each step are kept
 by the maintainers outside the repository since 2026-11-17; paths under
 `docs/` in the entries below refer to the repository before that move.
 
+## 1.2.0 — unreleased, in testing
+
+Not released until benchmark v6 has run; the manifest `releases/1.2.0.tsv` is
+against `b3898fe` (1.1.0).
+
+- **A paper the skills do not cite is silent, not negative.** Before, when
+  the paper could not be read, the rule "say that L4 was required and not
+  done; never give its content from memory" applied to every question; on a
+  citation check of a manuscript it turned whole answers into "cannot
+  verify", whether or not the model knew the paper. Now the model answers as
+  it would without the skills, marked `memory, not read`, with how sure it
+  is and what to read; if it does not know the paper, it says it cannot
+  verify it. A value from memory still never goes into a manuscript, a
+  proposal or a referee report as checked ("to check against <paper>").
+  Strict provenance (no memory at all) when the asker wants it.
+- **Coverage index.** `observational-cosmology/references/coverage.tsv`,
+  written by `tools/build_coverage.py`: one line per arXiv paper the base
+  skills cite (ID, first author, year, title, up to eight places, lowest
+  level first). The skills Grep an ID there before answering from memory.
+  Test: `tests/test_coverage.py` (current, complete, places exist).
+- **Skill entries settle a check at their level.** "A skill file is never the
+  verification" is replaced: an entry quotes its paper and place, settles a
+  check at L1–L3 with its file and key, and L4 confirms it.
+- **Source and confidence per verdict** when checking claims (L1–L3 with file
+  and key, L4 with paper and place, or `memory, not read`), and a lower
+  confidence for an arXiv ID recalled from memory than for the result.
+- Changed in the fixed block (all skills), the hub's levels section and file
+  list, `fetch_paper.py`'s no-route message and `adapters.md`; test
+  `tests/test_rule_text.py`.
+
 ## Unreleased
 
 - Maintainer files moved out of the repository: plans, specs, agent briefs,

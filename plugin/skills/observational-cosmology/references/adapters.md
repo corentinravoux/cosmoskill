@@ -40,7 +40,7 @@ refuses (see "Refusals"), is skipped.
 | Who cites a paper | Valency `get_citing_papers` | arXiv MCP `citation_graph` | web search | none: say it was not found |
 | What a paper cites | arXiv MCP `citation_graph` | its bibliography, read with `fetch_paper.py` | | |
 | Papers not on arXiv | Valency | web search | | |
-| Read a paper, day-to-day (L4) | `fetch_paper.py` | arXiv MCP `get_paper_latex` or `read_paper` | web tool | "L4 required and not done" |
+| Read a paper, day-to-day (L4) | `fetch_paper.py` | arXiv MCP `get_paper_latex` or `read_paper` | web tool | "L4 not done"; anything from memory marked `memory, not read` |
 | Read a paper, extension mode | arXiv MCP `get_paper_latex_section`, `get_paper_latex` or `read_paper` | `fetch_paper.py` | web tool | the entry goes under "Not verified" |
 | New papers on a topic | arXiv MCP `check_alerts` on the researcher's existing watches for the skill's topics | Valency `filter_by_date_range` or a date-filtered search | | |
 

@@ -9,19 +9,34 @@ sys.path.insert(0, str(ROOT / "tools"))
 import build_coverage  # noqa: E402
 
 SKILLS = ROOT / "plugin" / "skills"
-INDEX = SKILLS / "observational-cosmology" / "references" / "coverage.tsv"
+INDEX = SKILLS / "observational-cosmology" / "references" / "coverage"
 
 
 def rows():
-    lines = INDEX.read_text(encoding="utf-8").splitlines()
-    header = lines[0].split("\t")
-    return header, [dict(zip(header, line.split("\t"))) for line in lines[1:]]
+    header, table = None, []
+    for path in sorted(INDEX.glob("*.tsv")):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        header = lines[0].split("\t")
+        table += [dict(zip(header, line.split("\t"))) for line in lines[1:]]
+    return header, table
 
 
 class CoverageIndexTest(unittest.TestCase):
     def test_current(self):
-        self.assertEqual(INDEX.read_text(encoding="utf-8"), build_coverage.build(),
-                         "coverage.tsv is stale: run python3 tools/build_coverage.py")
+        present = {p.name: p.read_text(encoding="utf-8") for p in INDEX.glob("*.tsv")}
+        self.assertEqual(present, build_coverage.shards(build_coverage.build()),
+                         "the coverage directory is stale: run python3 tools/build_coverage.py")
+
+    def test_files_within_directory_limit(self):
+        for path in INDEX.glob("*.tsv"):
+            self.assertLess(path.stat().st_size, 262144, path.name)
+
+    def test_each_id_in_its_file(self):
+        for path in INDEX.glob("*.tsv"):
+            prefix = path.stem
+            for line in path.read_text(encoding="utf-8").splitlines()[1:]:
+                ident = line.split("\t", 1)[0]
+                self.assertTrue(("/" in ident) if prefix == "old" else ident.startswith(prefix), (path.name, ident))
 
     def test_columns_and_one_line_per_id(self):
         header, table = rows()

@@ -20,10 +20,11 @@ against `b3898fe` (1.1.0).
   verify it. A value from memory still never goes into a manuscript, a
   proposal or a referee report as checked ("to check against <paper>").
   Strict provenance (no memory at all) when the asker wants it.
-- **Coverage index.** `observational-cosmology/references/coverage.tsv`,
+- **Coverage index.** `observational-cosmology/references/coverage/`,
   written by `tools/build_coverage.py`: one line per arXiv paper the base
   skills cite (ID, first author, year, title, up to eight places, lowest
-  level first). The skills Grep an ID there before answering from memory.
+  level first), in files by ID prefix, each under the directory's 256 KiB
+  limit. The skills Grep an ID there before answering from memory.
   Test: `tests/test_coverage.py` (current, complete, places exist).
 - **Skill entries settle a check at their level.** "A skill file is never the
   verification" is replaced: an entry quotes its paper and place, settles a
@@ -31,8 +32,12 @@ against `b3898fe` (1.1.0).
 - **Source and confidence per verdict** when checking claims (L1–L3 with file
   and key, L4 with paper and place, or `memory, not read`), and a lower
   confidence for an arXiv ID recalled from memory than for the result.
-- Changed in the fixed block (all skills), the hub's levels section and file
-  list, `fetch_paper.py`'s no-route message and `adapters.md`; test
+- **The hub triggers on citation checks.** Its description now names
+  "checking whether cited cosmology papers (arXiv IDs) support what a text
+  says of them": in the first pilot, the calls that never loaded a skill
+  answered like the bare model and accepted decoy arXiv IDs.
+- Changed in the fixed block (all skills), the hub's description, levels
+  section and file list, `fetch_paper.py`'s no-route message and `adapters.md`; test
   `tests/test_rule_text.py`.
 
 ## Unreleased

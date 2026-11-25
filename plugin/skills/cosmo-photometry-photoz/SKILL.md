@@ -136,8 +136,8 @@ Not swept for newer papers since the snapshot at the top of this file.
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
   cannot be read, say that L4 was not done.
-- Whether the skills cite a paper: Grep its arXiv ID in
-  `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage.tsv`
+- Whether the skills cite a paper: Grep its arXiv ID in the directory
+  `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage/`
   before answering from memory. A line gives the paper and the places that
   cite it, lowest level first: read the one the question needs. A place
   settles a check at its level, named with its file and key; L4 confirms it.

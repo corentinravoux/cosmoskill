@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Write the hub's coverage index: every arXiv paper the base skills cite, and where.
 
-    python3 tools/build_coverage.py           # write plugin/skills/observational-cosmology/references/coverage.tsv
-    python3 tools/build_coverage.py --check   # exit 1 if the file is stale
+    python3 tools/build_coverage.py           # write plugin/skills/observational-cosmology/references/coverage/
+    python3 tools/build_coverage.py --check   # exit 1 if a file is stale, missing or left over
 
 One line per arXiv ID, with the columns
 `id`, `first_author`, `year`, `title` (from the first `sources.tsv` that lists the paper, empty if none does)
@@ -13,8 +13,12 @@ level first (L1 `skill`, L2 `references/`, L3 `deep/`), at most MAX_PLACES of th
 per skill (`+12 more: cosmo-cmb 9, cosmo-weak-lensing 3`), so a Grep hit stays one short line. A
 paper listed in a `sources.tsv` but cited in no text gets `<skill>/sources` in its places.
 
-The skills tell the model to Grep an ID in this file before answering about a paper: a line means
-the skills cite it, and where to read; no line means they do not, so the skills have nothing to add.
+The index is split into `coverage/<prefix>.tsv` files, each with the header line, because
+Anthropic's directory refuses files of 256 KiB or more: `old` holds the old-style IDs
+(`astro-ph/0110414`); a new-style ID goes by its first two digits (the year), and a file that would
+pass SHARD_BYTES is split again by one more character of the ID (`2501`, `2502`, ...). The skills tell
+the model to Grep an ID in the directory before answering about a paper: a line means the skills
+cite it, and where to read; no line means they do not, so the skills have nothing to add.
 Personal and project layers are not indexed (they are read with `layers.py`). Standard library only.
 """
 
@@ -29,7 +33,8 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from layout import SKILLS  # noqa: E402
 
-OUT = ROOT / SKILLS / "observational-cosmology" / "references" / "coverage.tsv"
+OUT = ROOT / SKILLS / "observational-cosmology" / "references" / "coverage"
+SHARD_BYTES = 192 * 1024
 COLUMNS = ["id", "first_author", "year", "title", "places"]
 NEW_ID = r"\d{4}\.\d{4,5}"
 OLD_ID = r"[a-z][a-z\-]*(?:\.[A-Z]{2})?/\d{7}"
@@ -115,27 +120,53 @@ def build(root: Path = ROOT) -> str:
         for ident in rows:
             if ident not in cites:
                 places.setdefault(ident, []).append(f"{skill.name}/sources")
-    out = ["\t".join(COLUMNS)]
+    lines = {}
     for ident in sorted(places):
         row = meta.get(ident, {})
-        out.append("\t".join([ident, clean(row.get("first_author", "")), clean(row.get("year", "")),
-                              clean(row.get("title", "")), places_field(places[ident])]))
-    return "\n".join(out) + "\n"
+        lines[ident] = "\t".join([ident, clean(row.get("first_author", "")), clean(row.get("year", "")),
+                                  clean(row.get("title", "")), places_field(places[ident])])
+    return lines
+
+
+def shards(lines: dict[str, str]) -> dict[str, str]:
+    """{file name: text} for the coverage directory, every file under SHARD_BYTES."""
+    header = "\t".join(COLUMNS)
+    old = [i for i in lines if "/" in i]
+    out = {"old.tsv": old} if old else {}
+    pending = [(2, [i for i in lines if "/" not in i])]
+    while pending:
+        width, ids = pending.pop()
+        groups: dict[str, list[str]] = {}
+        for ident in ids:
+            groups.setdefault(ident[:width], []).append(ident)
+        for prefix, members in groups.items():
+            size = sum(len(lines[i]) + 1 for i in members)
+            if size >= SHARD_BYTES and width < 9:
+                pending.append((width + 1, members))
+            else:
+                out[f"{prefix}.tsv"] = members
+    return {name: "\n".join([header] + [lines[i] for i in sorted(ids)]) + "\n" for name, ids in sorted(out.items())}
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--check", action="store_true", help="exit 1 if coverage.tsv is stale")
+    parser.add_argument("--check", action="store_true", help="exit 1 if the coverage directory is stale")
     args = parser.parse_args()
-    text = build()
+    files = shards(build())
+    present = {p.name: p.read_text(encoding="utf-8") for p in OUT.glob("*.tsv")} if OUT.is_dir() else {}
     if args.check:
-        current = OUT.read_text(encoding="utf-8") if OUT.is_file() else ""
-        if current != text:
-            print(f"{OUT.relative_to(ROOT)} is stale: run python3 tools/build_coverage.py", file=sys.stderr)
+        if present != files:
+            print(f"{OUT.relative_to(ROOT)}/ is stale: run python3 tools/build_coverage.py", file=sys.stderr)
             return 1
         return 0
-    OUT.write_text(text, encoding="utf-8")
-    print(f"{OUT.relative_to(ROOT)}: {text.count(chr(10)) - 1} papers")
+    OUT.mkdir(parents=True, exist_ok=True)
+    for name in set(present) - set(files):
+        (OUT / name).unlink()
+    for name, text in files.items():
+        if present.get(name) != text:
+            (OUT / name).write_text(text, encoding="utf-8")
+    papers = sum(text.count("\n") - 1 for text in files.values())
+    print(f"{OUT.relative_to(ROOT)}/: {papers} papers in {len(files)} files")
     return 0
 
 

@@ -1,6 +1,6 @@
 ---
 name: observational-cosmology
-description: Use when reviewing, planning, or fact-checking observational-cosmology content that spans several probes or whose probe is not yet clear — a manuscript chapter, a proposal, a tensions overview — and for notation and unit conventions, cross-probe field state, to find which cosmo-* skill covers a topic, or to update the cosmo-* skills from the recent literature, and when asked which tools or adapters cosmoskill can use (its status).
+description: Use when reviewing, planning, or fact-checking observational-cosmology content that spans several probes or whose probe is not yet clear — a manuscript chapter, a proposal, a tensions overview — when checking whether cited cosmology papers (arXiv IDs) support what a text says of them (values, data sets, conclusions, which paper said it), and for notation and unit conventions, cross-probe field state, to find which cosmo-* skill covers a topic, or to update the cosmo-* skills from the recent literature, and when asked which tools or adapters cosmoskill can use (its status).
 ---
 
 # Observational cosmology working knowledge
@@ -80,9 +80,9 @@ logs are kept by the maintainers outside the package.
 - `references/adapters.md`: tools beyond the skills, when they are among
   your tools: what to use when a question asks for newer papers, for the
   papers that cite a paper or for papers not on arXiv, and the status check.
-- `references/coverage.tsv`: every arXiv paper the skills cite, one line
-  each (ID, first author, year, title, the places that cite it). Grep an ID
-  in it; never read it whole.
+- `references/coverage/`: every arXiv paper the skills cite, one line each
+  (ID, first author, year, title, the places that cite it), in files by ID
+  prefix. Grep an ID in the directory; never read a file whole.
 
 In the lines below, `${CLAUDE_SKILL_DIR}` is the folder of this file; if it
 reaches you unexpanded, write that folder's path in its place.
@@ -132,7 +132,8 @@ can answer, and go deeper only when it cannot.
   <paper>". A skill entry quotes its paper and place: it settles a check at
   its level (L1–L3), named with its file and key, and L4 confirms it.
 - **Coverage.** Whether the skills cite a paper: Grep its arXiv ID in
-  `references/coverage.tsv` of this skill before answering from memory. A
+  the directory `references/coverage/` of this skill before answering from
+  memory. A
   line gives the paper and the places that cite it, lowest level first.
 - **Missing is silent.** No line means the skills do not cite the paper,
   which is no evidence about it. Answer as you would without the skills:
@@ -209,8 +210,8 @@ Not swept for newer papers since the snapshot of the suite.
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
   cannot be read, say that L4 was not done.
-- Whether the skills cite a paper: Grep its arXiv ID in
-  `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage.tsv`
+- Whether the skills cite a paper: Grep its arXiv ID in the directory
+  `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage/`
   before answering from memory. A line gives the paper and the places that
   cite it, lowest level first: read the one the question needs. A place
   settles a check at its level, named with its file and key; L4 confirms it.

@@ -16,7 +16,7 @@ def flat(path: Path) -> str:
 
 class RuleTextTest(unittest.TestCase):
     def check_rules(self, text: str) -> None:
-        self.assertIn("coverage.tsv", text)
+        self.assertIn("references/coverage/", text)
         self.assertIn("before answering from memory", text)
         self.assertIn("no evidence about it", text)
         self.assertIn("`memory, not read`", text)
@@ -31,6 +31,10 @@ class RuleTextTest(unittest.TestCase):
         self.assertIn("When you check claims, give each verdict its source", text)
         self.assertIn("[cosmoskill — not cited by the skills; memory, not read]", text)
         self.assertIn("written as checked into a manuscript", text)
+
+    def test_hub_description_triggers_on_citation_checks(self):
+        head = HUB.read_text(encoding="utf-8").split("\n---", 1)[0]
+        self.assertIn("when checking whether cited cosmology papers (arXiv IDs) support what a text says of them", head)
 
     def test_hub(self):
         text = flat(HUB)

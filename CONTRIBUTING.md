@@ -62,6 +62,10 @@ python3 tools/check_numbers.py --skill <skill> --list
 python3 -m unittest discover -s tests
 ```
 
+The paper index also carries the arXiv metadata of every astro-ph.CO paper. Before a release,
+refresh it with `python3 tools/harvest_arxiv.py --from <date of the last harvest>` (a full
+harvest, without `--from`, takes about an hour), then run `tools/build_coverage.py` again.
+
 `check_numbers.py --list` must print nothing; the test suite requires zero
 statements without paper and place in every skill.
 

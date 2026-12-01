@@ -126,7 +126,7 @@ Answer at the lowest level that answers the question, then stop.
 | L3 | one dossier of `deep/` | how a result is obtained and how to choose a method |
 | L4 | the cited paper itself | what L1 to L3 quote; required before a value is written as checked into a manuscript, a proposal or a referee report, and when two statements of the skills disagree |
 
-Sizes, in thousands of tokens: L1 3k; history-of-measurements 4k; open 6k; methods 11k; primary-anisotropies 7k; results 9k; surveys 5k; systematics 11k; deep/beams-calibration-polarisation 9k; deep/component-separation 6k; deep/damping-tail-light-relics 6k; deep/high-ell-likelihoods 8k; deep/lensing-reconstruction 9k; deep/low-ell-polarisation-tau 8k.
+Sizes, in thousands of tokens: L1 4k; history-of-measurements 4k; open 6k; methods 11k; primary-anisotropies 7k; results 9k; surveys 5k; systematics 11k; deep/beams-calibration-polarisation 9k; deep/component-separation 6k; deep/damping-tail-light-relics 6k; deep/high-ell-likelihoods 8k; deep/lensing-reconstruction 9k; deep/low-ell-polarisation-tau 8k.
 
 Not swept for newer papers since the snapshot at the top of this file.
 
@@ -144,13 +144,19 @@ Not swept for newer papers since the snapshot at the top of this file.
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
   cannot be read, say that L4 was not done.
-- Whether the skills cite a paper: Grep its arXiv ID in the directory
+- Look up a paper: Grep its arXiv ID in the directory
   `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage/`
-  before answering from memory. A line gives the paper and the places that
-  cite it, lowest level first: read the one the question needs. A place
-  settles a check at its level, named with its file and key; L4 confirms it.
-- No line: the skills do not cite the paper, which is no evidence about it.
-  Answer as you would without the skills: what you know of the paper,
+  before answering from memory. A line gives the paper (ID, first author,
+  year, title), then the places of the skills that cite it, lowest level
+  first: read the one the question needs. A place settles a check at its
+  level, named with its file and key; L4 confirms it.
+- Check the ID against its line: if the title, first author or year show
+  that the ID is not the paper the text describes, the citation is wrong,
+  whatever you recall of the result. The line tells which paper an ID is,
+  not what the paper found.
+- A line without places, or no line: the skills do not cite the paper,
+  which is no evidence about it (the index holds the papers the skills cite
+  and every astro-ph.CO paper). Answer as you would without the skills: what you know of the paper,
   marked `memory, not read`, with how sure you are (50–100 %), and what to
   read to settle it. If you do not know the paper, say you cannot verify
   it; a guess is not a verdict. An arXiv ID recalled from memory is often

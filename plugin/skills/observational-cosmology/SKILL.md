@@ -80,9 +80,10 @@ logs are kept by the maintainers outside the package.
 - `references/adapters.md`: tools beyond the skills, when they are among
   your tools: what to use when a question asks for newer papers, for the
   papers that cite a paper or for papers not on arXiv, and the status check.
-- `references/coverage/`: every arXiv paper the skills cite, one line each
-  (ID, first author, year, title, the places that cite it), in files by ID
-  prefix. Grep an ID in the directory; never read a file whole.
+- `references/coverage/`: every arXiv paper the skills cite and every
+  astro-ph.CO paper, one line each (ID, first author, year, title, the
+  places that cite it, empty if none), in files by year. Grep an ID in the
+  directory; never read a file whole.
 
 In the lines below, `${CLAUDE_SKILL_DIR}` is the folder of this file; if it
 reaches you unexpanded, write that folder's path in its place.
@@ -131,13 +132,18 @@ can answer, and go deeper only when it cannot.
   done; a value from memory goes into those texts only as "to check against
   <paper>". A skill entry quotes its paper and place: it settles a check at
   its level (L1–L3), named with its file and key, and L4 confirms it.
-- **Coverage.** Whether the skills cite a paper: Grep its arXiv ID in
-  the directory `references/coverage/` of this skill before answering from
-  memory. A
-  line gives the paper and the places that cite it, lowest level first.
-- **Missing is silent.** No line means the skills do not cite the paper,
-  which is no evidence about it. Answer as you would without the skills:
-  what you know of the paper, marked `memory, not read`, with how sure you
+- **Look up.** Grep a paper's arXiv ID in the directory
+  `references/coverage/` of this skill before answering from memory. A line
+  gives the paper (ID, first author, year, title), then the places of the
+  skills that cite it, lowest level first.
+- **Check the ID.** If the line's title, first author or year show that the
+  ID is not the paper the text describes, the citation is wrong, whatever
+  you recall of the result. The line tells which paper an ID is, not what
+  the paper found.
+- **Missing is silent.** A line without places, or no line, means the
+  skills do not cite the paper, which is no evidence about it (the index
+  holds the papers the skills cite and every astro-ph.CO paper). Answer as
+  you would without the skills: what you know of the paper, marked `memory, not read`, with how sure you
   are as a percentage, and what to read to settle it. If you do not know the
   paper, say you cannot verify it; a guess is not a verdict. An arXiv ID
   recalled from memory is often wrong: be less sure of the ID than of the
@@ -210,13 +216,19 @@ Not swept for newer papers since the snapshot of the suite.
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
   cannot be read, say that L4 was not done.
-- Whether the skills cite a paper: Grep its arXiv ID in the directory
+- Look up a paper: Grep its arXiv ID in the directory
   `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage/`
-  before answering from memory. A line gives the paper and the places that
-  cite it, lowest level first: read the one the question needs. A place
-  settles a check at its level, named with its file and key; L4 confirms it.
-- No line: the skills do not cite the paper, which is no evidence about it.
-  Answer as you would without the skills: what you know of the paper,
+  before answering from memory. A line gives the paper (ID, first author,
+  year, title), then the places of the skills that cite it, lowest level
+  first: read the one the question needs. A place settles a check at its
+  level, named with its file and key; L4 confirms it.
+- Check the ID against its line: if the title, first author or year show
+  that the ID is not the paper the text describes, the citation is wrong,
+  whatever you recall of the result. The line tells which paper an ID is,
+  not what the paper found.
+- A line without places, or no line: the skills do not cite the paper,
+  which is no evidence about it (the index holds the papers the skills cite
+  and every astro-ph.CO paper). Answer as you would without the skills: what you know of the paper,
   marked `memory, not read`, with how sure you are (50–100 %), and what to
   read to settle it. If you do not know the paper, say you cannot verify
   it; a guess is not a verdict. An arXiv ID recalled from memory is often

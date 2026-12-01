@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Write the hub's coverage index: every arXiv paper the base skills cite, and where.
+"""Write the hub's paper index: every arXiv paper the base skills cite, and where, plus the
+arXiv metadata of every astro-ph.CO paper (1.3), so an ID can be checked against its paper.
 
     python3 tools/build_coverage.py           # write plugin/skills/observational-cosmology/references/coverage/
     python3 tools/build_coverage.py --check   # exit 1 if a file is stale, missing or left over
@@ -13,18 +14,25 @@ level first (L1 `skill`, L2 `references/`, L3 `deep/`), at most MAX_PLACES of th
 per skill (`+12 more: cosmo-cmb 9, cosmo-weak-lensing 3`), so a Grep hit stays one short line. A
 paper listed in a `sources.tsv` but cited in no text gets `<skill>/sources` in its places.
 
-The index is split into `coverage/<prefix>.tsv` files, each with the header line, because
-Anthropic's directory refuses files of 256 KiB or more: `old` holds the old-style IDs
-(`astro-ph/0110414`); a new-style ID goes by its first two digits (the year), and a file that would
-pass SHARD_BYTES is split again by one more character of the ID (`2501`, `2502`, ...). The skills tell
-the model to Grep an ID in the directory before answering about a paper: a line means the skills
-cite it, and where to read; no line means they do not, so the skills have nothing to add.
+Every paper of the arXiv metadata tables `tools/data/arxiv-*.tsv.gz` (CC0, written by
+`tools/harvest_arxiv.py`) gets a line too, with empty places when the skills do not cite it; the
+tables also fill the author, year and title of a cited paper that no `sources.tsv` describes.
+
+The index is split into `coverage/<prefix>-<n>.tsv` files, each with the header line, because
+Anthropic's directory refuses files of 256 KiB or more and holds at most 512 files: `old` holds the
+old-style IDs (`astro-ph/0110414`); a new-style ID goes by its first two digits (the year), and a
+year that would pass SHARD_BYTES is cut, in ID order, into the fewest parts of equal line count that
+fit. The skills tell the model to Grep an ID in the directory before answering about a paper: a
+line with places means the skills cite it, and where to read; a line without places gives the
+paper (first author, year, title) and nothing more; no line means the index does not know it.
 Personal and project layers are not indexed (they are read with `layers.py`). Standard library only.
 """
 
 from __future__ import annotations
 
 import argparse
+import gzip
+import math
 import re
 import sys
 from pathlib import Path
@@ -34,7 +42,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from layout import SKILLS  # noqa: E402
 
 OUT = ROOT / SKILLS / "observational-cosmology" / "references" / "coverage"
-SHARD_BYTES = 192 * 1024
+SHARD_BYTES = 224 * 1024
+METADATA = ROOT / "tools" / "data"
 COLUMNS = ["id", "first_author", "year", "title", "places"]
 NEW_ID = r"\d{4}\.\d{4,5}"
 OLD_ID = r"[a-z][a-z\-]*(?:\.[A-Z]{2})?/\d{7}"
@@ -106,7 +115,18 @@ def places_field(where: list[str]) -> str:
     return field
 
 
-def build(root: Path = ROOT) -> str:
+def arxiv_tables(folder: Path = METADATA) -> dict[str, list[str]]:
+    """{arXiv id: [id, first_author, year, title]} from the harvested metadata tables."""
+    rows: dict[str, list[str]] = {}
+    for path in sorted(folder.glob("arxiv-*.tsv.gz")):
+        for line in gzip.decompress(path.read_bytes()).decode("utf-8").splitlines()[1:]:
+            cols = line.split("\t")
+            if len(cols) == 4 and ID_RE.match(cols[0]):
+                rows.setdefault(cols[0], cols)
+    return rows
+
+
+def build(root: Path = ROOT, metadata: dict[str, list[str]] | None = None) -> dict[str, str]:
     skills = sorted(p for p in (root / SKILLS).iterdir() if (p / "SKILL.md").is_file())
     meta: dict[str, dict[str, str]] = {}
     places: dict[str, list[str]] = {}
@@ -120,31 +140,34 @@ def build(root: Path = ROOT) -> str:
         for ident in rows:
             if ident not in cites:
                 places.setdefault(ident, []).append(f"{skill.name}/sources")
+    arxiv = arxiv_tables() if metadata is None else metadata
     lines = {}
-    for ident in sorted(places):
+    for ident in sorted(set(places) | set(arxiv)):
         row = meta.get(ident, {})
-        lines[ident] = "\t".join([ident, clean(row.get("first_author", "")), clean(row.get("year", "")),
-                                  clean(row.get("title", "")), places_field(places[ident])])
+        _, author, year, title = arxiv.get(ident, ["", "", "", ""])
+        lines[ident] = "\t".join([ident, clean(row.get("first_author") or author), clean(row.get("year") or year),
+                                  clean(row.get("title") or title), places_field(places.get(ident, []))])
     return lines
 
 
 def shards(lines: dict[str, str]) -> dict[str, str]:
     """{file name: text} for the coverage directory, every file under SHARD_BYTES."""
     header = "\t".join(COLUMNS)
-    old = [i for i in lines if "/" in i]
-    out = {"old.tsv": old} if old else {}
-    pending = [(2, [i for i in lines if "/" not in i])]
-    while pending:
-        width, ids = pending.pop()
-        groups: dict[str, list[str]] = {}
-        for ident in ids:
-            groups.setdefault(ident[:width], []).append(ident)
-        for prefix, members in groups.items():
-            size = sum(len(lines[i]) + 1 for i in members)
-            if size >= SHARD_BYTES and width < 9:
-                pending.append((width + 1, members))
-            else:
-                out[f"{prefix}.tsv"] = members
+    groups: dict[str, list[str]] = {}
+    for ident in sorted(lines):
+        groups.setdefault("old" if "/" in ident else ident[:2], []).append(ident)
+    out = {}
+    for prefix, members in groups.items():
+        size = len(header) + 1 + sum(len(lines[i].encode("utf-8")) + 1 for i in members)
+        parts = math.ceil(size / SHARD_BYTES)
+        while True:
+            step = math.ceil(len(members) / parts)
+            cut = [members[k:k + step] for k in range(0, len(members), step)]
+            if all(len(header) + 1 + sum(len(lines[i].encode("utf-8")) + 1 for i in c) < SHARD_BYTES for c in cut):
+                break
+            parts += 1
+        for n, chunk in enumerate(cut, 1):
+            out[f"{prefix}-{n}.tsv"] = chunk
     return {name: "\n".join([header] + [lines[i] for i in sorted(ids)]) + "\n" for name, ids in sorted(out.items())}
 
 

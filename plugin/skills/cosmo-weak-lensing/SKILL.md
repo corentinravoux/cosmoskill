@@ -108,13 +108,19 @@ Not swept for newer papers since the snapshot at the top of this file.
   run it again: read `https://arxiv.org/abs/<id>` or
   `https://arxiv.org/html/<id>` with a web tool if you have one. If the paper
   cannot be read, say that L4 was not done.
-- Whether the skills cite a paper: Grep its arXiv ID in the directory
+- Look up a paper: Grep its arXiv ID in the directory
   `"${CLAUDE_SKILL_DIR}"/../*observational-cosmology/references/coverage/`
-  before answering from memory. A line gives the paper and the places that
-  cite it, lowest level first: read the one the question needs. A place
-  settles a check at its level, named with its file and key; L4 confirms it.
-- No line: the skills do not cite the paper, which is no evidence about it.
-  Answer as you would without the skills: what you know of the paper,
+  before answering from memory. A line gives the paper (ID, first author,
+  year, title), then the places of the skills that cite it, lowest level
+  first: read the one the question needs. A place settles a check at its
+  level, named with its file and key; L4 confirms it.
+- Check the ID against its line: if the title, first author or year show
+  that the ID is not the paper the text describes, the citation is wrong,
+  whatever you recall of the result. The line tells which paper an ID is,
+  not what the paper found.
+- A line without places, or no line: the skills do not cite the paper,
+  which is no evidence about it (the index holds the papers the skills cite
+  and every astro-ph.CO paper). Answer as you would without the skills: what you know of the paper,
   marked `memory, not read`, with how sure you are (50–100 %), and what to
   read to settle it. If you do not know the paper, say you cannot verify
   it; a guess is not a verdict. An arXiv ID recalled from memory is often

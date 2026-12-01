@@ -5,6 +5,24 @@ statements compared at source) and the plans that set each step are kept
 by the maintainers outside the repository since 2026-11-17; paths under
 `docs/` in the entries below refer to the repository before that move.
 
+## 1.3.0 — unreleased, in testing
+
+Not released until benchmark v6 has run. It includes 1.2.0, which was never released on its own.
+
+- **Paper index: every astro-ph.CO paper.** `observational-cosmology/references/coverage/`
+  now also holds the arXiv metadata (CC0) of every paper whose primary category is
+  astro-ph.CO: ID, first author, year and title, with empty places when the skills do not
+  cite it. `tools/harvest_arxiv.py` harvests the metadata over OAI-PMH into
+  `tools/data/arxiv-astro-ph.CO.tsv.gz` (not shipped). `tools/build_coverage.py` merges it in,
+  and now cuts each year into the fewest files that stay under the directory's 256 KiB limit,
+  so the plugin stays under its 512 files.
+- **Check the ID.** New rule in the hub and in every fixed block: if the index line's title,
+  first author or year show that a cited ID is not the paper the text describes, the
+  citation is wrong, whatever the model recalls of the result. The line tells which paper an
+  ID is, not what the paper found. Pilot P5 (mock index on v5 K0 items, 2026-12-01): Opus
+  without skills went from 0.36 to 0.81 right on attribution claims.
+- Tests: index rows from the metadata tables, packing within the limits, rule text.
+
 ## 1.2.0 — unreleased, in testing
 
 Not released until benchmark v6 has run; the manifest `releases/1.2.0.tsv` is

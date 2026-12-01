@@ -1,4 +1,4 @@
-"""The answering rules of 1.2: look up first, a missing paper is silent, memory is marked, no blanket stop."""
+"""The answering rules of 1.2 and 1.3: look up first, a missing paper is silent, memory is marked, no blanket stop."""
 
 import unittest
 from pathlib import Path
@@ -24,6 +24,11 @@ class RuleTextTest(unittest.TestCase):
         self.assertIn("be less sure of the ID than of the result", text)
         self.assertIn("strict provenance", text)
         self.assertIn('"to check against', text)
+        # 1.3: the index identifies papers; a mismatch between ID and paper is a wrong citation
+        self.assertIn("first author, year, title", text)
+        self.assertIn("the citation is wrong", text)
+        self.assertIn("not what the paper found", text)
+        self.assertIn("every astro-ph.CO paper", text)
 
     def test_template(self):
         text = flat(TEMPLATE)
@@ -40,6 +45,7 @@ class RuleTextTest(unittest.TestCase):
         text = flat(HUB)
         self.check_rules(text)
         self.assertIn("**Missing is silent.**", text)
+        self.assertIn("**Check the ID.**", text)
         self.assertIn("**Checking claims.**", text)
 
     def test_old_stop_gone_everywhere(self):

@@ -1,0 +1,1104 @@
+id	first_author	year	title	places
+2301.00347	Wang	2023	JWST high redshift galaxy observations have a strong tension with Planck CMB measurements	
+2301.00373	Kakiichi	2023	Photometric IGM tomography with Subaru/HSC: the large-scale structure of Ly$α$ emitters and IGM transmission in the COSMOS field at $z\sim5$	
+2301.00490	Escamilla-Rivera	2023	$H_0$ Tension on the Light of Supermassive Black Hole Shadows Data	
+2301.00599	Riotto	2023	The Primordial Black Hole Formation from Single-Field Inflation is Not Ruled Out	
+2301.00640	Calderón	2023	Joint reconstructions of growth and expansion histories from stage-IV surveys with minimal assumptions. II. Modified gravity and massive neutrinos	
+2301.01024	Perivolaropoulos	2023	On the homogeneity of SnIa absolute magnitude in the Pantheon+ sample	
+2301.01305	Sorce	2024	Distortions of the Hubble diagram: Line-of-sight signatures of local galaxy clusters	
+2301.01354	Lu	2023	Cosmological constraints from HSC survey first-year data using deep learning	cosmo-machine-learning/skill#what-an-expert-holds-in-mind; cosmo-beyond-two-point/references/physics-and-methods#statistics; cosmo-beyond-two-point/references/surveys-and-data#lensing-data-sets-used-for-higher-order; cosmo-machine-learning/references/open-questions#how-much-does-a-network-add-beyond-physical; cosmo-machine-learning/references/open-questions#misconceptions-and-stale-claims; cosmo-machine-learning/references/physics-and-methods#neural-compression-and-field-level-networks; cosmo-machine-learning/references/results#neural-summaries-and-field-level-networks; cosmo-machine-learning/references/results#history-of-the-key-numbers; +1 more: cosmo-machine-learning 1
+2301.01365	Dolgov	2023	James Webb Space Telescope: data, problems, and resolution	
+2301.01489	Omiya	2023	Measuring the maximally allowed polarization states of the isotropic stochastic gravitational wave background with the ground-based detectors	
+2301.01503	Bouchè	2023	Addressing Cosmological Tensions by Non-Local Gravity	
+2301.01983	Fujino	2023	Characterization of a half-wave plate for cosmic microwave background circular polarization measurement with POLARBEAR	
+2301.02186	Pandey	2023	Inferring the impact of feedback on the matter distribution using the Sunyaev Zel'dovich effect: Insights from CAMELS simulations and ACT+DES data	
+2301.02253	Vallés-Pérez	2023	On the choice of the most suitable indicator for the assembly state of dark matter haloes through cosmic time	
+2301.02289	D.	2024	Cosmological Fisher forecasts for next-generation spectroscopic surveys	
+2301.02349	Fakhry	2023	Compact Binary Merger Rate in Dark-Matter Spikes	
+2301.02352	Xie	2023	Pinning down the primordial black hole formation mechanism with gamma-rays and gravitational waves	
+2301.02406	Jolicoeur	2023	Constraining primordial non-Gaussianity by combining next-generation galaxy and 21 cm intensity mapping surveys	
+2301.02414	Yan	2024	Stochastic gravitational wave background from the collisions of dark matter halos	
+2301.02540	Jiang	2023	Cross-Correlation Forecast of CSST Spectroscopic Galaxy and MeerKAT Neutral Hydrogen Intensity Mapping Surveys	
+2301.02655	Natwariya	2023	21 cm Line Astronomy and Constraining New Physics	
+2301.02656	Shajib	2023	TDCOSMO. XII. Improved Hubble constant measurement from lensing time delays using spatially resolved stellar kinematics of the lens galaxy	
+2301.02684	Pellissier	2023	Rhapsody-C simulations -- Anisotropic thermal conduction, black hole physics, and the robustness of massive galaxy cluster scaling relations	
+2301.02710	Muru	2023	Using photometric redshift data to improve the detection of galactic filaments with the Bisous model	
+2301.02719	Wilde	2023	SDSS DR17: The Cosmic Slime Value Added Catalog	
+2301.02913	Sahlu	2025	Observational constraints of diffusive dark-fluid cosmology	
+2301.02970	Ruan	2023	An emulator-based halo model in modified gravity -- I. The halo concentration-mass relation and density profile	
+2301.02986	Zhang	2024	Forklens: Accurate weak-lensing shear measurement with deep learning	
+2301.02997	Tonghua	2023	What are recent observations telling us in light of improved tests of distance duality relation?	
+2301.03065	Ghosh	2023	Probing Cosmology beyond $Λ$CDM using the SKA	
+2301.03274	Astier	2023	Correction of the brighter-fatter effect on the CCDs of Hyper Suprime-Cam	cosmo-data-pipelines/deep/image-detrending#step-3-brighter-fatter-from-flat-field; cosmo-data-pipelines/deep/image-detrending#brighter-fatter-method; cosmo-data-pipelines/deep/image-detrending#numbers; cosmo-data-pipelines/deep/image-detrending#what-goes-wrong; cosmo-data-pipelines/deep/image-detrending#reading-list; cosmo-data-pipelines/deep/image-detrending#not-verified
+2301.03298	Bevins	2023	Joint analysis constraints on the physics of the first galaxies with low frequency radio astronomy data	
+2301.03326	Sarkis	2023	Simulating the radio emissions of dark matter for new high-resolution observations with MeerKAT	
+2301.03527	Reischke	2023	Cosmological Covariance of Fast Radio Burst Dispersions	
+2301.03572	Brissenden	2024	Non-oscillating Early Dark Energy and Quintessence from Alpha-Attractors	
+2301.03578	Sheu	2023	Retrospective Search for Strongly Lensed Supernovae in the DESI Legacy Imaging Surveys	
+2301.03581	Tsaprazi	2023	Higher-order statistics of the large-scale structure from photometric redshifts	
+2301.03600	Özsoy	2023	Inflation and Primordial Black Holes	
+2301.03624	Ganguly	2024	EDGES of the dark forest: A new absorption window into the composite dark matter and large scale structure	
+2301.03626	Rana	2023	The eROSITA Final Equatorial-Depth Survey (eFEDS) -- Splashback radius of X-ray galaxy clusters using galaxies from HSC survey	
+2301.03629	Diego	2023	On the correlation between dark matter, intracluster light and globular cluster distribution in SMACS0723	
+2301.03648	Kitaura	2024	The Cosmic Web from Perturbation Theory	
+2301.03694	Zhong	2023	Growth and Geometry Split in Light of the DES-Y3 Survey	
+2301.03744	Wang	2023	Inflation in Weyl Scaling Invariant Gravity with $R^3$ Extensions	
+2301.03854	Castellano	2023	Constraints On Dark Matter From Reionization	
+2301.03892	Santini	2023	Constraints on dark energy from the abundance of massive galaxies	
+2301.03939	Tanimura	2023	Testing decaying dark matter models as a solution to the $S_8$ tension with the thermal Sunyaev-Zel'dovich effect	
+2301.03969	Yang	2023	Exploring bulk viscous unified scenarios with Gravitational Waves Standard Sirens	
+2301.04085	Reischke	2023	Propagating photo-$z$ uncertainties: a functional derivative approach	
+2301.04200	Dahmani	2023	Smoothing the $H_0$ tension with a dynamical dark energy model	
+2301.04254	Gomez-Navarro	2024	Impact of a Rapid Diluted Energy Density on the halo mass function	
+2301.04445	Zhang	2023	HI intensity mapping with MeerKAT: forecast for delay power spectrum measurement using interferometer mode	
+2301.04539	Dipanshu	2023	Capturing Statistical Isotropy violation with generalized Isotropic Angular Correlation Functions of CMB Anisotropy	
+2301.04585	Sikder	2023	Strong 21-cm fluctuations and anisotropy due to the line-of-sight effect of radio galaxies at cosmic dawn	
+2301.04586	Wu	2023	AI-assisted reconstruction of cosmic velocity field from redshift-space spatial distribution of halos	
+2301.04649	van Dompseler	2023	The alignment of galaxies at the Baryon Acoustic Oscillation scale	
+2301.04670	Stücker	2023	The effect of stellar encounters on the dark matter annihilation signal from prompt cusps	
+2301.05117	de la Hoz	2023	QUIJOTE scientific results -- VIII. Diffuse polarized foregrounds from component separation with QUIJOTE-MFI	
+2301.05241	Gagnon-Hartman	2023	Debiasing Standard Siren Inference of the Hubble Constant with Marginal Neural Ratio Estimation	
+2301.05244	Etherington	2023	Strong gravitational lensing's 'external shear' is not shear	
+2301.05320	Knabel	2023	Modeling Strong Lenses from Wide-Field Ground-Based Observations in KiDS and GAMA	
+2301.05406	K	2023	Estimation of imprints of the bounce in loop quantum cosmology on the bispectra of cosmic microwave background	
+2301.05432	Kopylova	2023	The splashback radius of groups and clusters of galaxies at low redshifts	
+2301.05520	Yang	2023	Toward accurate measurement of property-dependent galaxy clustering: II. Tests of the smoothed density-corrected $V_{\rm max}$ method	
+2301.05574	Dalang	2023	Peculiar velocity effects on the Hubble constant from time-delay cosmography	
+2301.05669	Monaco	2023	Mapping the Universe with slitless spectroscopy	
+2301.06097	Bernui	2023	Exploring the $H_0$ tension and the evidence of dark sector interaction from 2D BAO measurements	
+2301.06140	Thakur	2023	Investigating The Hubble Tension Through Hubble Parameter Data	
+2301.06189	Núñez-Castiñeyra	2023	Cosmological simulations of the same spiral galaxy: connecting the dark matter distribution of the host halo with the subgrid baryonic physics	
+2301.06252	Hodgson	2023	Estimating the feasibility of `standard speed-gun' distances	
+2301.06263	Bharti	2023	Upcoming SKA precursor surveys and sensitivity to HI mass function	
+2301.06273	Okumura	2023	First Constraints on Growth Rate from Redshift-Space Ellipticity Correlations of SDSS Galaxies at $0.16 < z < 0.70$	
+2301.06328	Mandal	2023	$H_0$ Tension in Torsion-based Modified Gravity	
+2301.06398	Rodrigues	2023	High-fidelity reproduction of central galaxy joint distributions with Neural Networks	
+2301.06677	Elahi	2023	Towards $21$-cm intensity mapping at $z=2.28$ with uGMRT using the tapered gridded estimator II: Cross-polarization power spectrum	
+2301.06714	Gahlaut	2024	Testing Linearly Coasting Cosmology by Strong Lensing System and Pantheon+ Data	
+2301.06722	Jin	2023	Joint constraints on cosmological parameters using future multi-band gravitational wave standard siren observations	
+2301.06947	Lee	2023	Constraining minimally extended varying speed of light by cosmological chronometers	
+2301.07044	Valdez	2023	Constraining uber gravity with recent observations and studying the $H_0$ problem	
+2301.07114	Gosenca	2023	Multifield Ultralight Dark Matter	
+2301.07129	Fontanot	2023	Eddington accreting Black Holes in the Epoch of Reionization	
+2301.07200	Feldbrugge	2023	Statistics of tidal and deformation eigenvalue fields in the primordial Gaussian matter distribution: the two-dimensional case	
+2301.07230	Zeng	2023	Enhanced curvature perturbations from spherical domain walls nucleated during inflation	
+2301.07240	Aviles	2023	On the galaxy 3-point correlation function in Modified Gravity	
+2301.07265	Keeley	2023	Pushing the Limits of Detectability: Mixed Dark Matter from Strong Gravitational Lenses	
+2301.07369	Mehrabi	2023	A semi-model-independent approach to describe a cosmological database	
+2301.07688	Almeida	2023	The Eighteenth Data Release of the Sloan Digital Sky Surveys: Targeting and First Spectra from SDSS-V	cosmo-data-pipelines/deep/extraction-sky#step-1-pre-process-the-ccd-and-model-the-pixel; cosmo-data-pipelines/deep/extraction-sky#step-3-trace-and-wavelength-solution-then-re; cosmo-data-pipelines/deep/extraction-sky#step-8-fibre-cross-talk-and-co-addition; cosmo-data-pipelines/deep/extraction-sky#what-goes-wrong; cosmo-data-pipelines/deep/extraction-sky#reading-list
+2301.07697	O'Sullivan	2023	The Faraday Rotation Measure Grid of the LOFAR Two-metre Sky Survey: Data Release 2	
+2301.07699	Cecchini	2023	Inflationary helical magnetic fields with a sawtooth coupling	
+2301.07729	Suyu	2023	Strong gravitational lensing and microlensing of supernovae	cosmo-supernovae/references/surveys-and-data#strongly-lensed-supernovae
+2301.07771	Tuominen	2023	Cosmic metal invaders: Intergalactic OVII as a tracer of the warm-hot intergalactic medium within cosmic filaments in the EAGLE simulation	
+2301.07814	Jones	2023	The Planck clusters in the LOFAR sky VI. LoTSS-DR2: Properties of radio relics	
+2301.07897	Kumar	2023	New late-time constraints on $f(R)$ gravity	
+2301.07971	Galaverni	2023	Redshift evolution of cosmic birefringence in CMB anisotropies	
+2301.08041	Martire	2023	Morphological Analysis of the Polarized Synchrotron Emission with WMAP and Planck	
+2301.08052	Cassano	2023	The Planck clusters in the LOFAR sky: IV: LoTSS-DR2: statistics of radio halos and re-acceleration models	
+2301.08121	Bruno	2023	The Planck clusters in the LOFAR sky. II. LoTSS-DR2: Recovering diffuse extended emission with LOFAR	
+2301.08205	Dall'Armi	2023	Circular Polarization of the Astrophysical Gravitational Wave Background	
+2301.08253	Karamitros	2023	NSC++: Non-Standard Cosmologies in C++	
+2301.08260	He	2023	$S_8$ Tension in the Context of Dark Matter-Baryon Scattering	
+2301.08299	An	2023	Can Neutrino Self-interactions Save Sterile Neutrino Dark Matter?	
+2301.08361	Rogers	2023	Ultra-light axions and the $S_8$ tension: joint constraints from the cosmic microwave background and galaxy clustering	cosmo-neutrinos-dark-matter/references/open-questions#fuzzy-and-ultralight-dark-matter; cosmo-neutrinos-dark-matter/references/physics-and-methods#the-probes; cosmo-neutrinos-dark-matter/references/results#sub-component-upper-limits-on-the-axion; cosmo-neutrinos-dark-matter/references/systematics#sub-component-axions-decays-the-x-ray-line; cosmo-neutrinos-dark-matter/deep/fuzzy-ultralight-dm#step-2-sample-a-two-parameter-model-whose; cosmo-neutrinos-dark-matter/deep/fuzzy-ultralight-dm#step-3-non-linear-scales-for-a-sub-component; cosmo-neutrinos-dark-matter/deep/fuzzy-ultralight-dm#what-goes-wrong; cosmo-neutrinos-dark-matter/deep/fuzzy-ultralight-dm#reading-list
+2301.08381	Giani	2023	Cross-correlating radial peculiar velocities and CMB lensing convergence	
+2301.08622	Weerasekara	2023	The Effect of the Peculiar Motions of the Lens, Source and the Observer on the Gravitational Lensing Time Delay	
+2301.08692	Lange	2023	Constraints on $S_8$ from a full-scale and full-shape analysis of redshift-space clustering and galaxy-galaxy lensing in BOSS	
+2301.08887	Ragavendra	2023	Observational imprints of enhanced scalar power on small scales in ultra slow roll inflation and associated non-Gaussianities	
+2301.08993	Adams	2023	Search for inelastic dark matter-nucleus scattering with the PICO-60 CF$_{3}$I and C$_{3}$F$_{8}$ bubble chambers	
+2301.09154	Fardeau	2023	Nonperturbative collapse models for collisionless self-gravitating flows	
+2301.09336	Briaud	2023	Uphill inflation	
+2301.09382	Tiwari	2023	Towards a possible solution to the Hubble tension with Horndeski gravity	
+2301.09403	Cai	2024	Primordial black hole mass functions as a probe of cosmic origin	
+2301.09411	Tsizh	2023	Wasserstein distance as a new tool for discriminating cosmologies through the topology of large scale structure	
+2301.09591	Favale	2023	Cosmic chronometers to calibrate the ladders and measure the curvature of the Universe. A model-independent study	
+2301.09614	Yan	2023	Point-like sources among z>11 galaxy candidates: contaminants due to supernovae at high redshifts?	
+2301.09634	Wolz	2024	Inference of the optical depth to reionization $τ$ from $\textit{Planck}$ CMB maps with convolutional neural networks	
+2301.09655	List	2024	Perturbation-theory informed integrators for cosmological simulations	
+2301.09657	Grishin	2024	YOLO-CL: Galaxy cluster detection in the SDSS with deep machine learning	
+2301.09695	Linder	2023	A Whole Cosmology View of the Hubble Constant	
+2301.09762	Dome	2023	Cosmic Web Dissection in Fuzzy Dark Matter Cosmologies	
+2301.09769	Du	2024	Soliton Merger Rates and Enhanced Axion Dark Matter Decay	
+2301.09795	Gupta	2023	Constraining Coupling Constants' Variation with Supernovae, Quasars, and GRBs	
+2301.09823	Banerjee	2023	Spatial Curvature and Thermodynamics	
+2301.09988	Yershov	2023	Distant foreground and the Hubble constant tension	
+2301.10000	Choudhury	2024	No-go for the formation of heavy mass Primordial Black Holes in Single Field Inflation	
+2301.10045	Papanikolaou	2023	Primordial magnetic field generation via primordial black hole disks	
+2301.10204	Dhawan	2023	Type Ia supernova constraints on compact object dark matter	
+2301.10242	Baleato Lizancos	2023	Model independent variance cancellation in CMB lensing cross-correlations	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#derived-tests; cosmo-cmb-lss-cross-correlations/references/results#cosmic-infrared-background
+2301.10266	Mocz	2023	Cosmological Structure Formation and Soliton Phase Transition in Fuzzy Dark Matter with Axion Self-Interactions	
+2301.10482	Kansal	2023	Reconstruction of weak lensing mass maps for non-Gaussian studies in the celestial sphere	
+2301.10572	Dainotti	2023	The Hubble constant tension: current status and future perspectives through new cosmological probes	
+2301.10644	Taylor	2023	SALT2 Versus SALT3: Updated Model Surfaces and Their Impacts on Type Ia Supernova Cosmology	cosmo-supernovae/references/physics-and-methods#light-curve-sed-models; cosmo-supernovae/references/systematics#light-curve-model-training; cosmo-supernovae/deep/light-curve-models#step-1-assemble-the-training-sample-on-the; cosmo-supernovae/deep/light-curve-models#step-2-fix-the-model-definitions-and-resolution; cosmo-supernovae/deep/light-curve-models#step-6-fit-the-light-curves-inside-the-trusted; cosmo-supernovae/deep/light-curve-models#step-7-propagate-calibration-through-training; cosmo-supernovae/deep/light-curve-models#salt2-or-salt3; cosmo-supernovae/deep/light-curve-models#numbers; +3 more: cosmo-supernovae 3
+2301.10740	Pastén	2023	Testing $Λ$CDM cosmology in a binned universe: anomalies in the deceleration parameter	
+2301.10764	Maniyar	2023	Extragalactic CO emission lines in the CMB experiments: a forgotten signal and a foreground	
+2301.10792	Aloni	2023	Dark Radiation from Neutrino Mixing after Big Bang Nucleosynthesis	
+2301.10861	Sargent	2023	Hubble Tension and Gravitational Self-Interaction	
+2301.10907	Beauchesne	2023	A new step forward in realistic cluster lens mass modelling: Analysis of Hubble Frontier Field Cluster Abell S1063 from joint lensing, X-ray and galaxy kinematics data	
+2301.11000	Bassi	2023	Cosmological Evolution in Bimetric Gravity: Observational Constraints and LSS Signatures	
+2301.11080	He	2023	Discovering strongly lensed quasar candidates with catalogue-based methods from DESI Legacy Surveys	
+2301.11196	Bhargava	2023	The XXL Survey L. Active galactic nucleus contamination in galaxy clusters: Detection and cosmological impact	cosmo-clusters/deep/x-ray-selection-function#morphology-and-central-agn; cosmo-clusters/deep/x-ray-selection-function#numbers; cosmo-clusters/deep/x-ray-selection-function#what-goes-wrong; cosmo-clusters/deep/x-ray-selection-function#reading-list
+2301.11240	Napier	2023	Hubble Constant Measurement from Three Large-Separation Quasars Strongly Lensed by Galaxy Clusters	
+2301.11246	Pastén	2023	Approximations for the divergence of the local large-scale structure velocity field and its implications for Tilted Cosmology	
+2301.11344	Coulton	2023	Constraining cosmological vorticity modes with CMB secondary anisotropies	
+2301.11788	Rodrigues	2023	Higgs Inflation: constraining the top quark mass and breaking the $H_0$-$σ_8$ correlation	
+2301.11854	Quintana-Miranda	2023	GrGadget: an N-body TreePM relativistic code for cosmological simulations	
+2301.11868	Peterson	2023	The DEHVILS Survey Overview and Initial Data Release: High-Quality Near-Infrared Type Ia Supernova Light Curves at Low Redshift	
+2301.11895	Hadzhiyska	2023	Cosmology with 6 parameters in the Stage-IV era: efficient marginalisation over nuisance parameters	cosmo-statistics-inference/references/physics-and-methods#what-a-projection-effect-is; cosmo-statistics-inference/references/physics-and-methods#diagnostics-and-mitigations-in-use; cosmo-statistics-inference/references/results#projection-prior-volume-effects-documented; cosmo-statistics-inference/references/results#samplers-documented-accuracy-and-cost
+2301.11943	Paul	2023	A direct detection of neutral hydrogen intensity mapping on Mpc scales at $z\approx 0.32$ and $z\approx 0.44$	cosmo-reionization-21cm/references/results#post-reionisation-hi-intensity-mapping; cosmo-reionization-21cm/references/results#hi-intensity-mapping; cosmo-reionization-21cm/references/results#not-verified; cosmo-reionization-21cm/references/surveys-and-data#current; cosmo-reionization-21cm/deep/hi-intensity-mapping#step-1-scan-and-calibrate-each-dish-s-time; cosmo-reionization-21cm/deep/hi-intensity-mapping#step-2-make-maps; cosmo-reionization-21cm/deep/hi-intensity-mapping#step-3-split-the-data-into-independent-subsets; cosmo-reionization-21cm/deep/hi-intensity-mapping#step-4-decide-on-beam-reconvolution; +6 more: cosmo-reionization-21cm 6
+2301.11978	Ruiz-Zapatero	2023	Analytical marginalisation over photometric redshift uncertainties in cosmic shear analyses	
+2301.12016	Gupta	2024	Improved analytical modeling of the non-linear power spectrum in modified gravity cosmologies	
+2301.12173	Girardi	2023	A newly identified galaxy group thanks to tidal streams of intragroup light	
+2301.12223	Zhang	2023	On Measuring the 21 cm Global Spectrum of the Cosmic Dawn with an Interferometer Array	
+2301.12283	Gurvits	2023	J2102+6015: a potential distant multimessenger?	
+2301.12299	Grohs	2023	Big Bang Nucleosynthesis	cosmo-bbn/references/physics-and-methods#conventions-and-where-the-community-is-split
+2301.12430	Hernández-Molinero	2023	Cosmic Background Neutrinos Deflected by Gravity: DEMNUni Simulation Analysis	
+2301.12648	Boubel	2024	Large-scale motions and growth rate from forward-modelling Tully-Fisher peculiar velocities	cosmo-peculiar-velocities/references/physics-and-methods#velocity-density-comparison-and-forward-models; cosmo-peculiar-velocities/references/results#published-fsigma8-from-peculiar-velocities; cosmo-peculiar-velocities/references/results#history-of-the-fsigma8-compilation-values; cosmo-peculiar-velocities/deep/distance-indicators#direct-inverse-or-orthogonal-tf-fit; cosmo-peculiar-velocities/deep/distance-indicators#linear-or-curved-tf-constant-or-varying-scatter; cosmo-peculiar-velocities/deep/distance-indicators#numbers; cosmo-peculiar-velocities/deep/distance-indicators#what-goes-wrong; cosmo-peculiar-velocities/deep/distance-indicators#reading-list; +9 more: cosmo-peculiar-velocities 9
+2301.12708	Shah	2023	A thorough investigation of the prospects of eLISA in addressing the Hubble tension: Fisher Forecast, MCMC and Machine Learning	
+2301.12725	Malekjani	2024	On Redshift Evolution & Negative Dark Energy Density in Pantheon+ Supernovae	
+2301.12890	Euclid Collaboration	2023	Euclid Preparation. XXVIII. Forecasts for ten different higher-order weak lensing statistics	cosmo-beyond-two-point/references/open-questions#not-verified; cosmo-beyond-two-point/references/results#higher-order-weak-lensing
+2301.13171	Delos	2023	Lensing constraints on ultradense dark matter halos	
+2301.13178	Semelin	2023	Accurate modelling of the Lyman-$α$ coupling for the 21-cm signal, observability with NenuFAR and SKA	
+2301.13191	Duque	2023	Minkowski Functionals in $SO(3)$ for the spin-2 CMB polarisation field	
+2301.13210	Wagner	2023	Observables for moving, stupendously charged and massive primordial black holes	
+2301.13215	Pacheco	2023	Quasi-extremal primordial black holes are a viable dark matter candidate	
+2301.13220	Glennon	2023	Scalar dark matter vortex stabilization with black holes	
+2301.13434	Yao	2023	DESI and DECaLS (D&D): galaxy-galaxy lensing measurements with 1% survey and its forecast	
+2301.13437	Yao	2023	KiDS-1000: cross-correlation with Planck cosmic microwave background lensing and intrinsic alignment removal with self-calibration	
+2301.13500	Vacher	2023	Runaway dilaton models: improved constraints from the full cosmological evolution	
+2301.13676	Kondo	2023	Validating dark energy models using polarised Sunyaev-Zel'dovich effect with large-angle CMB temperature and E-mode polarization anisotropies	
+2301.13783	Garcia-Bellido	2023	An analytical approach to Bayesian evidence computation	
+2301.13854	Ellis	2023	Prospects for Future Binary Black Hole GW Studies in Light of PTA Measurements	
+2301.13855	Toomey	2023	Quantum Gravity Signatures in the Late-Universe	
+2301.13858	Elkhateeb	2023	Reconstruction of $f(R)$ Gravity from Cosmological Unified Dark Fluid Model	
+2302.00067	Ben-Dayan	2023	Emergent Unparticles Dark Energy can restore cosmological concordance	
+2302.00181	Pozo	2024	Dwarf Galaxies United by Dark Bosons	
+2302.00269	Charles	2023	On the use of temporal filtering for mitigating galactic synchrotron calibration bias in 21 cm reionization observations	
+2302.00380	Maziashvili	2023	Avoiding parameter fine-tuning in mass varying neutrino models of DE?	
+2302.00552	Gupta	2023	Constraining Co-Varying Coupling Constants from Globular Cluster Age	
+2302.00679	Moon	2023	The Density Parity Model for the Evolution of the Subhalo Inner Spin Alignments with the Cosmic Web	
+2302.00687	Euclid Collaboration	2023	Euclid preparation. XXXII. Evaluating the weak lensing cluster mass biases using the Three Hundred Project hydrodynamical simulations	
+2302.00780	Gu	2023	On constraining Cosmology and the Halo Mass Function with Weak Gravitational Lensing	
+2302.00867	Mukherjee	2023	Examining the validity of the minimal varying speed of light model through cosmological observations: relaxing the null curvature constraint	
+2302.01127	Shaw	2023	Studying the Multi-frequency Angular Power Spectrum of the Cosmic Dawn 21-cm Signal	
+2302.01331	Nguyen	2023	Evidence for suppression of structure growth in the concordance cosmological model	cosmo-dark-energy-modified-gravity/references/open-questions#is-there-any-perturbation-level-anomaly-at-all; cosmo-dark-energy-modified-gravity/references/open-questions#not-verified-this-session; cosmo-dark-energy-modified-gravity/references/physics-and-methods#growth-index; cosmo-dark-energy-modified-gravity/references/results#growth-index; cosmo-dark-energy-modified-gravity/references/systematics#modified-gravity-degeneracy-with-the-cmb
+2302.01346	Mendoza	2023	MultiCAM: A multivariable framework for connecting the mass accretion history of haloes with their properties	
+2302.01363	Ouellette	2023	Topological data analysis reveals differences between simulated galaxies and dark matter haloes	
+2302.01531	Enomoto	2023	Universal multi-stream radial structures of cold dark matter halos	
+2302.01818	Kostyuk	2023	Baryon-photon interactions in Resummed Kinetic Field Theory	
+2302.01927	Barreira	2023	Constraints on compensated isocurvature perturbations from BOSS DR12 galaxy data	
+2302.01942	Tessore	2023	GLASS: Generator for Large Scale Structure	cosmo-simulations-mocks/references/physics-and-methods#approximate-methods-and-fast-mocks; cosmo-simulations-mocks/references/physics-and-methods#light-cones-and-survey-realism; cosmo-simulations-mocks/references/results#accuracy-of-approximate-methods
+2302.01946	Escobal	2023	Can the Universe decelerate in the future?	
+2302.01947	Amerio	2024	Extracting the gamma-ray source-count distribution below the Fermi-LAT detection limit with deep learning	
+2302.02020	Krut	2023	Galaxy rotation curves and universal scaling relations: comparison between phenomenological and fermionic dark matter profiles	
+2302.02028	Watkins	2023	Analyzing the Large-Scale Bulk Flow using CosmicFlows4: Increasing Tension with the Standard Cosmological Model	cosmo-peculiar-velocities/skill#what-an-expert-holds-in-mind; cosmo-tensions-anomalies/skill#what-an-expert-holds-in-mind; cosmo-peculiar-velocities/references/open-questions#is-the-bulk-flow-at-150-250-h-1mpc-anomalous; cosmo-peculiar-velocities/references/results#forecasts-and-simulation-validation-not; cosmo-peculiar-velocities/references/results#distance-indicator-bulk-flows; cosmo-peculiar-velocities/references/results#how-to-read-the-record; cosmo-peculiar-velocities/references/results#history-of-the-key-numbers-what-is-superseded; cosmo-tensions-anomalies/references/open-questions#is-the-cosmicflows-4-bulk-flow-anomalous; +16 more: cosmo-peculiar-velocities 9, cosmo-tensions-anomalies 6, observational-cosmology 1
+2302.02087	Qin	2023	Reconstructing the cosmological density and velocity fields from redshifted galaxy distributions using V-net	
+2302.02559	Mu	2023	Cosmography via Gaussian Process with Gamma Ray Bursts	
+2302.02584	Raveendran	2024	Distinguishing cosmological models through quantum signatures of primordial perturbations	
+2302.02646	Xu	2023	Discovery of an isolated dark dwarf galaxy in the nearby universe	
+2302.02683	Irfan	2023	Mitigating the effect of 1/f noise on the detection of the HI intensity mapping power spectrum from single-dish measurements	cosmo-reionization-21cm/deep/hi-intensity-mapping#diode-calibration-filtering-or-a-joint-bayesian; cosmo-reionization-21cm/deep/hi-intensity-mapping#numbers; cosmo-reionization-21cm/deep/hi-intensity-mapping#reading-list
+2302.02727	Dasgupta	2023	Interpreting the HI 21-cm cosmology maps through Largest Cluster Statistics -- I: Impact of the synthetic SKA1-Low observations	
+2302.02925	Kurita	2023	Constraints on anisotropic primordial non-Gaussianity from intrinsic alignments of SDSS-III BOSS galaxies	
+2302.03026	Lemos	2023	Sampling-Based Accuracy Testing of Posterior Estimators for General Inference	cosmo-beyond-two-point/references/physics-and-methods#method; cosmo-statistics-inference/references/open-questions#simulation-based-inference-validation-and-trust; cosmo-statistics-inference/references/physics-and-methods#validation-tests; cosmo-statistics-inference/references/systematics#simulation-based-inference-overconfidence-and
+2302.03040	Delos	2023	Massive prompt cusps: A new signature of warm dark matter	
+2302.03171	Moon	2023	Signature of Massive Neutrinos from the Clustering of Critical Points. I. Density-threshold-based Analysis in Configuration Space	
+2302.03176	Wells	2023	TDCOSMO XIV: Practical Techniques for Estimating External Convergence of Strong Gravitational Lens Systems and Applications to the SDSS J0924+0219 System	
+2302.03351	Bertone	2023	Perspectives on fundamental cosmology from Low Earth Orbit and the Moon	
+2302.03413	Nandi	2023	Inflation vs. Ekpyrosis -- comparing stability in general non-minimal theory	
+2302.03709	Loi	2023	A 600 kpc complex radio source at the center of Abell 3718 discovered by the EMU and POSSUM surveys	
+2302.03955	Kubota	2023	Inflationary $α$-Attractor Models with Singular Derivative of Potential	
+2302.03988	Sharpe	2023	On Cosmological Low Entropy After the Big Bang: Universal Expansion and Nucleosynthesis	
+2302.04194	Korytov	2023	Modeling the Galaxy Distribution in Clusters using Halo Cores	
+2302.04276	Wolz	2023	The Simons Observatory: pipeline comparison and validation for large-scale B-modes	cosmo-inflation-primordial/deep/bmode-foreground-separation#how-it-is-done; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-1-measure-b-mode-spectra-on-a-cut-sky; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-2a-cross-spectrum-parametric-fit-pipeline; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-2b-blind-needlet-ilc-pipeline-b; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-2c-map-based-parametric-fit-pipeline-c; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-3-carry-the-residuals-into-the-r-likelihood; cosmo-inflation-primordial/deep/bmode-foreground-separation#step-4-covariance; cosmo-inflation-primordial/deep/bmode-foreground-separation#same-simulations-three-pipelines; +6 more: cosmo-inflation-primordial 6
+2302.04302	Glennon	2023	Simulations of multi-field ultralight axion-like dark matter	
+2302.04324	Lahav	2023	Deep Machine Learning in Cosmology: Evolution or Revolution?	
+2302.04365	Cristiani	2023	Spectrographs and Spectroscopists for the Sandage Test	
+2302.04390	Kolb	2023	Cosmological gravitational particle production of massive spin-2 particles	
+2302.04414	Ivanov	2023	Cosmology with the Galaxy Bispectrum Multipoles: Optimal Estimation and Application to BOSS Data	cosmo-beyond-two-point/references/physics-and-methods#estimators-in-use; cosmo-beyond-two-point/references/physics-and-methods#theory-models; cosmo-beyond-two-point/references/results#bispectrum-full-shape-current-values; cosmo-beyond-two-point/references/results#history-of-the-bispectrum-numbers; cosmo-beyond-two-point/references/surveys-and-data#spectroscopic-samples-used-for-higher-order; cosmo-beyond-two-point/references/surveys-and-data#other-validation-standards; cosmo-beyond-two-point/references/systematics#range-of-validity-of-the-perturbative-model
+2302.04507	Euclid Collaboration	2023	Euclid preparation: XXVIII. Modelling of the weak lensing angular power spectrum	
+2302.04644	de Souza	2023	Can neutrino-assisted early dark energy models ameliorate the $H_0$ tension in a natural way?	
+2302.04651	Du	2023	Mass Reconstruction of Galaxy-scale Strong Gravitational Lenses Using a Broken Power-law Model	
+2302.04679	Cosmai	2023	Comment on "A fractal LTB model cannot explain Dark Energy''	
+2302.04807	Perez	2023	Running vacuum in Brans-Dicke theory: a possible cure for the $σ_8$ and $H_0$ tensions	
+2302.04978	Avila	2023	The bulk flow motion and the Hubble-Lema\^ıtre law in the Local Universe with the ALFALFA survey	
+2302.05010	Zhang	2023	Constraints on dark energy from the CSST galaxy clusters	
+2302.05163	Campagne	2023	JAX-COSMO: An End-to-End Differentiable and GPU Accelerated Cosmology Library	cosmo-software-ecosystem/references/physics-and-methods#theory-facades; cosmo-software-ecosystem/references/results#theory-facades-validated-accuracy; cosmo-software-ecosystem/references/surveys-and-data#theory-facades; cosmo-software-ecosystem/deep/theory-facades#pyccl-or-jax-cosmo; cosmo-software-ecosystem/deep/theory-facades#numbers; cosmo-software-ecosystem/deep/theory-facades#reading-list
+2302.05167	Eroshenko	2023	Gravitational waves from the merger of two primordial black hole clusters	
+2302.05228	Fuskeland	2023	Tensor-to-scalar ratio forecasts for extended LiteBIRD frequency configurations	
+2302.05251	Chernikov	2023	The influence of the effective number of active and sterile neutrinos on the determination of the values of cosmological parameters	
+2302.05291	Ballardini	2023	Phantom scalar-tensor models and cosmological tensions	
+2302.05302	Radinović	2023	Euclid: Cosmology forecasts from the void-galaxy cross-correlation function with reconstruction	cosmo-beyond-two-point/references/open-questions#are-the-void-ap-constraints-as-tight-as-quoted; cosmo-beyond-two-point/references/open-questions#forecasts-all-forecast; cosmo-beyond-two-point/references/open-questions#what-the-next-data-will-decide; cosmo-beyond-two-point/references/surveys-and-data#status-today-and-what-comes-next; cosmo-beyond-two-point/references/systematics#rsd-in-the-void-positions-selection-bias
+2302.05369	Yang	2023	Lyman-α polarization from cosmological ionization fronts: I. Radiative transfer simulations	
+2302.05370	Koivu	2023	Lyman-$α$ polarization from cosmological ionization fronts: II. Implications for intensity mapping	
+2302.05436	Surrao	2023	Accurate estimation of angular power spectra for maps with correlated masks	
+2302.05469	Veyrat	2024	A Comparison of Void-Finding Algorithms using Crossing Numbers	
+2302.05655	Choudhury	2023	PBH formation in EFT of single field inflation with sharp transition	
+2302.05709	Hu	2023	Hubble Tension: The Evidence of New Physics	
+2302.05769	Thomas	2023	Gravitational wave production after inflation for a hybrid inflationary model	
+2302.05866	Hyun	2023	Nonminimally Assisted Inflation: A General Analysis	
+2302.06153	Frolovsky	2023	Fitting power spectrum of scalar perturbations for primordial black hole production during inflation	
+2302.06266	Tramonte	2023	Exploring the mass and redshift dependence of the cluster pressure profile with stacks on thermal SZ maps	
+2302.06524	AlHallak	2023	On cosmological Inflation In Palatini $F(R,ϕ)$ Gravity	
+2302.06530	McAdam	2023	Reanalysis of the spin direction distribution of Galaxy Zoo SDSS spiral galaxies	
+2302.06626	Schneider	2023	Cosmological forecast of the 21-cm power spectrum using the halo model of reionization	
+2302.06762	Giani	2023	Induced non-local cosmology	
+2302.06808	Sugiyama	2023	New constraints on cosmological modified gravity theories from anisotropic three-point correlation functions of BOSS DR12 galaxies	
+2302.06820	Ouyed	2024	Quark clusters, QCD vacuum and the cosmological 7Li, Dark Matter and Dark Energy problems	
+2302.06886	Zhao	2023	Primordial black holes and scalar-induced gravitational waves from the perturbations on the inflaton potential in peak theory	
+2302.06936	Karaçaylı	2023	A framework to measure the properties of intergalactic metal systems with two-point flux statistics	
+2302.06952	Blasi	2023	Gravitational waves from defect-driven phase transitions: domain walls	
+2302.06981	Postnov	2023	On the primordial binary black hole mergings in LIGO-Virgo-Kagra data	
+2302.07034	Cunnington	2023	The foreground transfer function for HI intensity mapping signal reconstruction: MeerKLASS and precision cosmology applications	cosmo-reionization-21cm/skill#systematics-a-referee-checks; cosmo-reionization-21cm/references/open-questions#hi-intensity-mapping-first-auto-spectra-and; cosmo-reionization-21cm/references/open-questions#misconceptions-and-stale-claims; cosmo-reionization-21cm/references/physics-and-methods#foreground-removal; cosmo-reionization-21cm/references/physics-and-methods#reporting-conventions; cosmo-reionization-21cm/references/systematics#post-reionisation-hi-intensity-mapping; cosmo-reionization-21cm/deep/hi-intensity-mapping#reading-list
+2302.07056	Rocher	2023	Halo Occupation Distribution of Emission Line Galaxies: fitting method with Gaussian Processes	
+2302.07277	Vega-Ferrero	2023	On the nature of disks at high redshift seen by JWST/CEERS with contrastive learning and cosmological simulations	
+2302.07333	Rebouças	2024	Early dark energy constraints with late-time expansion marginalization	
+2302.07430	Maus	2023	A comparison of template vs. direct model fitting for redshift-space distortions in BOSS	cosmo-galaxy-clustering/deep/full-shape-modelling#full-modelling-or-shapefit; cosmo-galaxy-clustering/deep/full-shape-modelling#reading-list
+2302.07484	Bahr-Kalus	2023	Measurement of the matter-radiation equality scale using the extended Baryon Oscillation Spectroscopic Survey Quasar Sample	
+2302.07857	Christiansen	2023	asevolution: a relativistic N-body implementation of the (a)symmetron	
+2302.07878	Farrah	2023	Observational evidence for cosmological coupling of black holes and its implications for an astrophysical source of dark energy	
+2302.07881	Botteon	2023	Surface brightness discontinuities in radio halos. Insights from the MeerKAT Galaxy Cluster Legacy Survey	
+2302.07882	Fischer	2023	The role of baryons in self-interacting dark matter mergers	cosmo-neutrinos-dark-matter/deep/self-interacting-dm#centroid-method-in-simulated-mergers; cosmo-neutrinos-dark-matter/deep/self-interacting-dm#reading-list
+2302.07899	Cimatti	2023	Revisiting oldest stars as cosmological probes: new constraints on the Hubble constant	cosmo-tensions-anomalies/deep/high-redshift-galaxies#the-age-problem-oldest-stars-against-the-age-of; cosmo-tensions-anomalies/deep/high-redshift-galaxies#numbers; cosmo-tensions-anomalies/deep/high-redshift-galaxies#reading-list
+2302.07901	Dandoy	2023	Search for scalar induced gravitational waves in the International Pulsar Timing Array Data Release 2 and NANOgrav 12.5 years datasets	
+2302.07934	Cruz	2023	Profiling Cold New Early Dark Energy	
+2302.07936	Altamura	2023	Galaxy cluster rotation revealed in the MACSIS simulations with the kinetic Sunyaev-Zeldovich effect	
+2302.07969	Keller	2023	Search for the Epoch of Reionisation with HERA: Upper Limits on the Closure Phase Delay Power Spectrum	
+2302.08072	Vernstrom	2023	Polarized accretion shocks from the cosmic web	
+2302.08162	Liu	2023	Probing massive neutrinos with the Minkowski functionals of the galaxy distribution	
+2302.08255	Li	2023	Weak lensing peak statistics -- steepness versus height	
+2302.08405	Popesso	2023	The X-ray invisible Universe. A look into the halos undetected by eROSITA	
+2302.08429	Perna	2024	Non-Gaussianity from the Cross-correlation of the Astrophysical Gravitational Wave Background and the Cosmic Microwave Background	
+2302.08506	Muñoz	2023	An Effective Model for the Cosmic-Dawn 21-cm Signal	
+2302.08515	Shao	2023	Is the large-scale structure traced by the BOSS LOWZ galaxies consistent with $\textit{Planck}$?	
+2302.08523	Dawoodbhoy	2023	Cosmic Variance and the Inhomogeneous UV Luminosity Function of Galaxies During Reionization	
+2302.08889	Qi	2023	Model-independent measurement of cosmic curvature with the latest $H(z)$ and SNe Ia data: A comprehensive investigation	
+2302.08940	Arya	2024	Primordial Black Holes Dark Matter and Secondary Gravitational Waves from Warm Higgs-G Inflation	
+2302.09032	Poulin	2023	The Ups and Downs of Early Dark Energy solutions to the Hubble tension: a review of models, hints and constraints circa 2023	cosmo-distance-ladder-h0/references/open-questions#theory-status-summary-details-in-sibling-skills; cosmo-early-universe-exotica/references/physics-and-methods#early-dark-energy; cosmo-tensions-anomalies/references/open-questions#early-dark-energy-where-the-limits-come-from
+2302.09033	Munoz	2023	Structure formation and quasi-spherical collapse from initial curvature perturbations with numerical relativity simulations	
+2302.09066	Barreira	2023	Towards optimal and robust $f_{\rm NL}$ constraints with multi-tracer analyses	
+2302.09091	González	2023	Neutrino-Assisted Early Dark Energy is a Natural Resolution of the Hubble Tension	
+2302.09134	Sullivan	2024	Improving initialization and evolution accuracy of cosmological neutrino simulations	
+2302.09199	Lin	2023	Abundance matching analysis of the emission line galaxy sample in the extended Baryon Oscillation Spectroscopic Survey	
+2302.09735	Lee	2023	Constraint on the minimally extended varying speed of light using time dilations in type Ia supernovae	
+2302.09777	Mu	2023	Data-driven and Almost Model-independent Reconstruction of Modified Gravity	
+2302.10072	Reischke	2023	Consistent Constraints on the Equivalence Principle from localised Fast Radio Bursts	
+2302.10103	Melia	2023	The Cosmic Timeline Implied by the JWST High-redshift Galaxies	
+2302.10246	Boubekeur	2023	On the Tremaine-Gunn Limit with Mass-Varying Particles	
+2302.10286	De Luca	2023	Superfluid Dark Matter around Black Holes	
+2302.10472	Giani	2023	Can Einstein (rings) surf Gravitational Waves?	
+2302.10509	Roy	2023	Exploring the Possibility of Interacting Quintessence Model as an Alternative to the $Λ$CDM Model	
+2302.10585	Lin	2023	Probing the baryon mass fraction in IGM and its redshift evolution with fast radio bursts using Bayesian inference method	
+2302.10621	Zhu	2023	The Dark Side of Using Dark Sirens to Constrain the Hubble-Lemaître Constant	
+2302.10696	Wagenveld	2023	The MeerKAT Absorption Line Survey: Homogeneous continuum catalogues towards a measurement of the cosmic radio dipole	
+2302.10931	Darragh-Ford	2023	The Concentration-Mass Relation of Massive, Dynamically Relaxed Galaxy Clusters: Agreement Between Observations and $Λ$CDM Simulations	
+2302.10941	Powell	2023	A lensed radio jet at milli-arcsecond resolution II: Constraints on fuzzy dark matter from an extended gravitational arc	cosmo-neutrinos-dark-matter/references/open-questions#misconceptions-and-stale-claims; cosmo-neutrinos-dark-matter/references/physics-and-methods#the-probes; cosmo-neutrinos-dark-matter/references/results#all-of-the-dark-matter-lower-limits-on-the; cosmo-neutrinos-dark-matter/references/surveys-and-data#strong-lensing; cosmo-neutrinos-dark-matter/references/systematics#stellar-streams-luminosity-functions-dwarf
+2302.10960	Dolag	2023	Simulating the LOcal Web (SLOW): I. Anomalies in the local density field	cosmo-simulations-mocks/deep/constrained-simulations#step-1-decide-where-the-constraints-come-from; cosmo-simulations-mocks/deep/constrained-simulations#step-3-field-level-route-from-a-chain-sample-to; cosmo-simulations-mocks/deep/constrained-simulations#step-7-validate-in-tiers; cosmo-simulations-mocks/deep/constrained-simulations#how-many-resimulations; cosmo-simulations-mocks/deep/constrained-simulations#numbers; cosmo-simulations-mocks/deep/constrained-simulations#reading-list
+2302.10999	Mirpoorian	2023	On validity of the quasi-static approximation in scalar-tensor theories	
+2302.11140	Zhou	2023	Cosmic Birefringence from Neutrino and Dark Matter Asymmetries	
+2302.11504	Chen	2023	Detecting the HI Power Spectrum in the Post-Reionization Universe with SKA-Low	
+2302.11579	Freese	2023	Dark Matter and Gravity Waves from a Dark Big Bang	
+2302.11621	Chapman	2023	Isolating the linear signal when making redshift space distortion measurements	
+2302.11938	Deledicque	2023	Development of a model to investigate the effect of the bias in SNIa measurements related to the inhomogeneity of space	
+2302.12037	Turski	2023	Impact of modelling galaxy redshift uncertainties on the gravitational-wave dark standard siren measurement of the Hubble constant	cosmo-multimessenger/references/physics-and-methods#design-choices-that-differ-between-analyses; cosmo-multimessenger/references/systematics#galaxy-catalogue-completeness-and-host-weighting
+2302.12277	Linke	2023	What is the super-sample covariance? A fresh perspective for second-order shear statistics	
+2302.12325	Zhou	2023	The Intrinsic Alignment of Red Galaxies in DES Y1 redMaPPer Galaxy Clusters	
+2302.12379	Kwan	2023	Galaxy Clustering in the Mira-Titan Universe I: Emulators for the redshift space galaxy correlation function and galaxy-galaxy lensing	
+2302.12386	Rodriguez	2023	Constraints on the Cosmological Coupling of Black Holes from the Globular Cluster NGC 3201	
+2302.12582	Giambagli	2023	Non-parametric analysis of the Hubble Diagram with Neural Networks	
+2302.12690	Bhattacharya	2023	Primordial Black Hole Formation in Non-Standard Post-Inflationary Epochs	
+2302.12789	Pardede	2024	Wide-angle effects in the galaxy bispectrum	
+2302.12911	Lemos	2023	CMB constraints on the early universe independent of late time cosmology	
+2302.13267	Xiao	2023	Breaking the $τ_{\rm T}-f$ degeneracy of the kinetic Sunyaev Zel'dovich cosmology in redshift space	
+2302.13350	Chan	2023	Small Correlated Against Large Estimator (SCALE) for Cosmic Microwave Background Lensing	
+2302.13572	Yan	2023	Recovering Cosmic Microwave Background Polarization Signals with Machine Learning	
+2302.13671	Capozziello	2023	Questioning the $H_0$ tension via the look-back time	
+2302.13698	Kaur	2024	Universe bouncing its way to inflation	
+2302.13760	Saulder	2023	Target Selection for the DESI Peculiar Velocity Survey	cosmo-peculiar-velocities/references/open-questions#forecasts-all-rows-are-forecasts-not; cosmo-peculiar-velocities/references/surveys-and-data#desi-peculiar-velocity-survey; cosmo-peculiar-velocities/references/surveys-and-data#next-4hs-desi-dr2-dr3-rubin-ksz
+2302.13887	Du	2023	Model-Independent Determination of $H_0$ and $Ω_{K,0}$ using Time-Delay Galaxy Lenses and Gamma-Ray Bursts	
+2302.14074	Lesci	2023	Mass bias and cosmological constraints from Planck cluster clustering	cosmo-clusters/references/open-questions#the-planck-mass-bias-which-number-and-is-there; cosmo-clusters/references/physics-and-methods#mass-calibration; cosmo-clusters/references/physics-and-methods#clustering-of-clusters; cosmo-clusters/references/results#planck-sz-clusters-and-the-mass-bias-question; cosmo-clusters/deep/cluster-clustering#step-1-build-randoms-that-carry-the-selection; cosmo-clusters/deep/cluster-clustering#step-2-measure; cosmo-clusters/deep/cluster-clustering#step-3-model-the-effective-bias-through-the; cosmo-clusters/deep/cluster-clustering#step-4-add-redshift-space-and-photo-z-terms; +6 more: cosmo-clusters 6
+2302.14101	de Santi	2023	Robust Field-level Likelihood-free Inference with Galaxies	cosmo-machine-learning/references/open-questions#can-training-on-simulations-be-trusted-on-data; cosmo-machine-learning/references/results#robustness-across-simulators; cosmo-machine-learning/references/results#history-of-the-key-numbers; cosmo-machine-learning/references/systematics#simulator-dependence
+2302.14203	Cao	2023	$H_0=69.8\pm1.3$ $\rm{km \ s^{-1} \ Mpc^{-1}}$, $Ω_{m0}=0.288\pm0.017$, and other constraints from lower-redshift, non-CMB, expansion-rate data	
+2302.14300	Calderón	2023	On the consistency of $Λ$CDM with CMB measurements in light of the latest Planck, ACT, and SPT data	
+2302.14530	Blachier	2023	Spatial Curvature from Super-Hubble Cosmological Fluctuations	
+2302.14591	Shao	2023	A universal equation to predict $Ω_{\rm m}$ from halo and galaxy catalogues	
+2302.14656	Kitching	2023	Spatial Propagation of Weak Lensing Shear Response Corrections	
+2302.14724	Diego-Palazuelos	2023	Machine learning approach to the detection of point sources in maps of the CMB temperature anisotropies	
+2303.00005	Ho	2023	Benchmarks and Explanations for Deep Learning Estimates of X-ray Galaxy Cluster Masses	
+2303.00038	Thomas	2026	Consistent cosmological structure formation on all scales in relativistic extensions of MOND	
+2303.00600	Papanikolaou	2023	The $H_0$ tension alleviated through ultra-light primordial black holes: an information insight through gravitational waves	
+2303.00639	Liu	2023	Numerical Discreteness Errors in Multi-Species Cosmological N-body Simulations	
+2303.00746	Goldstein	2023	Canonical Hubble-Tension-Resolving Early Dark Energy Cosmologies are Inconsistent with the Lyman-$α$ Forest	cosmo-lyman-alpha/references/open-questions#is-the-small-scale-linear-power-from-the-forest; cosmo-lyman-alpha/references/results#parameters-in-extended-models
+2303.00769	Angora	2023	Searching for galaxy-scale strong-lenses in galaxy clusters with deep networks -- I: methodology and network performance	
+2303.00916	Zegeye	2023	CMB-S4: Forecasting Constraints on $f_\mathrm{NL}$ Through $μ$-distortion Anisotropy	
+2303.00961	Yao	2024	Observational constraints on noncold dark matter and phenomenological emergent dark energy	
+2303.00999	Chen	2023	Implications of multi-axion dark matter on structure formation	
+2303.01198	Carreres	2023	Growth-rate measurement with type-Ia supernovae using ZTF survey simulations	cosmo-peculiar-velocities/skill#what-an-expert-holds-in-mind; cosmo-software-ecosystem/skill#what-an-expert-holds-in-mind; cosmo-peculiar-velocities/references/open-questions#the-non-linear-velocity-model; cosmo-peculiar-velocities/references/open-questions#forecasts-all-rows-are-forecasts-not; cosmo-peculiar-velocities/references/open-questions#stale-or-wrong-claims-still-in-circulation; cosmo-peculiar-velocities/references/physics-and-methods#field-level-likelihood-maximum-likelihood-fields; cosmo-peculiar-velocities/references/surveys-and-data#supernova-samples-used-as-velocity-tracers; cosmo-peculiar-velocities/references/systematics#selection-in-the-distance-indicator; +17 more: cosmo-peculiar-velocities 14, cosmo-software-ecosystem 3
+2303.01591	Bolliet	2023	High-accuracy emulators for observables in $Λ$CDM, $N_\mathrm{eff}$, $Σm_ν$, and $w$ cosmologies	cosmo-software-ecosystem/references/open-questions#exact-fast-codes-differentiable-codes-or; cosmo-software-ecosystem/references/physics-and-methods#emulators; cosmo-software-ecosystem/references/results#emulators-and-differentiable-codes-stated; cosmo-software-ecosystem/references/surveys-and-data#emulators; cosmo-software-ecosystem/references/systematics#code-comparisons-read-in-paper-bodies; cosmo-software-ecosystem/references/systematics#not-verified
+2303.01727	Riotto	2023	The Primordial Black Hole Formation from Single-Field Inflation is Still Not Ruled Out	
+2303.01974	Trevisani	2023	Gravitational Matter Creation, Multi-fluid Cosmology and Kinetic Theory	
+2303.02020	Kelsey	2023	An archival search for type Ia supernova siblings	
+2303.02049	Proukakis	2023	Unified description of corpuscular and fuzzy bosonic dark matter	
+2303.02074	Boumechta	2023	Constraining Chameleon screening using galaxy cluster dynamics	
+2303.02168	Qin	2023	Planck Constraints and Gravitational Wave Forecasts for Primordial Black Hole Dark Matter Seeded by Multifield Inflation	
+2303.02528	Boschin	2023	Optical/X-ray/radio view of Abell 1213: A galaxy cluster with anomalous diffuse radio emission	
+2303.02704	Mitra	2023	Non-parametric Reconstruction of Photon Escape Fraction from Reionization	
+2303.03058	Moon	2023	Reoriented Memory of Galaxy Spins for the Early Universe	
+2303.03142	Foglieni	2023	Large Scale Limit of the Observed Galaxy Power Spectrum	
+2303.03194	Gurzadyan	2023	Cosmic voids and the kinetic analysis. II. Link to Hubble tension	
+2303.03244	Vurm	2023	Cosmic gas highways in C-EAGLE simulations	
+2303.03328	Salvador-Solé	2023	Accurate Analytic Mass-Scale Relations for Dark Matter Haloes of all Masses and Redshifts	
+2303.03897	Yu	2023	Primordial Gravitational Waves Assisted by Cosmological Scalar Perturbations	
+2303.03936	Yu	2023	Using entropy bounds to avoid the cosmological singularity and constrain cosmological particle production	
+2303.03947	Sheldon	2023	Metadetection Weak Lensing for the Vera C. Rubin Observatory	cosmo-weak-lensing/references/systematics#shear-measurement-bias-noise-model-selection; cosmo-weak-lensing/deep/shear-calibration#route-b-metadetection-detection-inside-the-loop; cosmo-weak-lensing/deep/shear-calibration#numbers
+2303.04140	Yeh	2023	The Neutron Mean Life and Big Bang Nucleosynthesis	cosmo-bbn/skill#what-an-expert-holds-in-mind; cosmo-bbn/references/open-questions#the-neutron-lifetime-anomaly; cosmo-bbn/references/open-questions#forecasts; cosmo-bbn/references/physics-and-methods#what-bbn-measures; cosmo-bbn/references/physics-and-methods#the-standard-calculation; cosmo-bbn/references/physics-and-methods#the-neutron-lifetime-and-the-weak-rates; cosmo-bbn/references/physics-and-methods#from-abundances-to-parameters; cosmo-bbn/references/results#lithium-7; +1 more: cosmo-bbn 1
+2303.04180	Atkins	2023	The Atacama Cosmology Telescope: Map-Based Noise Simulations for DR6	
+2303.04790	Anderson	2024	Small amplitude red giants elucidate the nature of the Tip of the Red Giant Branch as a standard candle	
+2303.04793	Borges	2023	Testing the growth rate in homogeneous and inhomogeneous interacting vacuum models	
+2303.04815	Creque-Sarbinowski	2023	Parity-Violating Trispectrum from Chern-Simons Gravity	
+2303.05141	Singal	2023	Discordance of dipole asymmetries seen in recent large radio surveys with the Cosmological Principle	
+2303.05167	Molaro	2023	Possible evidence for a large-scale enhancement in the Lyman-$α$ forest power spectrum at redshift $\mathbf{\textit{z}\geq 4}$	
+2303.05169	Mukherjee	2023	Reconstructing the Hubble parameter with future Gravitational Wave missions using Machine Learning	
+2303.05248	van Laak	2023	Primordial black hole isocurvature modes from non-Gaussianity	
+2303.05535	Wons	2023	Enhancing Bispectrum Estimators for Galaxy Redshift Surveys with Velocities	
+2303.05537	Aricò	2023	DES Y3 cosmic shear down to small scales: constraints on cosmology and baryons	cosmo-weak-lensing/references/systematics#baryonic-feedback
+2303.05705	Han	2023	Forecasts of CMB lensing reconstruction of AliCPT-1 from the foreground cleaned polarization data	
+2303.05717	Zhai	2024	The effective volume of supernovae samples and sample variance	
+2303.05820	Mauland	2023	The void-galaxy cross-correlation function with massive neutrinos and modified gravity	
+2303.06066	Choudhury	2023	Quantum loop effects on the power spectrum and constraints on primordial black holes	
+2303.06143	Woodfinden	2023	Cosmological measurements from void-galaxy and galaxy-galaxy clustering in the Sloan Digital Sky Survey	cosmo-beyond-two-point/references/open-questions#the-w-1-pull; cosmo-beyond-two-point/references/results#void-galaxy-cross-correlation-ap-and-rsd; cosmo-beyond-two-point/references/results#history-and-what-is-superseded
+2303.06616	Zhang	2023	Cosmic Radio Background from Primordial Black Holes at Cosmic Dawn	
+2303.06627	Ashoorioon	2023	Dark Matter Cosmology with Varying Viscosity: a Possible Resolution to the $S_8$ Tension	
+2303.06900	Koksbang	2023	Redshift drift in a universe with structure II: Light rays propagated through a Newtonian N-body simulation	
+2303.06928	Adil	2023	$S_8$ increases with effective redshift in $Λ$CDM cosmology	
+2303.06974	Dainotti	2024	Reduced uncertainties up to 43\% on the Hubble constant and the matter density with the SNe Ia with a new statistical analysis	
+2303.07076	Bargiacchi	2023	Gamma-Ray Bursts, Quasars, Baryonic Acoustic Oscillations, and Supernovae Ia: new statistical insights and cosmological constraints	
+2303.07121	Fiorini	2023	Testing Gravity on Cosmological Scales: Theoretical Predictions with the COLA Method	
+2303.07301	Gangopadhyay	2023	Phantom dark energy as a natural selection of evolutionary processes $\hat{\rm a}$ $\textit{la}$ $\textit{genetic algorithm}$ and cosmological tensions	
+2303.07339	Saxena	2023	Constraining the X-ray heating and reionization using 21-cm power spectra with Marginal Neural Ratio Estimation	
+2303.07366	Liu	2023	Exotic energy injection in the early universe I: a novel treatment for low-energy electrons and photons	
+2303.07370	Liu	2023	Exotic energy injection in the early Universe. II. CMB spectral distortions and constraints on light dark matter	cosmo-early-universe-exotica/references/open-questions#spectral-distortions-what-a-next-generation; cosmo-early-universe-exotica/references/physics-and-methods#energy-injection-during-recombination-and-the; cosmo-early-universe-exotica/references/physics-and-methods#axion-like-particles; cosmo-early-universe-exotica/references/results#energy-injection; cosmo-early-universe-exotica/references/systematics#energy-injection-and-magnetic-field-limits
+2303.07426	Capozzi	2023	CMB and Lyman-$α$ constraints on dark matter decays to photons	
+2303.07473	Andrianomena	2023	Invertible mapping between fields in CAMELS	
+2303.07503	Mahbub	2023	Oscillon formation from preheating in asymmetric inflationary potentials	
+2303.07548	Silva	2023	Cosmic Microwave Background anisotropies generated by cosmic strings with small-scale structure	
+2303.07594	Shimabukuro	2023	Exploring the cosmic dawn and epoch of reionization with 21cm line	
+2303.07604	Minoda	2023	Probing the primordial Universe with 21-cm line from cosmic dawn/epoch of reionization	
+2303.07619	Dong	2023	Observational Evidence for Large-Scale Gas Heating in a Galaxy Protocluster at z=2.30	cosmo-lyman-alpha/references/open-questions#tomography-what-cosmology-can-it-deliver; cosmo-lyman-alpha/references/physics-and-methods#the-fluctuating-gunn-peterson-approximation-fgpa; cosmo-lyman-alpha/references/systematics#tomography-specific
+2303.07671	Novikov	2023	Separation of CMB $μ$ spectral distortions from foregrounds with poorly defined spectral shapes	
+2303.07980	Musco	2024	Primordial black hole formation during the QCD phase transition: threshold, mass distribution and abundance	
+2303.08024	Nebrin	2023	Starbursts in low-mass haloes at Cosmic Dawn. I. The critical halo mass for star formation	
+2303.08095	Watts	2023	Cosmoglobe DR1 results. I. Improved Wilkinson Microwave Anisotropy Probe maps through Bayesian end-to-end analysis	
+2303.08121	Kusiak	2023	Enhancing Measurements of the CMB Blackbody Temperature Power Spectrum by Removing CIB and Thermal Sunyaev-Zel'dovich Contamination Using External Galaxy Catalogs	
+2303.08201	Zhai	2023	A Consistent View of Interacting Dark Energy from Multiple CMB Probes	
+2303.08313	Wang	2023	Towards Optimal Reconstruction of Shear Field with PDF-Folding	
+2303.08410	The POLARBEAR Collaboration	2023	Constraints on axion-like polarization oscillations in the cosmic microwave background with POLARBEAR	
+2303.08752	Asgari	2023	The halo model for cosmology: a pedagogical review	cosmo-galaxy-halo-connection/references/open-questions#misconceptions-and-stale-claims; cosmo-galaxy-halo-connection/references/physics-and-methods; cosmo-galaxy-halo-connection/references/physics-and-methods#the-halo-model-and-its-limits; cosmo-galaxy-halo-connection/references/physics-and-methods#halo-occupation-distribution-and-conditional; cosmo-galaxy-halo-connection/references/systematics#profiles-concentration-and-their-scatter; cosmo-galaxy-halo-connection/references/systematics#occupation-statistics-and-the-central-condition; cosmo-theory-foundations/references/physics-and-methods#fourier-and-multipole-conventions; cosmo-theory-foundations/references/physics-and-methods#halo-model; +8 more: cosmo-theory-foundations 6, cosmo-galaxy-halo-connection 2
+2303.08782	Umeh	2023	Vorticity generation in cosmology and the role of shell crossing	
+2303.08828	Philcox	2023	Optimal Estimation of the Binned Mask-Free Power Spectrum, Bispectrum, and Trispectrum on the Full Sky: Scalar Edition	
+2303.08843	Das	2023	The magnificent ACT of flavor-specific neutrino self-interaction	
+2303.08899	Sáez-Casares	2023	The e-MANTIS emulator: fast predictions of the non-linear matter power spectrum in $f(R)$CDM cosmology	
+2303.08901	Sullivan	2024	Learning to Concentrate: Multi-tracer Forecasts on Local Primordial Non-Gaussianity with Machine-Learned Bias	
+2303.09098	Chacón	2023	Analysis of Dark Matter Halo Structure Formation in $N$-body Simulations with Machine Learning	
+2303.09391	Yuan	2024	Rapidly growing primordial black holes as seeds of the massive high-redshift JWST Galaxies	
+2303.09451	Casas	2023	Euclid: Validation of the MontePython forecasting tools	cosmo-software-ecosystem/references/open-questions#deprecated-or-superseded-codes; cosmo-software-ecosystem/references/results#agreement-between-camb-and-class; cosmo-software-ecosystem/deep/boltzmann-solvers#step-1-state-what-the-run-is-for-because-it; cosmo-software-ecosystem/deep/boltzmann-solvers#step-4-choose-precision-settings-for-the-target; cosmo-software-ecosystem/deep/boltzmann-solvers#step-5-match-the-physics-before-comparing-two; cosmo-software-ecosystem/deep/boltzmann-solvers#rsa-and-camb-s-late-radiation-truncation; cosmo-software-ecosystem/deep/boltzmann-solvers#halofit-tolerance-for-derivatives; cosmo-software-ecosystem/deep/boltzmann-solvers#numbers; +3 more: cosmo-software-ecosystem 3
+2303.09549	Brando	2023	Revisiting Vainshtein Screening for fast N-body simulations	
+2303.09568	Lagattuta	2023	RXJ0437+00: Constraining Dark Matter with Exotic Gravitational Lenses	
+2303.09580	Nascimento	2023	An accurate fluid approximation for massive neutrinos in cosmology	
+2303.09762	DeRose	2023	Aemulus $ν$: Precise Predictions for Matter and Biased Tracer Power Spectra in the Presence of Neutrinos	cosmo-simulations-mocks/references/physics-and-methods#n-body-methods-and-codes; cosmo-simulations-mocks/references/physics-and-methods#emulators; cosmo-simulations-mocks/references/physics-and-methods#neutrino-and-modified-gravity-simulations; cosmo-simulations-mocks/references/results#emulator-accuracy; cosmo-simulations-mocks/references/results#history-of-the-key-numbers; cosmo-simulations-mocks/references/surveys-and-data#gravity-only-suites; cosmo-simulations-mocks/references/surveys-and-data#neutrino-and-modified-gravity-suites; cosmo-simulations-mocks/references/surveys-and-data#public-access-status-and-what-comes-next; +4 more: cosmo-theory-foundations 3, cosmo-simulations-mocks 1
+2303.09876	Stadler	2023	Cosmology inference at the field level from biased tracers in redshift-space	
+2303.10048	Vielzeuf	2023	DEMNUni: The imprint of massive neutrinos on the cross-correlation between cosmic voids and CMB lensing	
+2303.10095	Peng	2025	The Pantheon Sample Analysis of Cosmological Constraints under New Models	
+2303.10171	Ai	2023	Model-independent bubble wall velocities in local thermal equilibrium	
+2303.10175	Li	2023	Measuring galaxy cluster mass profiles into the low acceleration regime with galaxy kinematics	
+2303.10190	Sales	2023	Planes of satellites, no longer in tension with LCDM	
+2303.10337	Marinucci	2023	Non-Gaussian assembly bias from a semi-analytic galaxy formation model	
+2303.10643	Desai	2023	Astrophysical and Cosmological Searches for Lorentz Invariance Violation	
+2303.10661	He	2023	Cosmological constraints with the linear point from the BOSS survey	
+2303.10693	Muttoni	2023	Dark siren cosmology with binary black holes in the era of third-generation gravitational wave detectors	
+2303.10718	Dimastrogiovanni	2023	Primordial Gravitational Waves in non-Minimally Coupled Chromo-Natural Inflation	
+2303.10886	Zhou	2023	A physical and concise halo model based on the depletion radius	
+2303.10887	Gao	2023	Physical evolution of dark matter halo around the depletion boundary	
+2303.10890	Shiraishi	2023	Statistical anisotropy in galaxy ellipticity correlations	
+2303.11271	Staicova	2023	Model selection results from different BAO datasets -- DE models and $Ω_K$CDM	
+2303.11497	Norris	2023	A Critique of the Spite Plateau, and the Astration of Primordial Lithium	cosmo-bbn/references/open-questions#the-lithium-problem; cosmo-bbn/references/results#lithium-7; cosmo-bbn/references/surveys-and-data#lithium-7-halo-stars-and-other-environments; cosmo-bbn/references/systematics#lithium-7
+2303.11680	Denkiewicz	2023	Barrow nearly-extensive Gibbs-like entropy favoured by the full dynamical and geometrical data set in cosmology	
+2303.11792	Battye	2023	Searching for Time-Dependent Axion Dark Matter Signals in Pulsars	
+2303.11824	Schaatun	2023	On the simulation of gravitational lensing	
+2303.11861	Ralegankar	2023	Dark Matter Minihalos from Primordial Magnetic Fields	
+2303.12025	Firouzjahi	2023	One-loop Corrections in Power Spectrum in Single Field Inflation	
+2303.12065	Masipa	2023	Emulating radiation transport on cosmological scale using a denoising Unet	
+2303.12104	To	2023	Buzzard to Cardinal: Improved Mock Catalogs for Large Galaxy Surveys	
+2303.12106	Philcox	2023	Do the CMB Temperature Fluctuations Conserve Parity?	
+2303.12155	Gajović	2023	Weakly interacting massive particle cross section limits from LOFAR observations of dwarf spheroidal galaxies	
+2303.12345	Jiang	2024	Impact of the Hubble tension on the $r$-$n_s$ contour	
+2303.12500	Klessen	2023	The first stars: formation, properties, and impact	
+2303.12674	Ferreira	2023	Constraining f(Q) Cosmology with Standard Sirens	
+2303.12676	Spingola	2023	Cosmological studies with VLBI	
+2303.12792	Venzor	2025	Resonant neutrino self-interactions and the $H_0$ tension	
+2303.12827	Högås	2023	Impact of symmetron screening on the Hubble tension: new constraints using cosmic distance ladder data	
+2303.12832	Rampf	2023	Fast and accurate collapse-time predictions for collisionless matter	
+2303.12859	K.	2023	A test of invariance of dark matter halo surface density using multiwavelength mock galaxy catalogues	
+2303.13056	Jindal	2023	Predicting the Initial Conditions of the Universe using a Deterministic Neural Network	
+2303.13313	Robertson	2025	How to detect lensing rotation	
+2303.13425	Garcia-Bellido	2023	A flashing beacon in axion inflation: recurring bursts of gravitational waves in the strong backreaction regime	
+2303.13667	Vitenti	2023	APES: Approximate Posterior Ensemble Sampler	
+2303.13946	Mergulhão	2023	Primordial feature constraints from BOSS+eBOSS	
+2303.14090	Dai	2023	Physics-informed neural networks in the recreation of hydrodynamic simulations from dark matter	
+2303.14156	Iarygina	2024	Non-Gaussianity in rapid-turn multi-field inflation	
+2303.14239	Dayal	2024	Warm dark matter constraints from the JWST	
+2303.14674	Liu	2023	Measuring the speed of light with updated Hubble diagram of high-redshift standard candles	
+2303.15040	Benisty	2023	Strengthening extended Gravity constraints with combined systems: $f(R)$ bounds from Cosmology and the Galactic Center	
+2303.15066	Lemos	2023	Low-redshift estimates of the absolute scale of baryon acoustic oscillations	
+2303.15102	Dupourqué	2023	Investigating the turbulent hot gas in X-COP galaxy clusters	
+2303.15208	Jeakel	2024	Revisiting $f(R,T)$ cosmologies	
+2303.15267	Wang	2023	Revisiting progenitor-age dependence of type Ia supernova luminosity standardization process	
+2303.15278	Duque	2023	Geometric Methods for Spherical Data, with Applications to Cosmology	
+2303.15369	Eskilt	2023	Constraint on Early Dark Energy from Isotropic Cosmic Birefringence	
+2303.15401	Dinda	2023	Constraints on cosmic curvature from cosmic chronometer and quasar observations	
+2303.15510	Novell-Masot	2023	GEO-FPT: a model of the galaxy bispectrum at mildly non-linear scales	
+2303.15513	Lovell	2023	Anticipating the XRISM search for the decay of resonantly produced sterile neutrino dark matter	
+2303.15565	Bakx	2023	Effective Field Theory of Intrinsic Alignments at One Loop Order: a Comparison to Dark Matter Simulations	
+2303.15923	Branchesi	2023	Science with the Einstein Telescope: a comparison of different designs	cosmo-multimessenger/deep/next-generation-siren-forecasts#step-1-fix-the-network-the-time-and-the-duty; cosmo-multimessenger/deep/next-generation-siren-forecasts#step-3-compute-gw-detections-and-measurement; cosmo-multimessenger/deep/next-generation-siren-forecasts#step-4-add-the-non-instrumental-distance-errors; cosmo-multimessenger/deep/next-generation-siren-forecasts#step-5-model-the-counterpart; cosmo-multimessenger/deep/next-generation-siren-forecasts#step-6-turn-distances-into-cosmology; cosmo-multimessenger/deep/next-generation-siren-forecasts#et-geometry-and-the-low-frequency-instrument; cosmo-multimessenger/deep/next-generation-siren-forecasts#kilonova-or-grb-counterparts; cosmo-multimessenger/deep/next-generation-siren-forecasts#numbers; +2 more: cosmo-multimessenger 2
+2303.16035	Motohashi	2023	Squeezed bispectrum and one-loop corrections in transient constant-roll inflation	
+2303.16096	Berti	2023	The galaxy-halo connection of DESI luminous red galaxies with subhalo abundance matching	
+2303.16226	Di Mascolo	2023	Forming intracluster gas in a galaxy protocluster at a redshift of 2.16	
+2303.16428	Padilla	2023	Constraining inflationary potentials with inflaton PBHs	
+2303.16658	Del Popolo	2023	SPARC HSBs, and LSBs, the surface density of dark matter haloes, and MOND	
+2303.16810	He	2024	Implications of GWTC-3 on primordial black holes from vacuum bubbles	
+2303.16895	Brax	2023	New insights on $ν$-DM Interactions	
+2303.17095	Zhai	2023	Small scale clustering of BOSS galaxies: dependence on luminosity, color, age, stellar mass, specific star formation rate and other properties	
+2303.17311	Acharya	2023	The role of soft photon injection and heating in 21 cm cosmology	
+2303.17341	Sokoliuk	2023	On the impact of $f(Q)$ gravity on the Large Scale Structure	
+2303.17375	Mishra	2023	Primordial black holes and stochastic inflation beyond slow roll: I -- noise matrix elements	
+2303.17383	Alam	2023	Non-thermal moduli production during preheating in $α$-attractor inflation models	
+2303.17407	Hu	2023	Exploring the possible evolution of the mass density power-law index of strong gravitational lenses with a model-independent method	
+2303.17436	Figueroa	2023	The strong backreaction regime in axion inflation	
+2303.17601	Urrutia	2023	Gravitational wave microlensing by dressed primordial black holes	
+2303.17632	Qezlou	2023	Boosting Line Intensity Map Signal-to-Noise with the Ly-$α$ Forest Cross-Correlation	
+2303.17939	Boonkongkird	2023	LyAl-Net: A high-efficiency Lyman-$α$ forest simulation with a neural network	
+2303.17947	Das	2024	Mass varying dark matter and its cosmological signature	
+2303.18122	Karam	2023	Scale-Invariant Model for Gravitational Waves and Dark Matter	
+2303.18147	Pizzardo	2023	An IllustrisTNG View of the Caustic Technique for Galaxy Cluster Mass Estimation	
+2303.18216	Krajewski	2024	Hydrodynamical constraints on bubble wall velocity	
+2304.00037	Breuval	2023	A 1.3% distance to M33 from HST Cepheid photometry	
+2304.00053	Rybak	2023	Cosmological evolution of Witten superconducting string networks	
+2304.00065	Aragam	2024	Primordial Stochastic Gravitational Wave Backgrounds from a Sharp Feature in Three-field Inflation I: The Radiation Era	
+2304.00072	Kereselidze	2023	Quasi-Molecular mechanism of cosmological recombination: a scheme of calculation	
+2304.00091	Kogut	2025	Systematic error mitigation for the PIXIE Fourier transform spectrometer	
+2304.00362	Cristiani	2023	Spectroscopy of QUBRICS quasar candidates: 1672 new redshifts and a Golden Sample for the Sandage Test of the Redshift Drift	
+2304.00577	Asadi	2023	Stochastic Multiple Fields Inflation: Diffusion Dominated Regime	
+2304.00591	Peper	2023	Detecting cosmic voids via maps of geometric-optics parameters	
+2304.00701	Dalal	2023	Hyper Suprime-Cam Year 3 Results: Cosmology from Cosmic Shear Power Spectra	cosmo-weak-lensing/references/physics-and-methods#two-point-statistics; cosmo-weak-lensing/references/physics-and-methods#what-each-main-analysis-did; cosmo-weak-lensing/references/physics-and-methods#not-verified; cosmo-weak-lensing/references/results#history-of-the-key-numbers; cosmo-weak-lensing/references/results#what-supersedes-what; cosmo-weak-lensing/references/surveys-and-data#hsc-ssp-subaru-hyper-suprime-cam; cosmo-weak-lensing/references/systematics#psf-modelling-and-leakage; cosmo-weak-lensing/references/systematics#redshift-distributions; +7 more: cosmo-weak-lensing 7
+2304.00702	Li	2023	Hyper Suprime-Cam Year 3 Results: Cosmology from Cosmic Shear Two-point Correlation Functions	cosmo-weak-lensing/references/open-questions#nla-or-tatt; cosmo-weak-lensing/references/physics-and-methods#what-is-measured; cosmo-weak-lensing/references/physics-and-methods#estimators; cosmo-weak-lensing/references/physics-and-methods#two-point-statistics; cosmo-weak-lensing/references/physics-and-methods#what-each-main-analysis-did; cosmo-weak-lensing/references/physics-and-methods#blinding; cosmo-weak-lensing/references/physics-and-methods#conventions-that-split-the-community; cosmo-weak-lensing/references/results#history-of-the-key-numbers; +23 more: cosmo-weak-lensing 23
+2304.00703	More	2023	Hyper Suprime-Cam Year 3 Results: Measurements of Clustering of SDSS-BOSS Galaxies, Galaxy-Galaxy Lensing and Cosmic Shear	cosmo-weak-lensing/references/surveys-and-data#hsc-ssp-subaru-hyper-suprime-cam
+2304.00704	Miyatake	2023	Hyper Suprime-Cam Year 3 Results: Cosmology from Galaxy Clustering and Weak Lensing with HSC and SDSS using the Emulator Based Halo Model	cosmo-galaxy-halo-connection/skill#what-an-expert-holds-in-mind; cosmo-galaxy-halo-connection/references/open-questions#lensing-is-low-cosmology-or-galaxy-halo; cosmo-galaxy-halo-connection/references/open-questions#is-galaxy-assembly-bias-detected; cosmo-galaxy-halo-connection/references/open-questions#not-verified; cosmo-galaxy-halo-connection/references/results#clustering-plus-lensing-lensing-is-low-and; cosmo-galaxy-halo-connection/references/surveys-and-data#lensing-source-catalogues-used-with; cosmo-galaxy-halo-connection/references/systematics#assembly-bias-and-secondary-dependencies; cosmo-galaxy-halo-connection/references/systematics#lensing-and-clustering-systematics-in-joint-fits; +6 more: cosmo-weak-lensing 4, cosmo-beyond-two-point 2
+2304.00705	Sugiyama	2023	Hyper Suprime-Cam Year 3 Results: Cosmology from Galaxy Clustering and Weak Lensing with HSC and SDSS using the Minimal Bias Model	cosmo-weak-lensing/references/results#history-of-the-key-numbers; cosmo-weak-lensing/references/surveys-and-data#hsc-ssp-subaru-hyper-suprime-cam; cosmo-weak-lensing/deep/blinding-consistency#step-1-freeze-the-plan-and-the-criteria-first; cosmo-weak-lensing/deep/blinding-consistency#step-2-choose-the-layers-and-size-the-shifts; cosmo-weak-lensing/deep/blinding-consistency#step-4-score-internal-consistency-splits-kids; cosmo-weak-lensing/deep/blinding-consistency#choices-and-what-they-cost; cosmo-weak-lensing/deep/blinding-consistency#numbers; cosmo-weak-lensing/deep/blinding-consistency#reading-list; +8 more: cosmo-weak-lensing 8
+2304.01011	Berta	2023	The most fundamental question of all times	
+2304.01173	Ilie	2023	Supermassive Dark Star candidates seen by JWST?	
+2304.01187	Gong	2023	Cosmology from the integrated shear 3-point correlation function: simulated likelihood analyses with machine-learning emulators	
+2304.01249	Tada	2023	On the primordial black hole formation in hybrid inflation	
+2304.01387	Zhou	2023	Field-level multiprobe analysis of the CMB, integrated Sachs-Wolfe effect, and the galaxy density maps	
+2304.01571	Farsi	2023	Evolution of Spherical Overdensities in Energy-Momentum-Squared Gravity	
+2304.01812	Leroy	2023	Fast multiscale galaxy cluster detection with weak lensing: towards a mass-selected sample	
+2304.01831	Miller	2024	Sibling Rivalry: Thermonuclear Diversity and the Hubble Tension	
+2304.01837	Perez	2023	Constraints on the Epoch of Reionization with Roman Space Telescope and the Void Probability Function of Lyman-Alpha Emitters	
+2304.01858	Lee	2023	The Dark Energy Survey Supernova Program: Corrections on photometry due to wavelength-dependent atmospheric effects	
+2304.01985	Jain	2023	Kinetic relaxation and Bose-star formation in multicomponent dark matter- I	
+2304.01997	Cole	2023	Primordial black holes from single-field inflation: a fine-tuning audit	
+2304.02028	Smith	2023	A novel integrated Sachs-Wolfe effect from Early Dark Energy	
+2304.02038	Gaikwad	2023	Measuring the photo-ionization rate, neutral fraction and mean free path of HI ionizing photons at $4.9 \leq z \leq 6.0$ from a large sample of XShooter and ESI spectra	cosmo-reionization-21cm/references/open-questions#when-and-how-did-reionisation-end; cosmo-reionization-21cm/references/physics-and-methods#lyman-series-absorption-in-quasar-spectra; cosmo-reionization-21cm/references/physics-and-methods#codes-and-simulations; cosmo-reionization-21cm/references/results#end-of-reionisation-from-the-lyalpha-forest; cosmo-reionization-21cm/references/systematics#end-of-reionisation-from-quasar-absorption
+2304.02040	Schulz	2023	Glass-Like Random Catalogues for Two-Point Estimates on the Light Cone	
+2304.02096	Ni	2023	The CAMELS project: Expanding the galaxy formation model space with new ASTRID and 28-parameter TNG and SIMBA suites	
+2304.02123	Pedersen	2023	Using Elliptical Galaxy Kinematics to Compare of the Strength of Gravity in Cosmological Regions of Differing Gravitational Potential -- A First Look	
+2304.02522	Pinto	2023	Quantitative constraints on modified gravity paradigms	
+2304.02535	Quartin	2023	Constraining Horndeski theory with gravitational waves from coalescing binaries	
+2304.02584	Legrand	2023	Robust and efficient CMB lensing power spectrum from polarization surveys	
+2304.02636	Ferrer	2023	Imprints of a Supercooled Phase Transition in the Gravitational Wave Spectrum from a Cosmic String network	
+2304.02640	Liang	2023	A Test of Gravity with Pulsar Timing Arrays	
+2304.02718	McConville	2023	Anisotropic Distance Ladder in Pantheon+ Supernovae	
+2304.02996	Abellán	2023	Minihalos as probes of the inflationary spectrum: accurate boost factor calculation and new CMB constraints	
+2304.03058	Wicker	2023	A VLT/VIMOS view of two $Planck$ multiple-cluster systems: structure and galaxy properties	
+2304.03299	Flitter	2023	Magnetic Fields from Compensated Isocurvature Perturbations	
+2304.03358	Hegde	2023	A self-consistent semi-analytic model for Population III star formation in minihalos	
+2304.03419	Alvarez-Ríos	2023	The Effect of Boundary Conditions on Structure Formation in Fuzzy Dark Matter	
+2304.03643	Wang	2023	Triumvirate: A Python/C++ package for three-point clustering measurements	cosmo-software-ecosystem/references/physics-and-methods#two-point-and-higher-order-estimators; cosmo-software-ecosystem/references/surveys-and-data#two-point-and-higher-order-estimators
+2304.03647	Diego-Palazuelos	2023	Search for ultra-light axions with CMB polarization	
+2304.03750	Hill	2023	Did the Universe Reheat After Recombination?	
+2304.03788	Legin	2023	Posterior Sampling of the Initial Conditions of the Universe from Non-linear Large Scale Structures using Score-Based Generative Models	
+2304.03911	Zhang	2023	Kernel Selection for Gaussian Process in Cosmology: with Approximate Bayesian Computation Rejection and Nested Sampling	
+2304.04065	Choudhury	2023	Galileon inflation evades the no-go for PBH formation in the single-field framework	
+2304.04463	Dave	2023	Self-interactions of ULDM to the rescue?	
+2304.04489	Yao	2023	CSST WL preparation I: forecast the impact from non-Gaussian covariances and requirements on systematics-control	
+2304.04785	Porqueres	2023	Field-level inference of cosmic shear with intrinsic alignments and baryons	cosmo-beyond-two-point/references/physics-and-methods#forward-model-families; cosmo-beyond-two-point/references/systematics#baryons-and-intrinsic-alignments-in-field-level
+2304.04803	Linder	2023	Benchmarks of Dark Energy	
+2304.05050	Zhu	2023	Reionizing islands with inhomogeneous recombinations	
+2304.05134	Verwayen	2023	Aether Scalar Tensor (AeST) theory: Quasistatic spherical solutions and their phenomenology	
+2304.05196	MacCrann	2023	The Atacama Cosmology Telescope: Mitigating the impact of extragalactic foregrounds for the DR6 CMB lensing analysis	cosmo-cmb/skill#systematics-a-referee-checks; cosmo-cmb/references/physics-and-methods#quadratic-estimators; cosmo-cmb/references/surveys-and-data#act-dr6-final-act-cosmology-release; cosmo-cmb/references/systematics#foregrounds-in-lensing-reconstruction; cosmo-cmb/references/systematics#planck-pr4-camspec-rosenberg-et-al-2022-arxiv; cosmo-cmb/references/systematics#act-dr6-lensing-qu-et-al-2023-arxiv-2304-05202; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#simulations-that-carry-the-interpretation; cosmo-cmb-lss-cross-correlations/references/systematics#extragalactic-foregrounds-in-the-lensing
+2304.05202	Qu	2023	The Atacama Cosmology Telescope: A Measurement of the DR6 CMB Lensing Power Spectrum and its Implications for Structure Growth	cosmo-cmb/skill#what-an-expert-holds-in-mind; cosmo-cmb/skill#errors-that-recur; cosmo-cmb/references/open-questions#misconceptions-and-stale-claims; cosmo-cmb/references/physics-and-methods#gravitational-lensing-of-the-cmb; cosmo-cmb/references/physics-and-methods#quadratic-estimators; cosmo-cmb/references/physics-and-methods#blinding-practice; cosmo-cmb/references/physics-and-methods#conventions-and-community-splits; cosmo-cmb/references/results#lensing-reconstruction; +21 more: cosmo-cmb 20, observational-cosmology 1
+2304.05203	Madhavacheril	2023	The Atacama Cosmology Telescope: DR6 Gravitational Lensing Map and Cosmological Parameters	cosmo-cmb-lss-cross-correlations/skill#errors-that-recur; cosmo-cmb-lss-cross-correlations/references/open-questions#stale-claims-and-misconceptions; cosmo-cmb-lss-cross-correlations/references/physics-and-methods#what-is-quoted; cosmo-cmb-lss-cross-correlations/references/physics-and-methods#conventions-and-where-the-community-is-split; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#current; cosmo-weak-lensing/references/results#3x2pt-and-multi-probe
+2304.05519	Ondro	2023	The thermal history of the intergalactic medium at $3.9 \leq z \leq 4.3$	
+2304.05522	Cao	2023	Cosmological constraints from standardized non-CMB observations	
+2304.05666	Brandenberger	2023	Cosmic Strings from Thermal Inflation	
+2304.05855	García	2023	Analysis of the impact of broad absorption lines on quasar redshift measurements with synthetic observations	
+2304.05875	Käding	2023	Lensing with generalized symmetrons	
+2304.05892	Jangra	2023	Impact of dark matter spikes on the merger rates of Primordial Black Holes	
+2304.05928	Thiele	2023	Cosmological constraints from HSC Y1 lensing convergence PDF	cosmo-beyond-two-point/references/open-questions#not-verified; cosmo-beyond-two-point/references/results#higher-order-weak-lensing
+2304.05941	Das	2023	Indirect imprints of primordial non-Gaussianity on cosmic microwave background	
+2304.05978	Ballesteros	2024	Monomial warm inflation revisited	
+2304.06064	Williams	2023	Flashlights: Properties of Highly Magnified Images Near Cluster Critical Curves in the Presence of Dark Matter Subhalos	
+2304.06084	Echeverri	2023	Cosmology with one galaxy? -- The ASTRID model and robustness	cosmo-machine-learning/references/open-questions#misconceptions-and-stale-claims; cosmo-machine-learning/references/results#history-of-the-key-numbers; cosmo-machine-learning/references/systematics#simulator-dependence
+2304.06099	Conceição	2023	Fast emulation of cosmological density fields based on dimensionality reduction and supervised machine-learning	
+2304.06218	Armijo	2024	A new test of gravity -- I: Introduction to the method	
+2304.06308	Zu	2023	Exploring Mirror Twin Higgs Cosmology with Present and Future Weak Lensing Surveys	
+2304.06350	Jaraba	2023	Stochastic gravitational wave background constraints from Gaia DR3 astrometry	
+2304.06368	Babak	2023	Stochastic gravitational wave background from stellar origin binary black holes in LISA	
+2304.06425	Liu	2023	Revisiting Friedmann-like cosmology with torsion: newest constraints from high-redshift observations	
+2304.06429	Jiao	2023	Early Structure Formation from Cosmic String Loops in Light of Early JWST Observations	
+2304.06529	Li	2023	Cosmological application of the lens-redshift probability distribution with improved galaxy-scale gravitational lensing sample	
+2304.06680	Basu	2023	Addressing the self-interaction for ELDER dark matter from the 21-cm signal	
+2304.06693	Scolnic	2023	CATS: The Hubble Constant from Standardized TRGB and Type Ia Supernova Measurements	cosmo-distance-ladder-h0/skill#errors-that-recur; cosmo-distance-ladder-h0/references/open-questions#stale-or-wrong-claims-that-still-circulate; cosmo-distance-ladder-h0/references/physics-and-methods#formalism-sh0es; cosmo-distance-ladder-h0/references/physics-and-methods#primary-stellar-indicators; cosmo-distance-ladder-h0/references/results#local-distance-ladder-three-rung-geometry-stars; cosmo-distance-ladder-h0/references/systematics#sn-ia-standardisation-between-calibrators-and; cosmo-distance-ladder-h0/references/systematics#trgb-specific-effects; cosmo-distance-ladder-h0/references/systematics#error-budgets-term-by-term; +15 more: cosmo-distance-ladder-h0 15
+2304.06709	Lozanov	2025	Universal Gravitational Wave Signatures of Cosmological Solitons	
+2304.06746	Zenati	2023	Neutrino signals from Neutron Star implosions to Black Holes	
+2304.07085	Meiksin	2023	Observational constraints on the metagalactic Ly$α$ photon scattering rate at high redshift	
+2304.07184	Kawanaka	2023	Effects of Heat Conduction on Blocking off the Super-Eddington Growth of Black Holes at High Redshift	
+2304.07201	Gessey-Jones	2023	Signatures of Cosmic Ray Heating in 21-cm Observables	
+2304.07281	Wen	2023	Sweeping Horndeski Canvas: New Growth-Rate Parameterization for Modified-Gravity Theories	
+2304.07283	Lee	2024	Exploring the Non-Gaussianity of the Cosmic Infrared Background and Its Weak Gravitational Lensing	
+2304.07793	Zhang	2024	Dark matter search with CMB: a study of foregrounds	
+2304.07801	Firouzjahi	2023	Primordial Black Holes and Loops in Single-Field Inflation	
+2304.08104	PLUS Science Team	2023	GREX-PLUS Science Book	
+2304.08153	Shinohara	2023	Supermassive primordial black holes: a view from clustering of quasars at $z \sim 6$	
+2304.08192	Hwang	2023	The Universe is worth $64^3$ pixels: Convolution Neural Network and Vision Transformers for Cosmology	
+2304.08326	Meena	2023	Exotic Image Formation in Strong Gravitational Lensing by Clusters of Galaxies -- IV. Elliptical NFW Lenses and Hyperbolic Umbilics	
+2304.08393	LIGO Scientific Collaboration	2023	Search for gravitational-lensing signatures in the full third observing run of the LIGO-Virgo network	cosmo-multimessenger/deep/gw-lensing#step-4-search-for-strongly-lensed-pairs-the-lvk; cosmo-multimessenger/deep/gw-lensing#reading-list; cosmo-multimessenger/deep/gw-lensing#not-verified
+2304.08427	Moon	2023	First Detection of the BAO Signal from Early DESI Data	
+2304.08471	Dizgah	2023	Probing Dark Energy and Modifications of Gravity with Ground-Based Millimeter-Wavelength Line Intensity Mapping	
+2304.08731	Baxter	2023	The impact of halo concentration on the Sunyaev Zel'dovich effect signal from massive galaxy clusters	
+2304.09035	Einasto	2023	Evolution of matter and galaxy clustering in cosmological hydrodynamical simulations	
+2304.09041	Melin	2023	Joint measurement of the galaxy cluster pressure profile with Planck and SPT-SZ	
+2304.09142	Qiu	2023	Cosmology with Galaxy Cluster Properties using Machine Learning	
+2304.09166	Raghunathan	2023	A Cross-Internal Linear Combination Approach to Probe the Secondary CMB Anisotropies: Kinematic Sunyaev-Zel{'}dovich Effect and CMB Lensing	
+2304.09191	Espenshade	2023	Sample Variance in Cosmological Observations with a Narrow Field-of-View	
+2304.09192	Missaglia	2023	Investigating the large-scale environment of wide-angle tailed radio galaxies in the local Universe	
+2304.09193	Stopyra	2023	Towards Accurate Field-Level Inference of Massive Cosmic Structures	cosmo-simulations-mocks/skill#what-an-expert-holds-in-mind; cosmo-simulations-mocks/references/open-questions#which-dynamics-inside-field-level-inference; cosmo-simulations-mocks/references/open-questions#misconceptions-and-stale-claims; cosmo-simulations-mocks/references/physics-and-methods#approximate-methods-and-fast-mocks; cosmo-simulations-mocks/references/physics-and-methods#constrained-simulations-and-reconstructions-of; cosmo-simulations-mocks/references/results#accuracy-of-approximate-methods; cosmo-simulations-mocks/references/results#constrained-simulations-quantified-results; cosmo-simulations-mocks/references/results#history-of-the-key-numbers; +12 more: cosmo-simulations-mocks 8, cosmo-beyond-two-point 4
+2304.09198	Paranjape	2023	Model-agnostic cosmological constraints from the baryon acoustic oscillation feature in redshift space	
+2304.09474	Minoda	2023	Impact of the primordial fluctuation power spectrum on the reionization history	
+2304.09508	Ma	2023	POLAR -- I: linking the 21-cm signal from the epoch of reionization to galaxy formation	
+2304.09766	Czuchry	2023	On the energy flow of $λ$ in Hořava-Lifshitz cosmology	
+2304.09810	Chatterjee	2023	Warm Dark Matter constraints from the joint analysis of CMB, Lyman-$α$, and global 21 cm data	
+2304.09880	Lucie-Smith	2023	Halo assembly bias from a deep learning model of halo formation	
+2304.09895	Amruth	2023	Einstein rings modulated by wavelike dark matter from anomalies in gravitationally lensed images	
+2304.09959	Hibbard	2023	Fitting and Comparing Galactic Foreground Models for Unbiased 21-cm Cosmology	
+2304.10128	Cross	2023	Examining the Self-Interaction of Dark Matter through Central Cluster Galaxy Offsets	
+2304.10160	Khorasani	2023	Bayesian evidence and model selection approach for time-dependent dark energy	
+2304.10219	Robertson	2023	ACT-DR5 Sunyaev-Zel'dovich Clusters: weak lensing mass calibration with KiDS	cosmo-clusters/references/results#atacama-cosmology-telescope-sz-selected; cosmo-clusters/references/surveys-and-data#lensing-data-sets-used-for-mass-calibration; cosmo-clusters/deep/sz-selection-function#which-mass-scale-the-catalogue-masses-carry
+2304.10221	García	2024	Solitons and halos for self-interacting scalar dark matter	
+2304.10301	Kostić	2026	No evidence for p- or d-wave dark matter annihilation from local large-scale structure	
+2304.10315	Namikawa	2023	New probe of inflationary gravitational waves: cross-correlations of lensed primary CMB B-modes with large-scale structure	
+2304.10431	Reinecke	2023	Improved cosmic microwave background (de-)lensing using general spherical harmonic transforms	
+2304.10435	Huang	2023	Measuring the Hubble Constant Using Strongly Lensed Gravitational Wave Signals	cosmo-multimessenger/deep/gw-lensing#what-goes-wrong; cosmo-multimessenger/deep/gw-lensing#reading-list
+2304.10559	Inomata	2026	Synchronizing the Consistency Relation	
+2304.10565	Yuan	2023	2D k-th nearest neighbor statistics: a highly informative probe of galaxy clustering	
+2304.10601	Nugent	2024	The Host Galaxies of High Velocity Type Ia Supernovae	
+2304.10903	Tomberg	2023	Stochastic constant-roll inflation and primordial black holes	
+2304.11157	Peracaula	2023	Running vacuum in the Universe: phenomenological status in light of the latest observations, and its impact on the $σ_8$ and $H_0$ tensions	
+2304.11177	Lazar	2024	An analytic surface density profile for $Λ$CDM halos and gravitational lensing studies	
+2304.11540	Zhou	2023	Principal Component Analysis of Galaxy Clustering in Hyperspace of Galaxy Properties	
+2304.12013	Pohan	2023	Testing growth rate dependence in cosmological perturbation theory using scale-free models	
+2304.12336	Delos	2023	How an era of kination impacts substructure and the dark matter annihilation rate	
+2304.12338	Ferlito	2024	The MillenniumTNG Project: The impact of baryons and massive neutrinos on high-resolution weak gravitational lensing convergence maps	
+2304.12346	Delgado	2023	The MillenniumTNG Project: Intrinsic alignments of galaxies and halos	
+2304.12558	Frolovsky	2023	Production of primordial black holes in improved E-models of inflation	
+2304.12621	Kamada	2023	Evolution of Resonant Self-interacting Dark Matter Halos	
+2304.13053	Domènech	2025	Halo Formation from Yukawa Forces in the Very Early Universe	
+2304.13054	Chan	2023	Boson Star Normal Modes	
+2304.13064	Feldbrugge	2023	Complex evaluation of angular power spectra: Going beyond the Limber approximation	
+2304.13210	Er	2023	Plasma lensing with magnetic field and a small correction to the Faraday rotation measurement	
+2304.13304	Matsubara	2024	Integrated perturbation theory for cosmological tensor fields. III. Projection effects	
+2304.13570	Upsdell	2023	The XMM Cluster Survey: Exploring scaling relations and completeness of the Dark Energy Survey Year 3 redMaPPer cluster catalogue	
+2304.13576	Franciolini	2023	Stochastic gravitational-wave background at 3G detectors as a smoking gun for microscopic dark matter relics	
+2304.13637	Chakraborty	2023	Inflaton phenomenology via reheating in light of primordial gravitational waves and the latest BICEP/$Keck$ data	
+2304.13752	Risaliti	2023	Quasars as high-redshift standard candles	
+2304.13857	Sales	2023	Constraint on the chemical potentials of hydrogen and proton in recombination	
+2304.13945	Wang	2023	Constraints on the Local Cosmic Void from the Pantheon Supernovae Data	
+2304.14171	Pramanick	2025	Quantifying and mitigating the effect of snapshot interval in light-cone Epoch of Reionization 21-cm simulations	
+2304.14253	Fonseca	2024	The observed number counts in luminosity distance space	
+2304.14260	Iacconi	2023	Multi-field inflation with large scalar fluctuations: non-Gaussianity and perturbativity	
+2304.14432	Rose	2023	Inferring Warm Dark Matter Masses with Deep Learning	
+2304.14434	Korkidis	2023	Turnaround density evolution encodes cosmology in simulations	
+2305.00016	Krippendorf	2023	The eROSITA Final Equatorial-Depth Survey (eFEDS): A Machine Learning Approach to Infer Galaxy Cluster Masses from eROSITA X-ray Images	
+2305.00206	Dong	2023	Tomographic Alcock-Paczynski Test with Redshift-Space Correlation Function: Evidence for the Dark Energy Equation of State Parameter w>-1	
+2305.00268	Hansen	2023	A possible common explanation for several cosmic microwave background (CMB) anomalies: A strong impact of nearby galaxies on observed large-scale CMB fluctuations	
+2305.00404	Ding	2023	Fisher forecast for the BAO measurements from the CSST spectroscopic and photometric galaxy clustering	
+2305.00682	Saini	2023	Observational constraints on power law Starobinsky inflation	
+2305.00992	Hadzhiyska	2023	Interpreting Sunyaev-Zel'dovich observations with MillenniumTNG: Mass and environment scaling relations	
+2305.00993	Diemer	2023	Haunted haloes: tracking the ghosts of subhaloes lost by halo finders	
+2305.00999	Parashari	2023	Primordial power spectrum in light of JWST observations of high redshift galaxies	
+2305.01005	Dmitriev	2024	Self-similar growth of Bose stars	
+2305.01045	Li	2023	CLASS Data Pipeline and Maps for 40 GHz Observations through 2022	
+2305.01127	Navarro-Boullosa	2023	Bayesian analysis for rotational curves with $\ell$-boson stars as a dark matter component	
+2305.01142	Sugiyama	2023	First test of the consistency relation for the large-scale structure using the anisotropic three-point correlation function of BOSS DR12 galaxies (An explanatory video is available at https://youtu.be/Zi36ooLPhss.)	
+2305.01149	Yang	2023	Influence of the deviation of the matter power spectrum at small scales on the global 21-cm signal at cosmic dawn	
+2305.01223	Koksbang	2023	Cosmic backreaction and the mean redshift drift from symbolic regression	
+2305.01224	Koksbang	2023	Machine learning cosmic backreaction and its effects on observations	
+2305.01256	Murakami	2024	Impact of astrophysical effects on the dark matter mass constraint with 21cm intensity mapping	
+2305.01266	Alam	2023	Impact of tidal environment on galaxy clustering in GAMA	
+2305.01307	Andrae	2023	Constraints on the cosmological coupling of black holes from Gaia	
+2305.01383	Brax	2023	Extended Analysis of Neutrino-Dark Matter Interactions with Small-Scale CMB Experiments	
+2305.01389	Bera	2023	Atomic hydrogen scaling relations at $z \approx 0.35$	
+2305.01431	Ng	2023	A Geometric Probe of Cosmology -- II. Gravitational Lensing Time Delays and Quasar Reverberation Mapping Revisited	
+2305.01527	Firouzjahi	2024	Loop Corrections in Gravitational Wave Spectrum in Single Field Inflation	
+2305.01582	Cranmer	2023	Interpretable Machine Learning for Science with PySR and SymbolicRegression.jl	cosmo-machine-learning/references/physics-and-methods#interpretability-and-symbolic-regression; cosmo-machine-learning/deep/interpretability#symbolic-regression-of-a-smooth-target; cosmo-machine-learning/deep/interpretability#genetic-search-or-exhaustive-search; cosmo-machine-learning/deep/interpretability#numbers; cosmo-machine-learning/deep/interpretability#reading-list
+2305.01584	Osato	2024	Perturbation theory challenge for cosmological parameters estimation II.: Matter power spectrum in redshift space	
+2305.01587	Spence	2023	A search for the missing baryons with X--ray absorption lines towards the blazar 1ES 1553+113	cosmo-cosmic-web/skill#what-an-expert-holds-in-mind; cosmo-cosmic-web/references/open-questions#are-the-missing-baryons-found; cosmo-cosmic-web/references/open-questions#stale-claims-and-misconceptions; cosmo-cosmic-web/references/results#the-baryon-census; cosmo-cosmic-web/references/surveys-and-data#gas-in-filaments-x-ray-sz-radio-and-frb-data; cosmo-cosmic-web/deep/missing-baryons#step-1-write-the-census-as-an-integral-over; cosmo-cosmic-web/deep/missing-baryons#step-2-choose-the-ionisation-and-metallicity; cosmo-cosmic-web/deep/missing-baryons#step-5-test-an-x-ray-line-at-a-prior-redshift; +9 more: cosmo-cosmic-web 9
+2305.01672	Hotinli	2024	Probing the global 21-cm background by velocity-induced dipole and quadrupole anisotropies	
+2305.01695	Rykoff	2023	The Dark Energy Survey Six-Year Calibration Star Catalog	cosmo-photometry-photoz/skill#what-an-expert-holds-in-mind; cosmo-photometry-photoz/references/open-questions#stale-or-wrong-claims-that-circulate; cosmo-photometry-photoz/references/physics-and-methods#forward-calibration; cosmo-photometry-photoz/references/results#photometric-calibration-achieved; cosmo-photometry-photoz/references/results#history-what-superseded-what; cosmo-photometry-photoz/references/surveys-and-data#standards-and-reference-catalogues; cosmo-photometry-photoz/references/systematics#zero-point-and-flat-field-errors; cosmo-photometry-photoz/deep/photometric-calibration#step-2-select-calibration-stars; +7 more: cosmo-photometry-photoz 7
+2305.01913	Akita	2023	Constraints on dark matter-neutrino scattering from the Milky-Way satellites and subhalo modeling for dark acoustic oscillations	
+2305.01943	Appleby	2023	Cosmological Parameter Constraints from the SDSS Density and Momentum Power Spectra	
+2305.02122	Betts	2023	Machine Learning and Structure Formation in Modified Gravity	
+2305.02268	Eskilt	2023	Cosmoglobe DR1 results. II. Constraints on isotropic cosmic birefringence from reprocessed WMAP and Planck LFI data	
+2305.02318	Yin	2023	Testing charge quantization with axion string-induced cosmic birefringence	
+2305.02339	Dupuy	2023	Dynamic cosmography of the local Universe: Laniakea and five more watershed superclusters	
+2305.02353	Andreon	2023	Witnessing the intracluster medium assembly at the cosmic noon in JKCS041	
+2305.02365	Graham	2023	Cool Cores in Clusters of Galaxies in the Dark Energy Survey	
+2305.02430	Argüelles	2023	On the growth of supermassive black holes formed from the gravitational collapse of fermionic dark matter cores	
+2305.02490	Yan	2023	Delensing of Cosmic Microwave Background Polarization with machine learning	
+2305.02652	Zheng	2024	Angular power spectrum of gravitational-wave transient sources as a probe of the large-scale structure	
+2305.02703	Hassan	2023	JWST constraints on the UV luminosity density at cosmic dawn: implications for 21-cm cosmology	
+2305.02817	Sakr	2023	A trium test on beyond $Λ$CDM triggering parameters	
+2305.02846	Sakr	2023	Testing the hypothesis of a matter density discrepancy within LCDM model using multiple probes	
+2305.02863	Sakr	2023	Untying the growth index to relieve the $σ_8$ discomfort	
+2305.02880	Meena	2024	Gravitational lensing of gravitational waves: prospects for probing intermediate-mass black holes in galaxy lenses with global minima image	
+2305.02913	Sakr	2023	Extensions to $Λ$CDM at Intermediate Redshifts to Solve the Tensions ?	
+2305.03070	Giri	2026	Constraining $f_{NL}$ using the Large-Scale Modulation of Small-Scale Statistics	
+2305.03074	Prelogović	2023	Exploring the likelihood of the 21-cm power spectrum with simulation-based inference	cosmo-reionization-21cm/deep/eor-inference-modelling#erf-likelihood-or-gaussian-likelihood; cosmo-reionization-21cm/deep/eor-inference-modelling#numbers; cosmo-reionization-21cm/deep/eor-inference-modelling#reading-list
+2305.03077	Lucie-Smith	2024	Explaining dark matter halo density profiles with neural networks	
+2305.03082	Bartalucci	2023	CHEX-MATE: Constraining the origin of the scatter in galaxy cluster radial X-ray surface brightness profiles	
+2305.03408	Lei	2024	Black holes as the source of dark energy: a stringent test with high-redshift JWST AGNs	
+2305.03491	Franciolini	2024	One loop to rule them all: Perturbativity in the presence of ultra slow-roll dynamics	
+2305.03841	Zhang	2023	Phenomenology of wavelike vector dark matter nonminimally coupled to gravity	
+2305.03976	Liu	2023	The chromatic Point Spread Function of weak lensing measurement in Chinese Space Station survey Telescope	
+2305.04028	Karagiannis	2024	Multi-tracer power spectra and bispectra: Formalism	
+2305.04409	Lee	2023	An Observed Transition of Galaxy Spins on the Void Surfaces	
+2305.04464	Di Marco	2023	Toward robust detections of nanohertz gravitational waves	cosmo-early-universe-exotica/deep/sgwb-pta#phase-shifts-or-sky-scrambles; cosmo-early-universe-exotica/deep/sgwb-pta#numbers; cosmo-early-universe-exotica/deep/sgwb-pta#what-goes-wrong; cosmo-early-universe-exotica/deep/sgwb-pta#reading-list
+2305.04520	Jiang	2024	Minkowski Functionals of Large-Scale Structure as a Probe of Modified Gravity	
+2305.04564	Cuciti	2023	The Planck clusters in the LOFAR sky V. LoTSS-DR2: Mass - radio halo power correlation at low frequency	
+2305.04752	Niu	2024	Reconstruction of the dark energy scalar field potential by Gaussian process	
+2305.04924	Lewicki	2023	Primordial black holes from strong first-order phase transitions	
+2305.04946	Van Raamsdonk	2024	Suggestions of decreasing dark energy from supernova and BAO data	
+2305.04949	Bruton	2023	The Impact of Cosmic Variance on Inferences of Global Neutral Fraction Derived from Ly$α$ Luminosity Functions During Reionization	cosmo-reionization-21cm/deep/lya-emitters#luminosity-function-instead-of-equivalent-widths
+2305.04959	Chan	2024	The impact and response of minihalos and the inter-halo medium on cosmic reionization	
+2305.05067	Yang	2023	A quantitative comparison between velocity dependent SIDM cross sections constrained by the gravothermal and isothermal models	cosmo-neutrinos-dark-matter/deep/self-interacting-dm#step-2b-relaxed-haloes-the-isothermal-jeans; cosmo-neutrinos-dark-matter/deep/self-interacting-dm#numbers; cosmo-neutrinos-dark-matter/deep/self-interacting-dm#what-goes-wrong; cosmo-neutrinos-dark-matter/deep/self-interacting-dm#reading-list
+2305.05104	Balu	2023	Fisher matrix forecasts on the astrophysics of galaxies during the epoch of reionisation from the 21-cm power spectra	
+2305.05667	Wang	2023	New MGCAMB tests of gravity with CosmoMC and Cobaya	cosmo-dark-energy-modified-gravity/references/physics-and-methods#mu-sigma-eta; cosmo-dark-energy-modified-gravity/references/physics-and-methods#codes; cosmo-dark-energy-modified-gravity/references/surveys-and-data#public-products-useful-for-reanalysis; cosmo-software-ecosystem/references/open-questions#deprecated-or-superseded-codes; cosmo-software-ecosystem/references/physics-and-methods#modified-gravity-forks; cosmo-software-ecosystem/references/surveys-and-data#boltzmann-solvers-and-modified-gravity-forks; cosmo-software-ecosystem/references/surveys-and-data#frameworks-theory-code-likelihoods-samplers; cosmo-software-ecosystem/deep/modified-gravity-solvers#step-1-choose-what-the-code-is-told-a-theory-a; +7 more: cosmo-software-ecosystem 7
+2305.05690	Sato-Polito	2025	Exploring the spectrum of stochastic gravitational-wave anisotropies with pulsar timing arrays	
+2305.05694	Pfeifer	2023	A Local Universe model for constrained simulations	
+2305.05696	Wittenburg	2023	Hydrodynamical structure formation in Milgromian cosmology	
+2305.05790	Romero	2023	Inferences from surface brightness fluctuations of Zwicky 3146 via the Sunyaev-Zeldovich effect and X-ray observations	
+2305.06320	Lieu	2023	Scale invariant curvature perturbations from a spontaneously decaying scalar field	
+2305.06326	Levy	2023	A Foreground-Immune CMB-Cluster Lensing Estimator	cosmo-clusters/references/systematics#not-verified; cosmo-clusters/deep/cmb-cluster-lensing#step-1-the-signal-and-its-size; cosmo-clusters/deep/cmb-cluster-lensing#step-3-estimate-the-lensing-signal; cosmo-clusters/deep/cmb-cluster-lensing#step-5-turn-the-signal-into-a-mass; cosmo-clusters/deep/cmb-cluster-lensing#treatment-of-the-cluster-s-own-tsz; cosmo-clusters/deep/cmb-cluster-lensing#treatment-of-the-ksz; cosmo-clusters/deep/cmb-cluster-lensing#estimator; cosmo-clusters/deep/cmb-cluster-lensing#numbers; +2 more: cosmo-clusters 2
+2305.06347	Piras	2023	CosmoPower-JAX: high-dimensional Bayesian inference with differentiable cosmological emulators	cosmo-software-ecosystem/references/physics-and-methods#emulators; cosmo-software-ecosystem/references/results#samplers-documented-comparisons; cosmo-software-ecosystem/references/surveys-and-data#emulators
+2305.06350	Mancini	2023	On the degeneracies between baryons, massive neutrinos and f(R) gravity in Stage IV cosmic shear analyses	
+2305.06367	Kelly	2023	Constraints on the Hubble constant from Supernova Refsdal's reappearance	cosmo-multimessenger/skill#what-an-expert-holds-in-mind; cosmo-distance-ladder-h0/references/open-questions#time-delay-cosmography-after-the-mass-sheet; cosmo-distance-ladder-h0/references/physics-and-methods#blinding-practice; cosmo-distance-ladder-h0/references/results#one-step-routes-independent-of-the-ladder-and; cosmo-distance-ladder-h0/references/surveys-and-data#lensing-time-delays; cosmo-multimessenger/references/open-questions#lensed-supernovae-low-or-high; cosmo-multimessenger/references/physics-and-methods#lensed-transients-and-time-delay-cosmography; cosmo-multimessenger/references/results#lensed-transients-and-time-delays-pointer; +6 more: cosmo-multimessenger 3, cosmo-supernovae 2, cosmo-distance-ladder-h0 1
+2305.06377	Kelly	2023	The Magnificent Five Images of Supernova Refsdal: Time Delay and Magnification Measurements	
+2305.06392	Ribeiro	2024	Cosmological constraints on $R^2$-corrected Appleby-Battye model	
+2305.06405	Li	2023	FAST drift scan survey for HI intensity mapping: I. preliminary data analysis	
+2305.06440	Adi	2023	Constraining Primordial Magnetic Fields with Line-Intensity Mapping	
+2305.06514	Ma	2023	Skew spectrum and smoothed skewness of 21-cm signals from epoch of reionization	
+2305.06771	Oayda	2023	Testing the Cosmological Principle: On the Time Dilation of Distant Sources	
+2305.06792	Mallaby-Kay	2023	The Kinematic Sunyaev-Zel'dovich Effect with ACT, DES, and BOSS: a Novel Hybrid Estimator	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#estimators; cosmo-cmb-lss-cross-correlations/references/physics-and-methods#conventions-and-where-the-community-is-split; cosmo-cmb-lss-cross-correlations/references/results#detections-by-estimator
+2305.07018	Flöss	2024	Improving constraints on primordial non-Gaussianity using neural network based reconstruction	
+2305.07022	Baptista	2023	Measuring the Variance of the Macquart Relation in z-DM Modeling	cosmo-multimessenger/skill#what-an-expert-holds-in-mind; cosmo-multimessenger/references/physics-and-methods#scatter-and-the-likelihood; cosmo-multimessenger/references/results#baryon-census; cosmo-multimessenger/references/results#h0-from-the-dispersion-measure-redshift-relation; cosmo-multimessenger/references/surveys-and-data#growth-of-the-localised-sample-used-for; cosmo-multimessenger/references/systematics#fast-radio-bursts-host-and-milky-way-dispersion
+2305.07046	Wittor	2023	A morphological analysis of the substructures in radio relics	
+2305.07049	Sabti	2024	Insights from HST into Ultra-Massive Galaxies and Early-Universe Cosmology	
+2305.07056	Shmueli	2023	Mitigating the optical depth degeneracy in the cosmological measurement of neutrino masses using 21-cm observations	
+2305.07061	Röver	2023	Partition function approach to non-Gaussian likelihoods: physically motivated convergence criteria for Markov-chains	
+2305.07080	Lyskova	2023	X-ray surface brightness and gas density profiles of galaxy clusters up to 3*R500c with SRG/eROSITA	
+2305.07464	van Kampen	2023	The Spitzer Extragalactic Representative Volume Survey and DeepDrill extension: clustering of near-infrared galaxies	
+2305.07650	Krolewski	2024	Constraining primordial non-Gaussianity from DESI quasar targets and Planck CMB lensing	
+2305.07937	Yin	2023	Is Cosmic Birefringence model-dependent?	
+2305.07977	Ivanov	2023	Measuring $H_0$ with Spectroscopic Surveys	
+2305.08047	Hong	2023	Novel Cosmological Joint Constraints in Multidimensional Observables Space with Redshift-free Inferences	
+2305.08179	Zajaček	2023	Effect of extinction on quasar luminosity distances determined from UV and X-ray flux measurements	cosmo-distance-ladder-h0/references/alternative-distance-probes#the-claimed-deviation-from-lambdacdm-at-z-1-5
+2305.08593	Mondal	2023	Prospects for precision cosmology with the 21 cm signal from the dark ages	
+2305.08786	Shah	2024	Role of Future SNIa Data from Rubin LSST in Reinvestigating Cosmological Models	
+2305.08843	Avelino	2023	Halos of dark energy	
+2305.08895	Cruz	2023	Cold New Early Dark Energy pulls the trigger on the $H_0$ and $S_8$ tensions: a simultaneous solution to both tensions without new ingredients	
+2305.08899	Hadzhiyska	2023	Planting a Lyman alpha forest on AbacusSummit	cosmo-lyman-alpha/references/physics-and-methods#the-fluctuating-gunn-peterson-approximation-fgpa; cosmo-lyman-alpha/references/surveys-and-data#fast-mocks-for-3d-analyses; cosmo-lyman-alpha/references/surveys-and-data#where-the-public-products-are; cosmo-lyman-alpha/references/systematics#d2-small-scale-non-linearity-in-full-shape-fits; cosmo-lyman-alpha/deep/validation-mocks-blinding#step-3-map-to-optical-depth-and-redshift-space; cosmo-lyman-alpha/deep/validation-mocks-blinding#step-4-tune-the-free-parameters-to-measured; cosmo-lyman-alpha/deep/validation-mocks-blinding#which-mock-family-for-which-test; cosmo-lyman-alpha/deep/validation-mocks-blinding#numbers; +2 more: cosmo-lyman-alpha 2
+2305.08903	Kvasiuk	2024	An Auto-Differentiable Likelihood Pipeline for the Cross-Correlation of CMB and Large-Scale Structure due to the Kinetic Sunyaev-Zeldovich Effect	
+2305.08931	Murokoshi	2023	Mitigating Cosmic Microwave Background Shadow Degradation of Tensor-to-scalar Ratio Measurements through Map-based Studies	
+2305.08943	Lin	2025	Cosmology of Single Species Hidden Dark Matter	
+2305.09075	Thompson	2023	Evolution of Cosmological Parameters and Fundamental Constants in a Flat Quintessence Cosmology: A Dynamical Alternative to ΛCDM	
+2305.09337	Choustikov	2023	Optimizing the Evolution of Perturbations in the $\Lambda$CDM Universe	cosmo-theory-foundations/deep/eft-perturbation-theory#eds-kernels-or-exact-time-dependence; cosmo-theory-foundations/deep/eft-perturbation-theory#numbers; cosmo-theory-foundations/deep/eft-perturbation-theory#reading-list
+2305.09367	Lee	2026	Environmental Decoupling: Reconciling SNe Ia Time Dilation with Null Variations of $α$	
+2305.09372	Ginat	2024	Frequency-Domain Distribution of Astrophysical Gravitational-Wave Backgrounds	
+2305.09630	Karam	2023	Primordial black holes and inflation from double-well potentials	
+2305.09637	Contreras	2023	Consistent clustering and lensing of SDSS-III BOSS galaxies with an extended abundance matching formalism	cosmo-galaxy-halo-connection/skill#what-an-expert-holds-in-mind; cosmo-galaxy-halo-connection/references/open-questions#lensing-is-low-cosmology-or-galaxy-halo; cosmo-galaxy-halo-connection/references/open-questions#misconceptions-and-stale-claims; cosmo-galaxy-halo-connection/references/results#clustering-plus-lensing-lensing-is-low-and; cosmo-galaxy-halo-connection/references/systematics#assembly-bias-and-secondary-dependencies
+2305.09710	Salcido	2023	SP(k) -- A hydrodynamical simulation-based model for the impact of baryon physics on the non-linear matter power spectrum	cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-simulations-mocks/references/results#baryonic-suppression-of-the-matter-power; cosmo-simulations-mocks/references/surveys-and-data#hydrodynamical-suites-galaxy-formation; cosmo-simulations-mocks/references/surveys-and-data#public-access-status-and-what-comes-next; cosmo-weak-lensing/references/systematics#baryonic-feedback; cosmo-weak-lensing/deep/baryonic-feedback#route-f-calibrate-the-feedback-model-with-gas; cosmo-weak-lensing/deep/baryonic-feedback#reading-list
+2305.09720	Padmanabhan	2024	The HI intensity mapping power spectrum: insights from recent measurements	
+2305.09733	Angelinelli	2023	On the redshift evolution of the baryon and gas fraction in simulated groups and clusters of galaxies	cosmo-clusters/deep/gas-mass-fraction; cosmo-clusters/deep/gas-mass-fraction#step-5-set-the-depletion-prior-from-simulations; cosmo-clusters/deep/gas-mass-fraction#reading-list
+2305.09816	Cyr	2023	Constraints on the spectral signatures of superconducting cosmic strings	
+2305.09827	Preston	2023	A non-linear solution to the $S_8$ tension II: Analysis of DES Year 3 cosmic shear	cosmo-weak-lensing/references/systematics#baryonic-feedback
+2305.09882	Zegeye	2023	Measuring $μ$-Distortions from the Thermal Sunyaev-Zeldovich effect	
+2305.09888	Shim	2023	Cluster-counterpart Voids: Void Identification from Galaxy Density Field	
+2305.10030	Dainotti	2023	Reducing the uncertainty on the Hubble constant up to 35\% with an improved statistical analysis: different best-fit likelihoods for Supernovae Ia, Baryon Acoustic Oscillations, Quasars, and Gamma-Ray Bursts	
+2305.10193	Chandran	2023	An improved Compton parameter map of thermal Sunyaev-Zeldovich effect from Planck PR4 data	
+2305.10315	Parichha	2023	WIMP decay as a possible Warm Dark Matter model	
+2305.10340	Kendall	2023	Aspherical ULDM Collapse: Variation in the Core-Halo Mass Relation	
+2305.10426	Brodzeller	2023	Performance of the Quasar Spectral Templates for the Dark Energy Spectroscopic Instrument	cosmo-data-pipelines/references/physics-and-methods#redshift-fitting-classification-and-visual; cosmo-data-pipelines/references/results#history-what-superseded-what
+2305.10428	Sinigaglia	2024	Field-level Lyman-alpha forest modelling in redshift space via augmented non-local Fluctuating Gunn-Peterson Approximation	
+2305.10487	Peng	2023	Precise self-calibration of interloper bias in spectroscopic surveys	
+2305.10488	Mastrogiovanni	2023	A novel approach to infer population and cosmological properties with gravitational waves standard sirens and galaxy surveys	
+2305.10597	Jung	2024	Quijote-PNG: The Information Content of the Halo Mass Function	
+2305.11396	Vázquez	2024	Coupled Multi Scalar Field Dark Energy	
+2305.11431	Wang	2023	(DarkAI) Mapping the large-scale density field of dark matter using artificial intelligence	
+2305.11441	Yoshiura	2023	EDGES and JWST with 21cm global signal emulator	
+2305.11869	Qu	2023	Photo-zSNthesis: Converting Type Ia Supernova Lightcurves to Redshift Estimates via Deep Learning	
+2305.11935	Hadzhiyska	2023	Synthetic light cone catalogues of modern redshift and weak lensing surveys with AbacusSummit	cosmo-simulations-mocks/deep/light-cones-survey-mocks#step-4-compute-the-lensing-fields-born-or-ray; cosmo-simulations-mocks/deep/light-cones-survey-mocks#reading-list
+2305.11950	Tully	2023	The Hubble Constant: A Historical Review	
+2305.11956	Karim	2023	On the impact of the galaxy window function on cosmological parameter estimation	
+2305.12222	Zhang	2023	AI-assisted super-resolution cosmological simulations III: Time evolution	
+2305.12325	Chen	2023	Growth of curvature perturbations for PBH formation \& detectable GWs in non-minimal curvaton scenario revisited	
+2305.12750	Dev	2023	Galaxy And Mass Assembly (GAMA): The group HI mass as a function of halo mass	
+2305.12812	Murakami	2024	Non-Linearity-Free prediction of the growth-rate $fσ_8$ using Convolutional Neural Networks	
+2305.12819	Perivolaropoulos	2023	On the isotropy of SnIa absolute magnitudes in the Pantheon+ and SH0ES samples	
+2305.12830	Pal	2023	Revisiting coupled CDM-massive neutrino perturbations in diverse cosmological backgrounds	
+2305.12989	Di Valentino	2023	Impact of the damping tail on neutrino mass constraints	
+2305.13023	Kasai	2025	Clustering of Primordial Black Holes from QCD Axion Bubbles	
+2305.13354	Saga	2023	The gravitational force field of proto-pancakes	
+2305.13380	Schaller	2023	SWIFT: A modern highly-parallel gravity and smoothed particle hydrodynamics solver for astrophysical and cosmological applications	cosmo-simulations-mocks/references/physics-and-methods#n-body-methods-and-codes; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-simulations-mocks/references/physics-and-methods#neutrino-and-modified-gravity-simulations; cosmo-simulations-mocks/references/surveys-and-data#hydrodynamical-suites-galaxy-formation; cosmo-simulations-mocks/references/surveys-and-data#public-access-status-and-what-comes-next
+2305.13381	Gorji	2023	Spin-2 dark matter from inflation	
+2305.13382	Ferrante	2023	Primordial black holes in the curvaton model: possible connections to pulsar timing arrays and dark matter	
+2305.13415	Yin	2023	Indirect Detection of Decaying Dark Matter with High Angular Resolution: Case for axion search by IRCS at Subaru Telescope	
+2305.13429	Picker	2023	Constraints on late-forming exploding black holes	
+2305.13771	Tugay	2023	Continuous Filament Network of the Local Universe	
+2305.13834	González-Nuevo	2026	Methodological refinement of the submillimeter galaxy cross-correlation function measurements and their uncertainty estimation	
+2305.13835	Cueli	2024	Methodological refinement of the submillimeter galaxy magnification bias. I. Cosmological analysis with a single redshift bin	
+2305.13836	Bonavera	2024	Methodological refinement of the submillimeter galaxy magnification bias. II. Cosmological analysis with tomography	
+2305.13974	Gandolfi	2023	Looking for Traces of Non-minimally Coupled Dark Matter in the X-COP Galaxy Clusters Sample	
+2305.13976	Naokawa	2023	Gravitational lensing effect on cosmic birefringence	
+2305.14166	Allali	2023	Dark Sectors with Mass Thresholds Face Cosmological Datasets	
+2305.14238	D'Agostino	2023	Role of spatial curvature in the primordial gravitational wave power spectrum	
+2305.14305	González	2023	Observational constraints on Yukawa cosmology and connection with black hole shadows	
+2305.14421	Malz	2023	Are classification metrics good proxies for SN Ia cosmological constraining power?	
+2305.14435	Sharon	2024	Reassessing the Constraints from SH0ES Extragalactic Cepheid Amplitudes on Systematic Blending Bias	
+2305.14646	Sohn	2023	High-resolution CMB bispectrum estimator with flexible modal basis	
+2305.14862	Muñoz-Echeverría	2023	Galaxy cluster mass bias from projected mass maps: The Three Hundred-NIKA2 LPSZ twin samples	
+2305.15100	Liu	2024	Distinguishing the nanohertz gravitational-wave sources by the observations of compact dark matter subhalos	
+2305.15238	Fumagalli	2024	Superhorizon isocurvature fluctuations relax tensions	
+2305.15280	Das	2023	A Unique Approach to Classify Inflationary Potentials	
+2305.15335	Wagenveld	2023	The cosmic radio dipole: Bayesian estimators on new and old radio surveys	
+2305.15378	Giarè	2023	Inflationary Potential as seen from Different Angles: Model Compatibility from Multiple CMB Missions	
+2305.15406	Lizancos	2023	The Impact of Anisotropic Redshift Distributions on Angular Clustering	
+2305.15462	Hotinli	2023	Transverse velocities and matter gradient correlations: a new signal and a new challenge to moving-lens analyses	
+2305.15466	Schaeffer	2023	BEoRN: A fast and flexible framework to simulate the epoch of reionisation and cosmic dawn	
+2305.15736	Banerjee	2023	Non-thermal warm dark matter limits from small-scale structure	
+2305.15871	Huang	2023	Learning Robust Statistics for Simulation-based Inference under Model Misspecification	cosmo-machine-learning/references/systematics#model-misspecification-and-out-of-distribution
+2305.15893	Duncan	2024	Can we constrain structure growth from galaxy proper motions?	
+2305.15946	Li	2023	Detector induced anisotropies on the angular distribution of gravitational wave sources and opportunities of constraining horizon scale anisotropies	
+2305.16084	Heinesen	2023	Bulk flows in the local Universe and the importance of relativistic effects	cosmo-peculiar-velocities/references/open-questions#is-the-bulk-flow-at-150-250-h-1mpc-anomalous; cosmo-peculiar-velocities/references/results#how-to-read-the-record; cosmo-tensions-anomalies/references/systematics#bulk-flow
+2305.16134	Sellentin	2023	Almanac: MCMC-based signal extraction of power spectra and maps on the sphere	
+2305.16176	Yang	2024	A Parametric Model for Self-Interacting Dark Matter Halos	
+2305.16177	Ebrahimian	2023	Towards A Realistic Dipole Cosmology: The Dipole $Λ$CDM Model	
+2305.16200	Doughty	2023	Convergence of small scale Ly$α$ structure at high-$z$ under different reionization scenarios	
+2305.16278	Raccanelli	2023	Power spectrum in the cave	
+2305.16290	Escamilla	2023	Model-independent reconstruction of the Interacting Dark Energy Kernel: Binned and Gaussian process	
+2305.16387	Tomasetti	2023	A new measurement of the expansion history of the Universe at z=1.26 with cosmic chronometers in VANDELS	
+2305.16624	Seto	2023	Variation of the fine structure constant in the light of recent helium abundance measurement	
+2305.16810	Cheng	2024	Primordial perturbations from ultra-slow-roll single-field inflation with quantum loop effects	
+2305.16865	Specogna	2024	Exploring the Growth Index $γ_L$: Insights from Different CMB Dataset Combinations and Approaches	
+2305.16919	Giarè	2023	CMB Anomalies and the Hubble Tension	
+2305.17132	Halder	2023	Beyond 3$\times$2-point cosmology: the integrated shear and galaxy 3-point correlation functions	
+2305.17158	Santos-Olmsted	2023	The Galaxy Assembly and Interaction Neural Networks (GAINN) for high-redshift JWST observations	
+2305.17160	Dessert	2023	Limits from the grave: resurrecting Hitomi for decaying dark matter and forecasting leading sensitivity for XRISM	
+2305.17161	Dax	2023	Flow Matching for Scalable Simulation-Based Inference	cosmo-machine-learning/references/physics-and-methods#neural-posterior-likelihood-and-ratio-estimation
+2305.17173	Dark Energy Survey	2023	DES Y3 + KiDS-1000: Consistent cosmology combining cosmic shear surveys	cosmo-weak-lensing/skill#what-an-expert-holds-in-mind; cosmo-statistics-inference/references/physics-and-methods#what-the-comparisons-found; cosmo-statistics-inference/references/physics-and-methods#where-it-appears; cosmo-statistics-inference/references/physics-and-methods#combining-probes-and-correlated-datasets; cosmo-statistics-inference/references/results#projection-prior-volume-effects-documented; cosmo-statistics-inference/references/results#tension-metrics-on-the-same-data; cosmo-statistics-inference/references/results#lensing-against-the-cmb-by-metric; cosmo-statistics-inference/references/surveys-and-data#des; +20 more: cosmo-weak-lensing 11, cosmo-statistics-inference 8, cosmo-tensions-anomalies 1
+2305.17243	de Jaeger	2023	The pursuit of the Hubble Constant using Type II Supernovae	
+2305.17722	Bisnovatyi-Kogan	2023	Eliminating the Hubble Tension in the Presence of the Interconnection between Dark Energy and Matter in the Modern Universe	
+2305.17973	Mastrogiovanni	2023	ICAROGW: A python package for inference of astrophysical population properties of noisy, heterogeneous and incomplete observations	cosmo-multimessenger/references/physics-and-methods#codes-and-pipelines
+2305.18003	Peron	2023	Clustering of binary black hole mergers: a detailed analysis of the EAGLE+MOBSE simulation	
+2305.18140	Kawaguchi	2023	Highly asymmetric probability distribution from a finite-width upward step during inflation	
+2305.18184	Galloni	2023	Unraveling the CMB lack-of-correlation anomaly with the cosmological gravitational wave background	
+2305.18293	Kozhikkal	2024	Mass-redshift dependency of Supermassive Black Hole Binaries for the Gravitational Wave Background	
+2305.18517	Erschfeld	2024	Dark matter vorticity and velocity dispersion from truncated Dyson$\unicode{x2013}$Schwinger equations	
+2305.18540	Boudon	2024	Gravitational waves from binary black holes in a self-interacting scalar dark matter cloud	
+2305.18544	Rezaei	2023	Evidence of dynamical dark energy in a non-flat universe: current and future observations	
+2305.18591	Macedo	2026	Cosmological Constraints on $Λ$(t)CDM Models	
+2305.18629	Liempi	2023	Origin of supermassive black holes: predictions for the black hole population	
+2305.18645	Nielsen	2023	Domain Walls of Low Tension in Cosmology	
+2305.18873	Ye	2023	Shape of CMB lensing in the early dark energy cosmology	
+2305.18899	Vardanyan	2023	Modeling and testing screening mechanisms in the laboratory and in space	
+2305.19064	Cabayol-Garcia	2023	A neural network emulator for the Lyman-$α$ 1D flux power spectrum	cosmo-lyman-alpha/references/physics-and-methods#emulators-and-their-parameterisations; cosmo-lyman-alpha/references/physics-and-methods#codes; cosmo-lyman-alpha/references/surveys-and-data#hydrodynamical-suites; cosmo-lyman-alpha/references/systematics#simulation-and-emulator-systematics-for-p1d; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamical-simulations-for-the-lyalpha; cosmo-simulations-mocks/references/results#lyalpha-simulation-accuracy; cosmo-simulations-mocks/references/results#history-of-the-key-numbers; cosmo-simulations-mocks/references/surveys-and-data#hydrodynamical-suites-for-the-lyalpha-forest; +5 more: cosmo-software-ecosystem 4, cosmo-lyman-alpha 1
+2305.19151	Teodori	2023	Host group degeneracy in gravitational lensing time delay determination of $H_0$	
+2305.19257	Hooshangi	2023	Tail diversity from inflation	
+2305.19263	Fumagalli	2025	Absence of one-loop effects on large scales from small scales in non-slow-roll dynamics	
+2305.19628	Contreras	2023	On the origin of the evolution of the halo occupation distribution	
+2305.19634	Liu	2024	Probing Cosmic Background Dynamics with a Cosmological-model-independent Method	
+2305.19668	Dainotti	2023	Quasars: standard candles up to z=7.5 with the precision of Supernovae Ia	
+2305.19714	Jin	2024	The Taiji-TianQin-LISA network: Precisely measuring the Hubble constant using both bright and dark sirens	
+2305.19817	Del Popolo	2023	On the effect of angular momentum on the prompt cusp formation via the gravitational collapse	
+2305.19914	Palmese	2023	A standard siren measurement of the Hubble constant using GW170817 and the latest observations of the electromagnetic counterpart afterglow	cosmo-multimessenger/skill#what-an-expert-holds-in-mind; cosmo-multimessenger/references/open-questions#what-does-gw170817-say-about-h0; cosmo-multimessenger/references/open-questions#misconceptions-and-stale-claims; cosmo-multimessenger/references/physics-and-methods#breaking-the-inclination-degeneracy-with; cosmo-multimessenger/references/results#bright-siren-gw170817; cosmo-multimessenger/references/results#lvk-collaboration-results-flat-lambdacdm; cosmo-multimessenger/references/results#lvk-h0-with-sirens; cosmo-multimessenger/references/results#gw170817-with-electromagnetic-inclination; +1 more: cosmo-multimessenger 1
+2305.19950	Li	2023	Primordial Non-Gaussianity $f_{\mathrm{NL}}$ and Anisotropies in Scalar-Induced Gravitational Waves	
+2305.20038	Yin	2023	Cosmic-Dawn 21-cm Signal from Dynamical Dark Energy	
+2305.20066	Klein	2023	RASS-MCMF: A full-sky X-ray selected galaxy cluster catalog	
+2305.20075	Kousha	2024	The Effective Field Theory of Large Scale Structures of a Fuzzy Dark Matter Universe	
+2306.00070	Murakami	2023	Leveraging SN Ia spectroscopic similarity to improve the measurement of $H_0$	
+2306.00388	Lai	2024	Faster cosmological analysis with power spectrum without simulations	
+2306.00454	Takahashi	2023	Impact of big bang nucleosynthesis on the H0 tension	cosmo-bbn/references/open-questions#bbn-and-the-hubble-tension
+2306.00487	Umeda	2023	JWST Measurements of Neutral Hydrogen Fractions and Ionized Bubble Sizes at $z=7-12$ Obtained with Ly$\alpha$ Damping Wing Absorptions in 27 Bright Continuum Galaxies	cosmo-reionization-21cm/references/physics-and-methods#damping-wings; cosmo-reionization-21cm/references/results#neutral-fraction-against-redshift; cosmo-reionization-21cm/references/results#neutral-fraction-near-z-7; cosmo-reionization-21cm/references/surveys-and-data#quasar-galaxy-and-cmb-data-used-for-the; cosmo-reionization-21cm/references/systematics#damping-wings
+2306.00808	Raccanelli	2023	The observed power spectrum & frequency-angular power spectrum	
+2306.00829	Cowie	2023	Diffuse Sources, Clustering and the Excess Anisotropy of the Radio Synchrotron Background	
+2306.00918	Iacconi	2023	Novel CMB constraints on the $α$ parameter in alpha-attractor models	
+2306.00969	Akitsu	2023	Quadratic shape biases in three-dimensional halo intrinsic alignments	
+2306.01046	Lovell	2023	Halo assembly in cold and warm dark matter during the JWST frontier epoch	
+2306.01234	Costa	2023	A bias using the ages of the oldest astrophysical objects to address the Hubble tension	
+2306.01291	Kaneta	2023	Misalignment mechanism for a mass-varying vector boson	
+2306.01516	Yan	2023	Lensing reconstruction from the cosmic microwave background polarization with machine learning	
+2306.01568	Van Cuyck	2023	CONCERTO: Extracting the power spectrum of the [C II ] emission line	cosmo-reionization-21cm/deep/line-intensity-mapping#step-1-clean-the-time-streams-and-make-maps; cosmo-reionization-21cm/deep/line-intensity-mapping#step-2-estimate-the-power-spectrum-without-a; cosmo-reionization-21cm/deep/line-intensity-mapping#choices-and-what-they-cost; cosmo-reionization-21cm/deep/line-intensity-mapping#numbers; cosmo-reionization-21cm/deep/line-intensity-mapping#what-goes-wrong; cosmo-reionization-21cm/deep/line-intensity-mapping#reading-list
+2306.01576	Pareek	2024	Non-canonical Higgs inflation	
+2306.01593	Li	2023	IDECAMB: an implementation of interacting dark energy cosmology in CAMB	cosmo-dark-energy-modified-gravity/deep/interacting-dark-energy#step-3-make-the-perturbations-stable; cosmo-dark-energy-modified-gravity/deep/interacting-dark-energy#reading-list
+2306.01696	Ishikawa	2023	Robustness of Baryon Acoustic Oscillations Measurements with Photometric Redshift Uncertainties	
+2306.01715	Wittman	2023	A New Galaxy Cluster Merger Capable of Probing Dark Matter: Abell 56	
+2306.01717	Aguilar-Arevalo	2024	Confirmation of the spectral excess in DAMIC at SNOLAB with skipper CCDs	
+2306.01844	Buen-Abad	2023	Stepped Partially Acoustic Dark Matter: Likelihood Analysis and Cosmological Tensions	
+2306.02039	Mohapatra	2025	In Search of Global 21-cm Signal using Artificial Neural Network in light of ARCADE 2	
+2306.02758	Stamou	2023	Exploring Critical Overdensity Thresholds in Inflationary Models of Primordial Black Holes Formation	
+2306.02885	Wilkins	2023	Stochastic Processes in Mesoscale Physics and the Early Universe	
+2306.02993	Gao	2023	On the asymptotic connection between full- and flat-sky angular correlators	
+2306.03015	Atayde	2023	$f(Q)$-gravity and neutrino physics	
+2306.03031	Bosi	2023	Constraining extended cosmologies with GW$\times$LSS cross-correlations	
+2306.03087	Libanore	2023	Signatures of primordial black holes in gravitational wave clustering	
+2306.03124	Malavasi	2023	The cosmic web around the Coma cluster from constrained cosmological simulations: I. Filaments connected to Coma at $z = 0$	
+2306.03127	Patki	2023	Improved Modeling of the Kinematic Sunyaev-Zel'dovich Projected-Fields signal and its Cosmological Dependence	cosmo-cmb-lss-cross-correlations/deep/ksz-gas-profiles#step-7-the-projected-field-estimator; cosmo-cmb-lss-cross-correlations/deep/ksz-gas-profiles#what-goes-wrong; cosmo-cmb-lss-cross-correlations/deep/ksz-gas-profiles#reading-list
+2306.03137	Novell-Masot	2024	On approximations of the redshift-space bispectrum and power spectrum multipoles covariance matrix	
+2306.03144	Ho	2023	MF-Box: Multi-fidelity and multi-scale emulation for the matter power spectrum	
+2306.03149	Chatterjee	2023	Predictions of the 21cm global signal in the JWST and ALMA era	
+2306.03154	Zhumabek	2023	Connecting Primordial Gravitational Waves and Dark Energy	
+2306.03156	Hutter	2023	On the general nature of 21cm-Lyman-$α$ emitters cross-correlations during reionisation	
+2306.03777	Xhakaj	2023	Cluster Cosmology Without Cluster Finding	
+2306.03875	Bassi	2023	21 cm Power Spectrum for Bimetric Gravity and its Detectability with SKA1-Mid Telescope	
+2306.03903	Carr	2024	Observational Evidence for Primordial Black Holes: A Positivist Perspective	
+2306.03915	Philcox	2023	Optimal Estimation of the Binned Mask-Free Power Spectrum, Bispectrum, and Trispectrum on the Full Sky: Tensor Edition	
+2306.03926	Chiang	2023	Corrected SFD: A More Accurate Galactic Dust Map with Minimal Extragalactic Contamination	cosmo-photometry-photoz/references/open-questions#which-dust-map; cosmo-photometry-photoz/references/physics-and-methods#milky-way-extinction; cosmo-photometry-photoz/references/results#history-what-superseded-what; cosmo-photometry-photoz/references/surveys-and-data#standards-and-reference-catalogues; cosmo-photometry-photoz/references/systematics#galactic-extinction; cosmo-photometry-photoz/deep/chromatic-extinction#step-1-pick-the-reddening-map-and-know-its-unit; cosmo-photometry-photoz/deep/chromatic-extinction#step-6-test-the-map-against-the-extragalactic; cosmo-photometry-photoz/deep/chromatic-extinction#choices-and-what-they-cost; +3 more: cosmo-photometry-photoz 3
+2306.03966	Lu	2023	The Structure and Dynamics of Massive High-$z$ Cosmic-Web Filaments: Three Radial Zones in Filament Cross-Sections	
+2306.04024	Schaye	2023	The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys	cosmo-simulations-mocks/skill#what-an-expert-holds-in-mind; cosmo-simulations-mocks/references/open-questions#initial-conditions-late-3lpt-or-early-low-order; cosmo-simulations-mocks/references/open-questions#can-a-baryonified-gravity-only-run-replace; cosmo-simulations-mocks/references/open-questions#misconceptions-and-stale-claims; cosmo-simulations-mocks/references/physics-and-methods#initial-conditions; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-simulations-mocks/references/physics-and-methods#light-cones-and-survey-realism; cosmo-simulations-mocks/references/physics-and-methods#neutrino-and-modified-gravity-simulations; +9 more: cosmo-simulations-mocks 8, cosmo-weak-lensing 1
+2306.04053	Lewis	2023	Detection of the Cosmological Time Dilation of High Redshift Quasars	
+2306.04213	Bonvin	2024	A case study for measuring the relativistic dipole of a galaxy cross-correlation with the Dark Energy Spectroscopic Instrument	
+2306.04577	John	2023	Cosmological significance of the early bright galaxies observed with JWST	
+2306.04674	Esteban	2024	Milky Way satellite velocities reveal the Dark Matter power spectrum at small scales	
+2306.04684	Padmanabhan	2023	Alleviating the need for exponential evolution of JWST galaxies in 10$^{10} M_{\odot}$ haloes at $z > 10$ by a modified $Λ$CDM power spectrum	
+2306.04689	Dai	2024	Multiscale Flow for Robust and Optimal Cosmological Analysis	
+2306.04692	Steinwandel	2023	Towards cosmological simulations of the magnetized intracluster medium with resolved Coulomb collision scale	
+2306.04694	Gouin	2023	Soft X-ray emission from warm gas in IllustrisTNG circum-cluster environments	
+2306.05132	H.E.S.S.	2023	Constraints on the Intergalactic Magnetic Field Using Fermi-LAT and H.E.S.S. Blazar Observations	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/open-questions#primordial-magnetic-fields; cosmo-early-universe-exotica/references/physics-and-methods#primordial-magnetic-fields; cosmo-early-universe-exotica/references/results#primordial-magnetic-fields; cosmo-early-universe-exotica/references/results#history-of-key-numbers; cosmo-early-universe-exotica/references/systematics#energy-injection-and-magnetic-field-limits
+2306.05354	Nandi	2023	The correlations between galaxy properties in different environments of the cosmic web	
+2306.05364	Su	2026	Primordial black hole clustering from spectator fields for interpreting the JWST observations	
+2306.05383	Slepian	2024	Algorithm to Produce a Density Field with Given Two, Three, and Four-Point Correlation Functions	
+2306.05450	Ruchika	2024	A gravitational constant transition within cepheids as supernovae calibrators can solve the Hubble tension	
+2306.05466	Khaire	2023	Can the Low Redshift Lyman Alpha Forest Constrain AGN Feedback Models?	
+2306.05471	Bird	2023	PRIYA: A New Suite of Lyman-alpha Forest Simulations for Cosmology	cosmo-lyman-alpha/references/physics-and-methods#emulators-and-their-parameterisations; cosmo-lyman-alpha/references/physics-and-methods#codes; cosmo-lyman-alpha/references/surveys-and-data#hydrodynamical-suites; cosmo-lyman-alpha/references/systematics#b5-relics-of-patchy-reionisation; cosmo-lyman-alpha/references/systematics#b6-helium-reionisation; cosmo-simulations-mocks/references/open-questions#lyalpha-simulations-which-missing-physics; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamical-simulations-for-the-lyalpha; cosmo-simulations-mocks/references/physics-and-methods#emulators; +7 more: cosmo-simulations-mocks 4, cosmo-lyman-alpha 3
+2306.05473	Papanikolaou	2023	Constraining supermassive primordial black holes with magnetically induced gravitational waves	
+2306.05474	Mergulhão	2023	The Effective Field Theory of Large-Scale Structure and Multi-tracer II: redshift space and realistic tracers	
+2306.05492	Kugel	2023	FLAMINGO: Calibrating large cosmological hydrodynamical simulations with machine learning	cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-clusters/deep/gas-mass-fraction#step-5-set-the-depletion-prior-from-simulations; cosmo-clusters/deep/gas-mass-fraction#reading-list; cosmo-simulations-mocks/deep/hydro-subgrid-calibration; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-2-choose-the-targets-and-the-free; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-3-bound-the-parameters-by-numerical; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-4-run-a-training-set-and-emulate-flamingo; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-5-model-the-calibration-data-s-biases; +8 more: cosmo-simulations-mocks 8
+2306.05648	Lin	2023	Implications of the Stellar Mass Density of High-$z$ Massive Galaxies from JWST on Warm Dark Matter	
+2306.05819	Kessler	2023	Binning is Sinning: Redemption for Hubble Diagram using Photometrically Classified Type Ia Supernovae	cosmo-supernovae/references/physics-and-methods#covariance-and-likelihood-practice; cosmo-supernovae/deep/covariance-likelihood-blinding#step-4-decide-binned-unbinned-or-rebinned; cosmo-supernovae/deep/covariance-likelihood-blinding#binned-unbinned-or-rebinned; cosmo-supernovae/deep/covariance-likelihood-blinding#numbers; cosmo-supernovae/deep/covariance-likelihood-blinding#what-goes-wrong; cosmo-supernovae/deep/covariance-likelihood-blinding#reading-list
+2306.05988	Beauchamps	2023	Cosmological inference including massive neutrinos from the matter power spectrum: biases induced by uncertainties in the covariance matrix	
+2306.06049	Kunze	2023	Cross correlations of the CMB Doppler mode and the 21 cm brightness temperature in the presence of a primordial magnetic field	
+2306.06165	Greene	2023	Thomson scattering: One rate to rule them all	
+2306.06307	DESI Collaboration	2023	Validation of the Scientific Program for the Dark Energy Spectroscopic Instrument	cosmo-surveys-facilities/references/physics-and-methods#number-density-np-and-effective-volume; cosmo-surveys-facilities/references/surveys-and-data#desi-4-m-mayall-kitt-peak-and-desi-ii; cosmo-surveys-facilities/deep/requirements-flowdown#step-6-verify-against-data; cosmo-surveys-facilities/deep/requirements-flowdown#what-to-do-when-the-data-miss-a-requirement; cosmo-surveys-facilities/deep/requirements-flowdown#numbers; cosmo-surveys-facilities/deep/requirements-flowdown#what-goes-wrong; cosmo-surveys-facilities/deep/requirements-flowdown#reading-list; cosmo-surveys-facilities/deep/requirements-flowdown#not-verified; +7 more: cosmo-surveys-facilities 7
+2306.06308	DESI Collaboration	2023	The Early Data Release of the Dark Energy Spectroscopic Instrument	cosmo-data-pipelines/references/surveys-and-data#what-each-release-contains; cosmo-galaxy-clustering/references/surveys-and-data#desi; cosmo-lyman-alpha/references/surveys-and-data#current-desi; cosmo-surveys-facilities/references/surveys-and-data#desi-4-m-mayall-kitt-peak-and-desi-ii
+2306.06309	Schlafly	2023	Survey Operations for the Dark Energy Spectroscopic Instrument	cosmo-data-pipelines/skill#what-an-expert-holds-in-mind; cosmo-data-pipelines/references/surveys-and-data#spectroscopic-surveys; cosmo-data-pipelines/references/systematics#pipeline-version-dependence-of-the-selection; cosmo-surveys-facilities/references/open-questions#slips-already-on-record; cosmo-surveys-facilities/references/physics-and-methods#uniformity-and-calibration-as-specifications; cosmo-surveys-facilities/references/physics-and-methods#completeness-and-fibre-assignment; cosmo-surveys-facilities/references/surveys-and-data#desi-4-m-mayall-kitt-peak-and-desi-ii; cosmo-surveys-facilities/references/systematics#redshift-success-and-its-dependence-on-the; +14 more: cosmo-surveys-facilities 14
+2306.06311	Ravoux	2023	The Dark Energy Spectroscopic Instrument: One-dimensional power spectrum from first Lyman-$α$ forest samples with Fast Fourier Transform	cosmo-lyman-alpha/references/physics-and-methods#estimators-2; cosmo-lyman-alpha/references/physics-and-methods#codes; cosmo-lyman-alpha/references/results#the-one-dimensional-flux-power-spectrum; cosmo-lyman-alpha/references/surveys-and-data#current-desi; cosmo-lyman-alpha/deep/p1d-estimation#not-verified
+2306.06312	Ramírez-Pérez	2024	The Lyman-$α$ forest catalog from the Dark Energy Spectroscopic Instrument Early Data Release	cosmo-lyman-alpha/references/physics-and-methods#definition; cosmo-lyman-alpha/references/physics-and-methods#codes; cosmo-lyman-alpha/references/surveys-and-data#current-desi; cosmo-lyman-alpha/references/surveys-and-data#where-the-public-products-are; cosmo-lyman-alpha/references/systematics#a1-continuum-fitting-and-the-distortion-of; cosmo-lyman-alpha/references/systematics#a3-weighting-of-pixels; cosmo-lyman-alpha/deep/continuum-distortion; cosmo-lyman-alpha/deep/continuum-distortion#step-1-fit-fcq-per-forest-iteratively-with-a; +7 more: cosmo-lyman-alpha 7
+2306.06313	Yu	2023	The DESI One-Percent Survey: Exploring A Generalized SHAM for Multiple Tracers with the UNIT Simulation	
+2306.06314	Yuan	2023	The DESI One-Percent Survey: Exploring the Halo Occupation Distribution of Luminous Red Galaxies and Quasi-Stellar Objects with AbacusSummit	cosmo-galaxy-halo-connection/skill#what-an-expert-holds-in-mind; cosmo-galaxy-halo-connection/references/open-questions#is-galaxy-assembly-bias-detected; cosmo-galaxy-halo-connection/references/physics-and-methods#halo-occupation-distribution-and-conditional; cosmo-galaxy-halo-connection/references/physics-and-methods#galaxy-galaxy-lensing-with-clustering; cosmo-galaxy-halo-connection/references/physics-and-methods#codes; cosmo-galaxy-halo-connection/references/results#occupation-of-haloes-by-tracer; cosmo-galaxy-halo-connection/references/results#satellites; cosmo-galaxy-halo-connection/references/results#assembly-bias-and-conformity-detections; +17 more: cosmo-galaxy-halo-connection 17
+2306.06315	Prada	2024	The DESI One-Percent Survey: Modelling the clustering and halo occupation of all four DESI tracers with Uchuu	
+2306.06316	Karaçaylı	2024	Optimal 1D Ly$α$ Forest Power Spectrum Estimation -- III. DESI early data	cosmo-lyman-alpha/references/physics-and-methods#estimators-2; cosmo-lyman-alpha/references/physics-and-methods#contaminant-handling-in-p1d; cosmo-lyman-alpha/references/results#the-one-dimensional-flux-power-spectrum; cosmo-lyman-alpha/references/results#not-verified; cosmo-lyman-alpha/references/surveys-and-data#current-desi; cosmo-lyman-alpha/references/systematics#b2-metal-absorption; cosmo-lyman-alpha/references/systematics#c1-spectral-resolution; cosmo-lyman-alpha/references/systematics#c2-noise-power
+2306.06319	Rocher	2023	The DESI One-Percent survey: exploring the Halo Occupation Distribution of Emission Line Galaxies with AbacusSummit simulations	cosmo-galaxy-halo-connection/skill#what-an-expert-holds-in-mind; cosmo-galaxy-halo-connection/references/open-questions#is-galaxy-assembly-bias-detected; cosmo-galaxy-halo-connection/references/physics-and-methods#halo-occupation-distribution-and-conditional; cosmo-galaxy-halo-connection/references/results#occupation-of-haloes-by-tracer; cosmo-galaxy-halo-connection/references/results#satellites; cosmo-galaxy-halo-connection/references/results#assembly-bias-and-conformity-detections; cosmo-galaxy-halo-connection/references/results#what-superseded-what; cosmo-galaxy-halo-connection/references/surveys-and-data#spectroscopic-galaxy-samples-lenses-and; +14 more: cosmo-galaxy-halo-connection 14
+2306.06320	Rashkovetskyi	2023	Validation of semi-analytical, semi-empirical covariance matrices for two-point correlation function for Early DESI data	
+2306.06610	Ferrami	2023	Dynamics of the galactic component of Abell S1063 and MACS J1206.2$-$0847	
+2306.07157	Yoon	2023	New method to revisit the gravitational lensing analysis of the Bullet Cluster using radio waves	
+2306.07260	Santos	2023	Constraints on the non-minimally coupled Witten-O'Raifeartaigh inflation	
+2306.07324	Tada	2023	Stochastic dynamics of multi-waterfall hybrid inflation and formation of primordial black holes	
+2306.07351	Hagimoto	2023	Measures of non-Gaussianity in axion-string-induced CMB birefringence	
+2306.07391	Burke	2023	The variational slope of quasar light curves is not a distance indicator	
+2306.07454	Profumo	2023	On the Anisotropy of the Stochastic Gravitational Wave Background from Sub-Horizon-Collapsed Primordial Black Hole Mergers	
+2306.07517	Shiveshwarkar	2023	Post-inflationary Contamination of Local Primordial Non-Gaussianity in Galaxy Power Spectra	
+2306.07781	Forconi	2023	Do the Early Galaxies observed by JWST disagree with Planck's CMB polarization measurements?	
+2306.07861	Davies	2023	Efficient Reionization in a Large Hydrodynamic Galaxy Formation Simulation	
+2306.07996	Liaudat	2023	Point spread function modelling for astronomical telescopes: a review focused on weak gravitational lensing studies	cosmo-data-pipelines/references/physics-and-methods#psf-modelling-in-imaging-pipelines; cosmo-weak-lensing/deep/shear-calibration
+2306.08025	Patrone	2023	Regularization Scheme Dependence of the Counterterms in the Galaxy Bias Expansion	
+2306.08028	Zhong	2023	The impact of baryonic potentials on the gravothermal evolution of self-interacting dark matter haloes	
+2306.08046	Adil	2024	Omnipotent dark energy: A phenomenological answer to the Hubble tension	
+2306.08085	Lucca	2023	CRRfast: An emulator for the Cosmological Recombination Radiation with effects from inhomogeneous recombination	
+2306.08199	Ghodla	2023	Observational implications of cosmologically coupled black holes	
+2306.08396	Alfano	2023	Dark energy-matter equivalence by the evolution of cosmic equation of state	
+2306.08679	Shoji	2024	Heating Galaxy Clusters with Interacting Dark Matter	
+2306.08875	Namikawa	2023	Cosmic birefringence tomography with polarized Sunyaev Zel'dovich effect	
+2306.09062	Bulygin	2023	Theory of gravitational lensing on a curved cosmic string	
+2306.09232	Wilkins	2023	Spectators no more! How even unimportant fields can ruin your Primordial Black Hole model	
+2306.09252	Vanzan	2024	Dark ages, a window on the dark sector. Hunting for ultra-light axions	
+2306.09275	Moretti	2023	Modified gravity and massive neutrinos: constraints from the full shape analysis of BOSS galaxies and forecasts for Stage IV surveys	
+2306.09403	Muñoz	2023	Breaking degeneracies in the first galaxies with clustering	
+2306.09406	Magi	2023	Conditions for the Absence of Infrared Sensitivity in Cosmological Probes in Any Gravity Theories	
+2306.09407	Xu	2023	Evidence for baryon acoustic oscillations from galaxy-ellipticity correlations	
+2306.09411	Bringmann	2023	Does NANOGrav observe a dark sector phase transition?	cosmo-early-universe-exotica/references/physics-and-methods#first-order-phase-transitions; cosmo-early-universe-exotica/references/results#phase-transitions-and-the-pta-signal; cosmo-early-universe-exotica/references/systematics#theory-templates-for-cosmological-backgrounds; cosmo-early-universe-exotica/deep/phase-transitions#step-5-fit; cosmo-early-universe-exotica/deep/phase-transitions#stable-or-decaying-dark-sector; cosmo-early-universe-exotica/deep/phase-transitions#numbers; cosmo-early-universe-exotica/deep/phase-transitions#what-goes-wrong; cosmo-early-universe-exotica/deep/phase-transitions#reading-list
+2306.09456	Chung	2023	Search for Isocurvature with Large-scale Structure: A Forecast for Euclid and MegaMapper using EFTofLSS	
+2306.09641	Correa	2023	Induced Gravitational Waves via Warm Natural Inflation	
+2306.09661	Shi	2024	The Intrinsic Alignment of Galaxy Clusters and Impact of Projection Effects	
+2306.09990	Escrivà	2026	Formation of trapped vacuum bubbles during inflation, and consequences for PBH scenarios	
+2306.10011	Hu	2024	Synchrotron Intensity Gradient Revealing Magnetic Fields in Galaxy Clusters	
+2306.10109	Dhanasingham	2023	Anisotropic strong lensing as a probe of dark matter self-interactions	
+2306.10176	Ferreira	2023	Testing $Λ$-Free f(Q) Cosmology	
+2306.10204	Ravanal	2023	Accretion of Self-interacting Scalar Field Dark Matter Onto a Reissner-Nordström Black Hole	
+2306.10538	Chen	2023	Effective cosmic density field reconstruction with convolutional neural network	
+2306.10732	Wang	2023	Frequency Modulation of Gravitational Waves by Ultralight Scalar Dark Matter	
+2306.10876	Maziashvili	2023	Saving CNB assisted EDE model at the expense of quantum corrections?	
+2306.11053	Casas	2023	Euclid: Constraints on f(R) cosmologies from the spectroscopic and photometric primary probes	
+2306.11102	Wang	2023	CoLFI: Cosmological Likelihood-free Inference with Neural Density Estimators	
+2306.11124	Li	2023	KiDS-1000: Cosmology with improved cosmic shear measurements	
+2306.11269	Whitford	2023	Evaluating bulk flow estimators for CosmicFlows-4 measurements	cosmo-peculiar-velocities/skill#what-an-expert-holds-in-mind; cosmo-tensions-anomalies/skill#what-an-expert-holds-in-mind; cosmo-peculiar-velocities/references/open-questions#is-the-bulk-flow-at-150-250-h-1mpc-anomalous; cosmo-peculiar-velocities/references/open-questions#stale-or-wrong-claims-still-in-circulation; cosmo-peculiar-velocities/references/physics-and-methods#bulk-flow-estimators; cosmo-peculiar-velocities/references/results#forecasts-and-simulation-validation-not; cosmo-peculiar-velocities/references/results#distance-indicator-bulk-flows; cosmo-peculiar-velocities/references/results#how-to-read-the-record; +19 more: cosmo-peculiar-velocities 11, cosmo-tensions-anomalies 7, observational-cosmology 1
+2306.11319	Adi	2023	Primordial Density Perturbations from Magnetic Fields	
+2306.11425	Jimenez	2023	Cosmic Chronometers with Photometry: a new path to $H(z)$	
+2306.11428	MacMahon-Gellér	2024	Intrinsic alignment from multiple shear estimates: A first application to data and forecasts for Stage IV	
+2306.11479	Mishra	2024	Exploring the Impact of Microlensing on Gravitational Wave Signals: Biases, Population Characteristics, and Prospects for Detection	
+2306.11779	Lin	2023	Much ado about no offset -- Characterising the anomalous multiple-image configuration and the model-driven displacement between light and mass in the multi-plane strong lens Abell 3827	
+2306.11781	Vegetti	2023	Strong gravitational lensing as a probe of dark matter	cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#step-8-quote-the-bound; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#extended-arcs-gravitational-imaging-and-its; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#dense-perturbers-and-sidm-the-competing-readings; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#numbers; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#what-goes-wrong; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#reading-list; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#not-verified
+2306.11782	Coulton	2023	Signatures of a Parity-Violating Universe	
+2306.11810	de Jong	2023	Spinning primordial black holes formed during a matter-dominated era	
+2306.12087	Sipple	2023	The Star Formation Efficiency During Reionization as Inferred from the Hubble Frontier Fields	
+2306.12334	Choudhury	2023	Primordial non-Gaussianity from ultra slow-roll Galileon inflation	
+2306.12368	Frusciante	2024	Euclid: Constraining linearly scale-independent modifications of gravity with the spectroscopic and photometric primary probes	
+2306.12414	Giarè	2023	Tracking the Multifield Dynamics with Cosmological Data: A Monte Carlo approach	
+2306.12468	Sneppen	2023	Measuring the Hubble constant with kilonovae using the Expanding Photosphere Method	
+2306.12469	Schöneberg	2024	The weak, the strong and the ugly -- A comparative analysis of interacting stepped dark radiation	
+2306.12585	Ravi	2023	Investigating the accelerated expansion of the Universe through updated constraints on viable $f(R)$ models within the metric formalism	
+2306.12864	Daylan	2023	Searching for dark matter substructure: a deeper wide-area community survey for Roman	
+2306.12950	You	2024	Constraints on peculiar velocity distribution of binary black holes using gravitational waves with GWTC-3	
+2306.12954	Hosseini	2023	A New Constraint on the Simulation of the Intergalactic Medium through the Evolution of the Neutral Hydrogen Fraction in the Epoch of Reionization	
+2306.13043	Fuskeland	2024	B-mode polarization forecasts for GreenPol	
+2306.13122	Du	2023	Macroscopic Dark Matter Detection with Gravitational Wave Experiments	
+2306.13128	Lodman	2023	Savior Curvatons and Large non-Gaussianity	
+2306.13179	Jones	2024	Improving Photometric Redshift Estimation for Cosmology with LSST using Bayesian Neural Networks	
+2306.13187	Sommer	2023	Weak lensing mass bias and the alignment of center proxies	
+2306.13475	Chakraborty	2023	Cosmological Simulations of Galaxy Groups and Clusters-III: Constraining Quasar Feedback Models with the Atacama Large Millimeter Array	
+2306.13807	Kéruzoré	2023	Optimization and Quality Assessment of Baryon Pasting for Intracluster Gas using the Borg Cube Simulation	
+2306.13911	Bessa	2023	Perturbations of Cosmological Redshift Drift	
+2306.14014	Farhang	2023	Reconstruction of A Scale-Dependent Gravitational Phase Transition	
+2306.14796	Shan	2023	Microlensing bias on the detection of strong lensing gravitational wave	
+2306.14880	Gimeno-Amo	2023	Hemispherical Power Asymmetry in intensity and polarization for Planck PR4 data	
+2306.14961	Ganjoo	2024	Simulations of Gravitational Heating Due to Early Matter Domination	
+2306.14963	Benisty	2023	Constraining Dark Energy from Local Group dynamics	
+2306.15067	Gariazzo	2023	On the dark radiation role in the Hubble constant tension	
+2306.15170	Blakeslee	2023	Gathering Galaxy Distances in Abundance with Roman Wide-Area Data	
+2306.15177	Ma	2023	A method of weak lensing reconstruction through cosmic magnification with multi-band photometry information	
+2306.15511	Eskilt	2023	Cosmoglobe: Towards end-to-end CMB cosmological parameter estimation without likelihood approximations	
+2306.15680	Li	2023	Distance Duality Test: The Evolution of Radio Sources Mimics a Nonexpanding Universe	
+2306.15715	Hotinli	2024	Unveiling Neutrino Halos with CMB Lensing	
+2306.15831	Garcia	2023	Reheating constraints and consistency relations of the Starobinsky model and some of its generalizations	
+2306.16135	Yadav	2023	Measuring Hubble constant in an anisotropic extension of $Λ$CDM model	
+2306.16190	Montefalcone	2023	WarmSPy: a numerical study of cosmological perturbations in warm inflation	
+2306.16213	Agazie	2023	The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/open-questions#astrophysical-or-cosmological-origin-of-the-pta; cosmo-early-universe-exotica/references/physics-and-methods#stochastic-gravitational-wave-background; cosmo-early-universe-exotica/references/physics-and-methods#the-pta-signature-and-its-statistics; cosmo-early-universe-exotica/references/results#pulsar-timing-background-amplitude-spectrum; cosmo-early-universe-exotica/references/results#history-of-key-numbers; cosmo-early-universe-exotica/references/surveys-and-data#pulsar-timing-arrays; cosmo-early-universe-exotica/references/surveys-and-data#bands-and-sensitivities; +18 more: cosmo-early-universe-exotica 18
+2306.16214	Antoniadis	2023	The second data release from the European Pulsar Timing Array - III. Search for gravitational wave signals	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/results#pulsar-timing-background-amplitude-spectrum; cosmo-early-universe-exotica/references/surveys-and-data#pulsar-timing-arrays; cosmo-early-universe-exotica/references/systematics#pulsar-timing-noise-and-the-hellings-downs; cosmo-early-universe-exotica/deep/sgwb-pta#step-2-model-white-noise; cosmo-early-universe-exotica/deep/sgwb-pta#step-5-choose-the-frequency-bins; cosmo-early-universe-exotica/deep/sgwb-pta#step-6-sample-and-compute-bayes-factors; cosmo-early-universe-exotica/deep/sgwb-pta#step-8-build-the-null-distribution; +7 more: cosmo-early-universe-exotica 7
+2306.16215	Reardon	2023	Search for an Isotropic Gravitational-wave Background with the Parkes Pulsar Timing Array	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/physics-and-methods#the-pta-signature-and-its-statistics; cosmo-early-universe-exotica/references/results#pulsar-timing-background-amplitude-spectrum; cosmo-early-universe-exotica/references/surveys-and-data#pulsar-timing-arrays; cosmo-early-universe-exotica/references/systematics#pulsar-timing-noise-and-the-hellings-downs; cosmo-early-universe-exotica/deep/sgwb-pta#red-noise-priors; cosmo-early-universe-exotica/deep/sgwb-pta#numbers; cosmo-early-universe-exotica/deep/sgwb-pta#what-goes-wrong; +1 more: cosmo-early-universe-exotica 1
+2306.16216	Xu	2023	Searching for the Nano-Hertz Stochastic Gravitational Wave Background with the Chinese Pulsar Timing Array Data Release I	cosmo-early-universe-exotica/references/results#pulsar-timing-background-amplitude-spectrum; cosmo-early-universe-exotica/references/surveys-and-data#pulsar-timing-arrays; cosmo-early-universe-exotica/deep/sgwb-pta#step-1-fit-the-timing-model-of-each-pulsar; cosmo-early-universe-exotica/deep/sgwb-pta#step-2-model-white-noise; cosmo-early-universe-exotica/deep/sgwb-pta#step-3-write-the-gaussian-process-likelihood; cosmo-early-universe-exotica/deep/sgwb-pta#step-5-choose-the-frequency-bins; cosmo-early-universe-exotica/deep/sgwb-pta#step-6-sample-and-compute-bayes-factors; cosmo-early-universe-exotica/deep/sgwb-pta#step-7-compute-the-optimal-statistic; +5 more: cosmo-early-universe-exotica 5
+2306.16218	Agazie	2023	The NANOGrav 15 yr Data Set: Detector Characterization and Noise Budget	cosmo-early-universe-exotica/references/surveys-and-data#bands-and-sensitivities; cosmo-early-universe-exotica/references/systematics#pulsar-timing-noise-and-the-hellings-downs
+2306.16219	Afzal	2023	The NANOGrav 15 yr Data Set: Search for Signals from New Physics	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/open-questions#astrophysical-or-cosmological-origin-of-the-pta; cosmo-early-universe-exotica/references/physics-and-methods#first-order-phase-transitions; cosmo-early-universe-exotica/references/physics-and-methods#cosmic-strings-and-other-defects; cosmo-early-universe-exotica/references/physics-and-methods#scalar-induced-gravitational-waves; cosmo-early-universe-exotica/references/physics-and-methods#not-verified; cosmo-early-universe-exotica/references/results#phase-transitions-and-the-pta-signal; cosmo-early-universe-exotica/references/results#cosmic-strings-and-defects; +47 more: cosmo-early-universe-exotica 47
+2306.16220	Agazie	2023	The NANOGrav 15 yr Data Set: Constraints on Supermassive Black Hole Binaries from the Gravitational-wave Background	cosmo-early-universe-exotica/references/open-questions#astrophysical-or-cosmological-origin-of-the-pta
+2306.16227	Antoniadis	2023	The second data release from the European Pulsar Timing Array - IV. Implications for massive black holes, dark matter, and the early Universe	cosmo-early-universe-exotica/references/open-questions#astrophysical-or-cosmological-origin-of-the-pta; cosmo-early-universe-exotica/references/results#phase-transitions-and-the-pta-signal; cosmo-early-universe-exotica/references/results#cosmic-strings-and-defects; cosmo-early-universe-exotica/deep/cosmic-defects#step-1-choose-the-loop-number-density; cosmo-early-universe-exotica/deep/cosmic-defects#step-2-choose-the-emission-spectrum-of-a-loop; cosmo-early-universe-exotica/deep/cosmic-defects#step-3-sum-over-loops-and-history; cosmo-early-universe-exotica/deep/cosmic-defects#step-5-search-and-set-the-limit; cosmo-early-universe-exotica/deep/cosmic-defects#loop-distribution; +17 more: cosmo-early-universe-exotica 17
+2306.16281	Furusawa	2025	Probing the mass relation between supermassive black holes and dark matter halos at high redshifts by gravitational wave experiments	
+2306.16332	Trusov	2024	The 2-point correlation function covariance with fewer mocks	
+2306.16355	Gasparotto	2023	Cosmic Birefringence from the Axiverse	
+2306.16377	Mitridate	2023	PTArcade	cosmo-early-universe-exotica/references/physics-and-methods#public-codes
+2306.16438	Signorini	2023	Quasars as Standard Candles IV. Analysis of the X-ray and UV indicators of the disc-corona relation	
+2306.16444	Zimmer	2023	Influence of local structure on relic neutrino abundances and anisotropies	cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#step-5-predict-the-local-overdensity; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#numbers; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#what-goes-wrong; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#reading-list
+2306.16532	Horner	2023	Exploring resonantly produced mixed sterile neutrino dark matter models	
+2306.16664	Turner	2024	Biases in velocity reconstruction: investigating the effects on growth rate and expansion measurements in the local universe	cosmo-peculiar-velocities/references/systematics#reconstruction-systematics-velocity-density; cosmo-peculiar-velocities/deep/velocity-density-comparison#step-1-predict-the-velocity-from-the-galaxy; cosmo-peculiar-velocities/deep/velocity-density-comparison#correcting-the-model-velocity-for-its-own; cosmo-peculiar-velocities/deep/velocity-density-comparison#reading-list; cosmo-peculiar-velocities/deep/velocity-density-comparison#not-verified
+2306.16818	Domínguez-Gómez	2023	Galaxies in voids assemble their stars slowly	cosmo-cosmic-web/references/open-questions#void-galaxies-environment-or-selection; cosmo-cosmic-web/references/results#void-galaxies
+2306.16828	Fan	2023	A comparison of cosmological models with high-redshift quasars	
+2306.16866	Martínez-Somonte	2024	Bayesian inference methodology for Primordial Power Spectrum reconstructions from Large Scale Structure	
+2306.16868	Lombriser	2023	Cosmology in Minkowski space	
+2306.16896	Kitajima	2023	Stochastic gravitational wave background from early dark energy	
+2306.16912	Vagnozzi	2023	Inflationary interpretation of the stochastic gravitational wave background signal detected by pulsar timing array experiments	
+2306.16923	Lange	2023	NAUTILUS: boosting Bayesian importance nested sampling with deep learning	cosmo-statistics-inference/skill#what-an-expert-holds-in-mind; cosmo-software-ecosystem/references/open-questions#which-sampler; cosmo-software-ecosystem/references/physics-and-methods#sampler-families; cosmo-software-ecosystem/references/results#samplers-documented-comparisons; cosmo-software-ecosystem/references/surveys-and-data#samplers; cosmo-software-ecosystem/references/systematics#sampler-defaults; cosmo-statistics-inference/references/physics-and-methods#the-families; cosmo-statistics-inference/references/physics-and-methods#public-codes; +4 more: cosmo-statistics-inference 2, cosmo-software-ecosystem 1, cosmo-weak-lensing 1
+2306.17021	Ellis	2024	Gravitational Waves from SMBH Binaries in Light of the NANOGrav 15-Year Data	
+2306.17112	Eskilt	2024	Cosmic topology. Part IIa. Eigenmodes, correlation matrices, and detectability of orientable Euclidean manifolds	
+2306.17136	Franciolini	2023	Footprints of the QCD Crossover on Cosmological Gravitational Waves at Pulsar Timing Arrays	cosmo-early-universe-exotica/deep/scalar-induced-gw#radiation-domination-or-the-qcd-equation-of; cosmo-early-universe-exotica/deep/scalar-induced-gw#numbers; cosmo-early-universe-exotica/deep/scalar-induced-gw#what-goes-wrong; cosmo-early-universe-exotica/deep/scalar-induced-gw#reading-list
+2306.17147	Ellis	2023	Cosmic Superstrings Revisited in Light of NANOGrav 15-Year Data	
+2306.17149	Franciolini	2023	Recent Gravitational Wave Observation by Pulsar Timing Arrays and Primordial Black Holes: The Importance of Non-Gaussianities	cosmo-early-universe-exotica/skill#what-an-expert-holds-in-mind; cosmo-early-universe-exotica/references/physics-and-methods#scalar-induced-gravitational-waves; cosmo-early-universe-exotica/references/results#scalar-induced-gravitational-waves; cosmo-early-universe-exotica/references/systematics#theory-templates-for-cosmological-backgrounds; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-1-choose-a-template-for-the-curvature; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-2-compute-the-induced-spectrum-at; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-3-redshift-to-today; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-4-fit-the-pta-data; +8 more: cosmo-early-universe-exotica 8
+2306.17158	Ghoshal	2023	Probing the Dark Matter density with gravitational waves from super-massive binary black holes	
+2306.17205	Addazi	2023	Have pulsar timing array methods detected a cosmological phase transition?	
+2306.17224	Kuntz	2024	Partition function approach to non-Gaussian likelihoods: partitions for the inference of functions and the Fisher-functional	
+2306.17240	Srinivasan	2023	Cosmological gravity on all scales III: non-linear matter power spectrum in phenomenological modified gravity	
+2306.17268	Marques	2023	Cosmological constraints from the tomography of DES-Y3 galaxies with CMB lensing from ACT DR4	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#blinding; cosmo-cmb-lss-cross-correlations/references/results#amplitude-of-structure-by-tracer; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#reading-guide; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#past; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#photometric-and-all-sky-samples; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#which-data-sets-are-shared-between-results
+2306.17351	Oikonomou	2023	Flat Energy Spectrum of Primordial Gravitational Waves vs Peaks and the NANOGrav 2023 Observation	
+2306.17726	Buchmueller	2023	Large-Scale Atom Interferometry for Fundamental Physics	
+2306.17748	Alonso	2023	Constraining cosmology with the Gaia-unWISE Quasar Catalog and CMB lensing: structure growth	cosmo-cmb-lss-cross-correlations/references/open-questions#high-redshift-growth-and-the-quaia; cosmo-cmb-lss-cross-correlations/references/open-questions#stale-claims-and-misconceptions; cosmo-cmb-lss-cross-correlations/references/results#amplitude-of-structure-by-tracer; cosmo-cmb-lss-cross-correlations/references/results#cmb-lensing-tomography; cosmo-cmb-lss-cross-correlations/references/systematics#extragalactic-foregrounds-in-the-lensing
+2306.17749	Storey-Fisher	2023	Quaia, the Gaia-unWISE Quasar Catalog: An All-Sky Spectroscopic Quasar Sample	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#redshift-distributions; cosmo-cmb-lss-cross-correlations/references/physics-and-methods#codes-and-public-products; cosmo-cmb-lss-cross-correlations/references/surveys-and-data#photometric-and-all-sky-samples
+2306.17754	Singh	2023	Unimodular Theory of Gravity in Light of the Latest Cosmological Data	
+2306.17822	Cai	2023	Limits on scalar-induced gravitational waves from the stochastic background by pulsar timing array observations	cosmo-early-universe-exotica/deep/scalar-induced-gw#step-4-fit-the-pta-data; cosmo-early-universe-exotica/deep/scalar-induced-gw#reading-list; cosmo-early-universe-exotica/deep/scalar-induced-gw#not-verified
+2306.17834	Inomata	2024	The Detected Stochastic Gravitational Waves and Subsolar-Mass Primordial Black Holes	
+2306.17836	Depta	2025	Signals of merging supermassive primordial black holes in pulsar timing arrays	
+2307.00041	Krnjaic	2023	Probing The Longest Dark Matter Lifetimes with the Line Emission Mapper	
+2307.00049	Nascimento	2023	Neutrino winds on the sky	
+2307.00058	Squarotti	2024	Radio-optical synergies at high redshift to constrain primordial non-Gaussianity	
+2307.00070	Boruah	2023	Map-based cosmology inference with weak lensing -- information content and its dependence on the parameter space	
+2307.00298	Paraskevas	2023	Effects of a Late Gravitational Transition on Gravitational Waves and Anticipated Constraints	
+2307.00418	Nygaard	2023	Decaying Dark Matter and the Hubble Tension	
+2307.00510	Gu	2024	Inflation with shallow dip and primordial black holes	
+2307.00572	Wang	2023	Implications of Pulsar Timing Array Data for Scalar-Induced Gravitational Waves and Primordial Black Holes: Primordial Non-Gaussianity $f_{\mathrm{NL}}$ Considered	
+2307.00606	Dey	2023	Imprints of dark matter-massive neutrino interaction in upcoming post-reionization and galaxy surveys	
+2307.00609	Hiegel	2023	Reionisation time fields reconstruction from 21 cm signal maps	
+2307.00722	Bi	2023	Implications for the Supermassive Black Hole Binaries from the NANOGrav 15-year Data Set	
+2307.01043	McCarthy	2024	Component-separated, CIB-cleaned thermal Sunyaev--Zel'dovich maps from $\textit{Planck}$ PR4 data with a flexible public needlet ILC pipeline	
+2307.01102	Liu	2023	Implications for the non-Gaussianity of curvature perturbation from pulsar timing arrays	cosmo-early-universe-exotica/deep/scalar-induced-gw#step-4-fit-the-pta-data; cosmo-early-universe-exotica/deep/scalar-induced-gw#primordial-non-gaussianity; cosmo-early-universe-exotica/deep/scalar-induced-gw#numbers; cosmo-early-universe-exotica/deep/scalar-induced-gw#reading-list
+2307.01138	Günther	2024	Uncertainty-aware and Data-efficient Cosmological Emulation using Gaussian Processes and PCA	
+2307.01248	Ebadi	2023	Gravitational Waves from Stochastic Scalar Fluctuations	
+2307.01258	Coulton	2023	The Atacama Cosmology Telescope: High-resolution component-separated maps across one-third of the sky	cosmo-cmb-lss-cross-correlations/references/surveys-and-data#current; cosmo-cmb/deep/component-separation#step-1-pick-the-family-of-method; cosmo-cmb/deep/component-separation#step-2-prepare-the-inputs; cosmo-cmb/deep/component-separation#step-3-choose-the-needlet-bands-and-the; cosmo-cmb/deep/component-separation#step-4-remove-the-ilc-bias; cosmo-cmb/deep/component-separation#step-5-decide-what-to-deproject; cosmo-cmb/deep/component-separation#step-6-validate-the-cleaned-map; cosmo-cmb/deep/component-separation#harmonic-ilc-or-needlet-ilc-ground-planck; +4 more: cosmo-cmb 4
+2307.01265	Nikolić	2024	Inferring reionization and galaxy properties from the patchy kinetic Sunyaev-Zel'dovich signal	
+2307.01294	Dam	2023	Nonlinear Redshift-Space Distortions on the Full Sky	
+2307.01330	Bom	2024	Standard Siren Cosmology with Gravitational Waves from Binary Black Hole Mergers in Active Galaxy Nuclei	
+2307.01365	Heinze	2024	First results of the Laser-Interferometric Detector for Axions (LIDA)	
+2307.01457	Gouttenoire	2024	Scrutinizing the Primordial Black Holes Interpretation of PTA Gravitational Waves and JWST Early Galaxies	
+2307.01555	Pascoli	2024	A comparative study of MOND and MOG theories versus the$κ$-model: An application to galaxy clusters	
+2307.01605	Zhang	2023	Cosmology with fast radio bursts in the era of SKA	
+2307.01653	Abe	2023	Translating nano-Hertz gravitational wave background into primordial perturbations taking account of the cosmological QCD phase transition	
+2307.01662	Ange	2023	Improving Constraints on Models Addressing the Hubble Tension with CMB Delensing	
+2307.01753	Rezaie	2024	Local primordial non-Gaussianity from the large-scale clustering of photometric DESI luminous red galaxies	
+2307.02067	Zhou	2024	Primordial black holes and scalar induced density perturbations: the effects of probability density functions	
+2307.02117	Amendola	2023	Improving precision and accuracy in cosmology with model-independent spectrum and bispectrum	
+2307.02322	Unal	2024	Axion-Gauge Dynamics During Inflation as the Origin of Pulsar Timing Array Signals and Primordial Black Holes	
+2307.02376	Bian	2023	Gravitational wave sources for Pulsar Timing Arrays	cosmo-early-universe-exotica/deep/phase-transitions#step-5-fit; cosmo-early-universe-exotica/deep/phase-transitions#same-data-different-conclusions; cosmo-early-universe-exotica/deep/phase-transitions#reading-list; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-4-fit-the-pta-data; cosmo-early-universe-exotica/deep/scalar-induced-gw#reading-list; cosmo-early-universe-exotica/deep/scalar-induced-gw#not-verified
+2307.02399	Figueroa	2023	Cosmological Background Interpretation of Pulsar Timing Array Data	cosmo-early-universe-exotica/deep/phase-transitions#step-5-fit; cosmo-early-universe-exotica/deep/phase-transitions#same-data-different-conclusions; cosmo-early-universe-exotica/deep/phase-transitions#reading-list; cosmo-early-universe-exotica/deep/scalar-induced-gw#step-4-fit-the-pta-data; cosmo-early-universe-exotica/deep/scalar-induced-gw#which-data-which-likelihood; cosmo-early-universe-exotica/deep/scalar-induced-gw#primordial-non-gaussianity; cosmo-early-universe-exotica/deep/scalar-induced-gw#numbers; cosmo-early-universe-exotica/deep/scalar-induced-gw#reading-list
+2307.02434	Camarena	2023	The tension in the absolute magnitude of Type Ia supernovae	
+2307.02474	Amendola	2024	Constraints on cosmologically coupled black holes from gravitational wave observations and minimal formation mass	
+2307.02545	Singh	2024	Increasing the power of weak lensing survey data with multipole-based intrinsic alignment estimators	
+2307.02677	Jhurani	2023	Influence of Primordial Black Holes on Cosmic Reionization through Semi-Analytical Modelling	
+2307.02742	Ma	2023	Diffractive lensing of nano-Hertz gravitational waves emitted from supermassive binary black holes by intervening galaxies	
+2307.02908	Pattison	2023	Modelling a Hot Horizon in Global 21 cm Experimental Foregrounds	
+2307.02987	Ferrari	2023	Cosmological effects of the Galileon term in Scalar-Tensor Theories	
+2307.03041	Bernardo	2023	Superfluid dark matter flow around cosmic strings	
+2307.03049	Murai	2023	Can baryon asymmetry be explained by a large initial value before inflation?	
+2307.03078	Gow	2023	Primordial black holes from a curvaton scenario with strongly non-Gaussian perturbations	
+2307.03091	Cruz	2023	NANOGrav meets Hot New Early Dark Energy and the origin of neutrino mass	
+2307.03095	Wang	2024	Constraints On Scalar-Induced Gravitational Waves Up To Third Order From Joint Analysis of BBN, CMB, And PTA Data	
+2307.03116	Cantiello	2023	Surface Brightness Fluctuations	
+2307.03141	Wu	2023	Cosmological Interpretation for the Stochastic Signal in Pulsar Timing Arrays	
+2307.03191	Elbers	2023	Where shadows lie: reconstruction of anisotropies in the neutrino sky	
+2307.03222	Bucko	2024	Probing the two-body decaying dark matter scenario with weak lensing and the cosmic microwave background	
+2307.03226	Nicola	2023	Galaxy bias in the era of LSST: perturbative bias expansions	
+2307.03249	Choudhury	2024	Single field inflation in the light of Pulsar Timing Array Data: Quintessential interpretation of blue tilted tensor spectrum through Non-Bunch Davies initial condition	
+2307.03300	Stahl	2023	Hydrodynamical simulations of galaxy formation with non-Gaussian initial conditions	
+2307.03344	Law	2023	Deep Synoptic Array Science: First FRB and Host Galaxy Catalog	cosmo-multimessenger/references/surveys-and-data#facilities-and-catalogues
+2307.03643	Orjuela-Quintana	2024	Machine learning unveils the linear matter power spectrum of modified gravity	
+2307.03671	Nikakhtar	2023	Optimal Transport Reconstruction of Biased Tracers in Redshift Space	
+2307.03740	Patil	2024	Coupled Quintessence scalar field model in light of observational datasets	
+2307.03747	Li	2023	The backreaction effect of the sound speed resonance in DBI inflation	
+2307.03774	Laverda	2024	Ricci Reheating Reloaded	
+2307.03778	Niemiec	2023	Beyond the Ultra-deep Frontier Fields And Legacy Observations (BUFFALO): a high-resolution strong + weak-lensing view of Abell 370	
+2307.04130	Shao	2023	The 21-cm forest as a simultaneous probe of dark matter and cosmic heating history	
+2307.04394	Suo	2023	Relieving the $S_8$ Tension: Exploring the Surface-type DBI Model as a Dark Matter Paradigm	
+2307.04655	Benetti	2023	Dark Matter in Fractional Gravity II: Tests in Galaxy Clusters	
+2307.04706	Cabass	2024	Cosmological Information in Perturbative Forward Modeling	
+2307.04711	Fortunato	2023	Cosmography from well-localized Fast Radio Bursts	
+2307.04794	Kim	2024	CHEX-MATE: CLUster Multi-Probes in Three Dimensions (CLUMP-3D), I. Gas Analysis Method using X-ray and Sunyaev-Zel'dovich Effect Data	

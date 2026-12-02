@@ -63,7 +63,7 @@ class AdaptersTextTest(unittest.TestCase):
     def test_contacts_name_what_leaves_the_machine(self):
         sends = section(self.text, "## What each adapter sends")
         self.assertIn("Semantic Scholar", sends)
-        self.assertIn("SEMANTIC_SCHOLAR_API_KEY", self.text)
+        self.assertIn("Semantic Scholar API key", self.text)
 
     def test_hub_description_routes_the_status_check(self):
         # scenario B (adapter scenarios, maintainers' test log): without this, no skill loads for "status"

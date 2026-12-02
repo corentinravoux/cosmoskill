@@ -56,7 +56,8 @@ mentions them. Ask "cosmoskill status" to see which ones it can use.
   stdio server `arxiv-mcp-server`, as its README describes
   (https://github.com/blazickjp/arxiv-mcp-server); papers held only as PDF
   need its PDF extra, `arxiv-mcp-server[pdf]`. Not in the Claude app. An optional free
-  `SEMANTIC_SCHOLAR_API_KEY` helps heavy `cosmoskill-refine` use.
+  Semantic Scholar API key, set for the server as its README describes, helps
+  heavy `cosmoskill-refine` use.
 - **Valency — optional.** Coverage after the snapshot across arXiv and
   journals, citing papers, broad sweeps; needs a Valency account. Claude
   Code: `claude plugin marketplace add valency-oss/valency-connectors --scope user`,

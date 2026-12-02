@@ -1,0 +1,942 @@
+id	first_author	year	title	places
+1901.00296	Sabiu	2019	Graph Database Solution for Higher Order Spatial Statistics in the Era of Big Data	
+1901.00873	Tarrío	2019	ComPRASS: a Combined Planck-RASS catalogue of X-ray-SZ clusters	
+1901.00947	Padilla	2019	Scalar Field Dark Matter Spectator During Inflation: The Effect of Self-interaction	
+1901.00987	Gualdi	2019	Geometrical compression: a new method to enhance the BOSS galaxy bispectrum monopole constraints	cosmo-beyond-two-point/references/physics-and-methods#estimators-in-use; cosmo-beyond-two-point/references/systematics#number-of-mocks-versus-length-of-the-data-vector
+1901.00995	MacKenzie	2019	Cosmic Ferromagnetism of Magninos	
+1901.01041	Heisenberg	2019	Kinetic Field Theory applied to Vector-Tensor Gravity	
+1901.01078	Jenkins	2019	Response to Cusin et al's comment on arXiv:1810.13435	
+1901.01243	Barreira	2019	The squeezed matter bispectrum covariance with responses	
+1901.01434	Pandey	2019	Cosmological magnetic braking and the formation of high-redshift, super-massive black holes	
+1901.01447	Satpathy	2019	Measurement of marked correlation functions in SDSS-III Baryon Oscillation Spectroscopic Survey using LOWZ galaxies in Data Release 12	
+1901.01540	DES Collaboration	2019	First measurement of the Hubble constant from a dark standard siren using the Dark Energy Survey galaxies and the LIGO/Virgo binary-black-hole merger GW170814	cosmo-multimessenger/references/physics-and-methods#four-routes-to-the-redshift; cosmo-multimessenger/references/physics-and-methods#design-choices-that-differ-between-analyses; cosmo-multimessenger/references/results#external-analyses-of-the-same-catalogues; cosmo-multimessenger/references/surveys-and-data#events-that-carry-the-cosmological-information; cosmo-multimessenger/references/surveys-and-data#galaxy-catalogues-used-for-dark-sirens
+1901.01713	Irfan	2019	Determining thermal dust emission from Planck HFI data using a sparse, parametric technique	
+1901.01784	Burrage	2019	What laboratory experiments can teach us about cosmology: A chameleon example	
+1901.01794	Tenkanen	2019	Minimal Higgs inflation with an $R^2$ term in Palatini gravity	
+1901.01818	Graziani	2019	The peculiar velocity field up to $z \sim 0.05$ by forward-modeling Cosmicflows-3 data	cosmo-peculiar-velocities/references/physics-and-methods#velocity-density-comparison-and-forward-models; cosmo-peculiar-velocities/deep/field-level-likelihood#analytic-covariance-or-sampled-field; cosmo-peculiar-velocities/deep/velocity-density-comparison#step-1-predict-the-velocity-from-the-galaxy; cosmo-peculiar-velocities/deep/velocity-density-comparison#reading-list
+1901.01950	Bourboux	2019	The extended Baryon Oscillation Spectroscopic Survey: measuring the cross-correlation between the MgII flux transmission field and quasars and galaxies at $z=0.59$	
+1901.01961	Pizzuti	2019	Future constraints on the gravitational slip with the mass profiles of galaxy clusters	
+1901.02014	Petrushevska	2019	Prospects for observing strongly lensed supernovae behind Hubble Frontier Fields galaxy clusters with the James Webb Space Telescope	
+1901.02121	Devi	2019	The Galaxy Halo Connection in Modified Gravity Cosmologies: Environment Dependence of Galaxy Luminosity function	
+1901.02269	Artale	2019	Dark Matter Response to Galaxy Assembly History	
+1901.02400	Nesseris	2019	Can the homogeneity scale be used as a standard ruler?	
+1901.02401	DeRose	2019	The Buzzard Flock: Dark Energy Survey Synthetic Sky Catalogs	
+1901.02418	Madhavacheril	2019	Cosmology with kSZ: breaking the optical depth degeneracy with Fast Radio Bursts	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#cosmology-from-the-large-scale-velocity-field
+1901.02540	Costa	2019	J-PAS: forecasts on interacting dark energy from baryon acoustic oscillations and redshift-space distortions	
+1901.02724	Wang	2020	The Breakdown Scale of HI Bias Linearity	
+1901.03096	Salvati	2019	Mass bias evolution in tSZ cluster cosmology	
+1901.03190	Broadhurst	2019	Twin LIGO/Virgo Detections of a Viable Gravitationally-Lensed Black Hole Merger	
+1901.03321	Lagos	2019	Standard sirens with a running Planck mass	
+1901.03340	Molaro	2020	ARTIST: Fast radiative transfer for large-scale simulations of the epoch of reionisation	
+1901.03341	Safarzadeh	2019	An upper limit on primordial magnetic fields from ultra-faint dwarf galaxies	
+1901.03530	Dupuy	2019	An estimation of the Local growth rate from Cosmicflows-3 peculiar velocities	cosmo-peculiar-velocities/references/results#published-fsigma8-from-peculiar-velocities; cosmo-peculiar-velocities/references/results#history-of-the-fsigma8-compilation-values
+1901.03657	Achúcarro	2020	Shift-Symmetric Orbital Inflation: single field or multi-field?	
+1901.03686	Mancini	2019	KiDS+GAMA: Constraints on Horndeski gravity from combined large-scale structure probes	
+1901.03694	Alexander	2019	Dark Disk Substructure and Superfluid Dark Matter	
+1901.03726	Makki	2019	Impact of Neutrino Properties and Dark Matter on the Primordial Lithium Production	
+1901.03763	Valogiannis	2019	Convolution Lagrangian perturbation theory for biased tracers beyond general relativity	
+1901.03851	Laganá	2019	Physical properties of the X-ray gas as a dynamical diagnosis for galaxy clusters	
+1901.03943	Mori	2019	Roles of $^7$Be$(n,p)^7$Li resonances in big bang nucleosynthesis with time-dependent quark mass and Li reduction by a heavy quark mass	
+1901.03994	Lee	2019	How the Coherent Tides Obstruct the Radial Infalls of Satellite Galaxies onto Clusters	
+1901.04352	Oldengott	2019	How to relax the cosmological neutrino mass bound	
+1901.04490	Dror	2019	Pulsar Timing Probes of Primordial Black Holes and Subhalos	
+1901.04515	Coulton	2019	The bispectrum of polarized galactic foregrounds	
+1901.04580	Ruppin	2019	Impact of ICM disturbances on the mean pressure profile of galaxy clusters: a prospective study of the NIKA2 SZ large program with MUSIC synthetic clusters	
+1901.04581	Chan	2019	Covariant polarized radiative transfer on cosmological scales for investigating large-scale magnetic field structures	
+1901.04614	Sandora	2019	Multiverse Predictions for Habitability: The Number of Stars and their Properties	
+1901.04634	Gong	2019	Cosmology from the Chinese Space Station Optical Survey (CSS-OS)	
+1901.04666	Shi	2019	Turbulence decay in the density-stratified intracluster medium	
+1901.04762	Billi	2019	Polarisation as a tracer of CMB anomalies: Planck results and future forecasts	
+1901.05005	Buchs	2019	Phenotypic redshifts with self-organizing maps: A novel method to characterize redshift distributions of source galaxies for weak lensing	cosmo-photometry-photoz/references/physics-and-methods#self-organising-maps-som; cosmo-photometry-photoz/references/results#ensemble-n-z-characterisation; cosmo-photometry-photoz/references/systematics#sample-variance-of-calibration-fields; cosmo-weak-lensing/references/systematics#redshift-distributions
+1901.05019	Yuan	2019	Decorrelating the errors of the galaxy correlation function with compact transformation matrices	
+1901.05289	Douspis	2019	On the tension between Large Scale Structures and Cosmic Microwave Background	
+1901.05505	Tamosiunas	2019	Testing Emergent Gravity on Galaxy Cluster Scales	
+1901.05615	Zhu	2019	Effects of baryons on the gravitational redshift profile of ΛCDM halos	
+1901.05658	Chatterjee	2019	Dark Matter Self Interactions and its Impact on Large Scale Structures	
+1901.05705	Zheng	2019	A Model-Independent Measurement of the Spatial Curvature using Cosmic Chronometers and the HII Hubble Diagram	
+1901.05956	Zucca	2019	MGCAMB with massive neutrinos and dynamical dark energy	cosmo-dark-energy-modified-gravity/references/physics-and-methods#codes; cosmo-software-ecosystem/references/open-questions#deprecated-or-superseded-codes; cosmo-software-ecosystem/references/physics-and-methods#modified-gravity-forks; cosmo-software-ecosystem/references/surveys-and-data#boltzmann-solvers-and-modified-gravity-forks; cosmo-software-ecosystem/deep/modified-gravity-solvers#numbers; cosmo-software-ecosystem/deep/modified-gravity-solvers#reading-list
+1901.05963	Mirbabayi	2020	Spin of Primordial Black Holes	
+1901.06045	Valcin	2019	BE-HaPPY: Bias Emulator for Halo Power Spectrum including massive neutrinos	
+1901.06326	Ding	2019	Detecting Baryon Acoustic Oscillations in Dark Matter from Kinematic Weak Lensing Surveys	
+1901.06384	Möller	2019	SuperNNova: an open-source framework for Bayesian, Neural Network based supernova classification	cosmo-machine-learning/references/physics-and-methods#classification-of-transients-and-spectra; cosmo-machine-learning/references/results#challenge-outcomes-and-classifier-performance; cosmo-machine-learning/references/results#history-of-the-key-numbers; cosmo-machine-learning/references/surveys-and-data#public-code-and-data-locations; cosmo-machine-learning/references/systematics#non-representative-training-sets-for-classifiers; cosmo-supernovae/references/physics-and-methods#photometric-classification; cosmo-supernovae/references/physics-and-methods#public-codes-and-pipelines; cosmo-supernovae/references/systematics#photometric-classification-and-contamination; +16 more: cosmo-machine-learning 16
+1901.06392	Mitchell	2019	A general framework to test gravity using galaxy clusters II: A universal model for the halo concentration in $f(R)$ gravity	
+1901.06495	Kitching	2019	Rainbow Cosmic Shear: Optimisation of Tomographic Bins	
+1901.06538	Kothari	2019	B-Mode auto-bispectrum due to matter bounce	
+1901.06626	Ruan	2019	Using spatial curvature with HII galaxies and cosmic chronometers to explore the tension in $H_0$	
+1901.06640	Zaninetti	2019	Filaments of galaxies and Voronoi diagrams	
+1901.06809	Abe	2019	Sunyaev-Zel'dovich anisotropy due to Primordial black holes	
+1901.06854	Noda	2020	Extracting the BAO scale from BOSS DR12 dataset	
+1901.07119	Zhang	2019	Dark Energy Survey Year 1 Results: Calibration of Cluster Mis-centering in the redMaPPer Catalogs	cosmo-clusters/references/results#mass-calibration-and-profile-measurements-used; cosmo-clusters/references/systematics#miscentring
+1901.07120	Niikura	2019	Constraints on Earth-mass primordial black holes from OGLE 5-year microlensing events	cosmo-early-universe-exotica/references/open-questions#primordial-black-holes-as-dark-matter-and-as; cosmo-early-universe-exotica/references/results#primordial-black-holes; cosmo-early-universe-exotica/references/results#history-of-key-numbers; cosmo-early-universe-exotica/references/surveys-and-data#microlensing-surveys-for-compact-objects
+1901.07174	Low	2019	Clustering of Hotspots in the Cosmic Microwave Background	
+1901.07460	Umeh	2019	General relativistic effects in the galaxy bias at second order	
+1901.07549	Kumar	2019	Testing the warmness of dark matter	
+1901.07672	Liu	2019	Effects of the merger history on the merger rate density of primordial black hole binaries	
+1901.07726	Kerscher	2019	On Model Selection in Cosmology	
+1901.07803	Carr	2019	Primordial black holes as dark matter and generators of cosmic structure	
+1901.07832	Amendola	2019	Observational Constraints in Nonlocal Gravity: the Deser-Woodard Case	
+1901.08175	Zhai	2019	Reconstructing the weak lensing magnification distribution of Type Ia supernovae	
+1901.08357	Dolfi	2019	Clustering properties of TGSS radio sources	
+1901.08451	Bhatt	2019	Viscous dark matter and 21 cm cosmology	
+1901.08475	Pandey	2019	Configuration entropy of the Cosmic Web: Can voids mimic the dark energy?	
+1901.08528	Adamek	2019	WIMPs and stellar-mass primordial black holes are incompatible	
+1901.08586	Schuhmann	2019	Galaxy shape measurement synergies between LSST and Euclid	cosmo-surveys-facilities/deep/cross-survey-coordination#step-5-quantify-the-gain-before-paying-for-it; cosmo-surveys-facilities/deep/cross-survey-coordination#catalogue-level-or-joint-pixel-level-combination; cosmo-surveys-facilities/deep/cross-survey-coordination#numbers; cosmo-surveys-facilities/deep/cross-survey-coordination#what-goes-wrong; cosmo-surveys-facilities/deep/cross-survey-coordination#reading-list
+1901.08595	Agarwal	2019	Weak Lensing Effect on CMB in the Presence of a Dipole Anisotropy	
+1901.08679	Tamayo	2019	Fourier-series expansion of the dark-energy equation of state	
+1901.08681	Kenworthy	2019	The Local Perspective on the Hubble Tension: Local Structure Does Not Impact Measurement of the Hubble Constant	cosmo-distance-ladder-h0/skill#errors-that-recur; cosmo-distance-ladder-h0/references/open-questions#a-local-void-or-outflow; cosmo-distance-ladder-h0/references/open-questions#stale-or-wrong-claims-that-still-circulate; cosmo-distance-ladder-h0/references/systematics#local-structure-and-sample-variance; cosmo-tensions-anomalies/references/cosmological-principle#the-local-void-kbc-claim; cosmo-tensions-anomalies/references/open-questions#stale-claims-and-their-corrections; cosmo-tensions-anomalies/references/systematics#h0
+1901.08885	Vitenti	2019	Modeling the large-scale power deficit with smooth and discontinuous primordial spectra	
+1901.09144	Tu	2019	Probing cosmic acceleration by strong gravitational lensing systems	
+1901.09210	Tatekawa	2020	Transients from Initial Conditions Based on Lagrangian Perturbation Theory in $N$-body Simulations III: The Case of GADGET-2 Code	
+1901.09218	Mifsud	2019	An interacting dark sector and the first gravitational-wave standard siren detection	
+1901.09378	Einasto	2019	Evolution of superclusters in the cosmic web	
+1901.09488	Shirasaki	2019	Mock galaxy shape catalogs in the Subaru Hyper Suprime-Cam Survey	
+1901.09737	Ma	2019	Implications of the lens redshift distribution of strong lensing systems: cosmological parameters and the global properties of early-type galaxies	
+1901.09925	Samuroff	2019	Testing the Impact of Satellite Anisotropy on Large and Small Scale Intrinsic Alignments using Hydrodynamical Simulations	
+1901.09927	Mitra	2019	First study of reionization in tilted flat and untilted non-flat dynamical dark energy inflation models	
+1901.09980	Perrott	2020	Sunyaev--Zel'dovich profile fitting with joint AMI-Planck analysis	
+1901.10129	Sakakibara	2019	Effect of lensing magnification on type Ia supernova cosmology	
+1901.10152	Cai	2019	Resonant multiple peaks in the induced gravitational waves	
+1901.10203	Davé	2019	Simba: Cosmological Simulations with Black Hole Growth and Feedback	cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-simulations-mocks/references/surveys-and-data#hydrodynamical-suites-galaxy-formation; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-2-choose-the-targets-and-the-free; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#step-5-model-the-calibration-data-s-biases; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#strong-or-weak-convergence; cosmo-simulations-mocks/deep/hydro-subgrid-calibration#reading-list
+1901.10311	Ringermacher	2020	Reaffirmation of Cosmological Oscillations in the Scale Factor from the Pantheon Compilation of 1048 Type Ia Supernovae	
+1901.10468	Grocholski	2019	On backreaction effects in geometrical destabilisation of inflation	
+1901.10638	Li	2019	Constraining cosmological parameters in FLRW metric with lensed GW+EM signals	
+1901.10690	Biswas	2019	Effects of Massive Neutrinos and Dynamical Dark Energy on the Cluster Mass Function	
+1901.10943	Monsalve	2019	Results from EDGES High-Band: III. New Constraints on Parameters of the Early Universe	
+1901.10947	Colaço	2019	Galaxy clusters and a possible variation of the fine structure constant	
+1901.10981	Liu	2019	Detecting Axion-like Dark Matter with Linearly Polarized Pulsar Light	
+1901.11006	Lazkoz	2019	The Umami Chaplygin Model	
+1901.11031	Gilman	2019	Probing dark matter structure down to $10^7$ solar masses: flux ratio statistics in gravitational lenses with line of sight halos	
+1901.11045	Mason	2019	Inferences on the Timeline of Reionization at z~8 From the KMOS Lens-Amplified Spectroscopic Survey	
+1901.11051	Prochaska	2019	Probing Galactic Halos with Fast Radio Bursts	cosmo-multimessenger/references/physics-and-methods#scatter-and-the-likelihood; cosmo-multimessenger/references/physics-and-methods#codes-and-pipelines; cosmo-multimessenger/references/systematics#fast-radio-bursts-host-and-milky-way-dispersion
+1901.11063	Perenon	2019	Optimising growth of structure constraints on modified gravity	
+1901.11140	ZuHone	2019	Sloshing of Galaxy Cluster Core Plasma in the Presence of Self-Interacting Dark Matter	
+1901.11181	Nan	2019	Large-scale inhomogeneity of dark energy produced in the ancestor vacuum	
+1901.11276	Mulroy	2019	LoCuSS: Scaling relations between galaxy cluster mass, gas, and stellar content	
+1901.11386	Delouis	2019	SRoll2: an improved mapmaking approach to reduce large-scale systematic effects in the Planck High Frequency Instrument legacy maps	cosmo-cmb/references/physics-and-methods#from-time-ordered-data-to-band-powers; cosmo-cmb/references/surveys-and-data#planck; cosmo-cmb/references/surveys-and-data#where-the-data-are; cosmo-cmb/references/systematics#large-scale-polarisation-systematics-and-tau; cosmo-data-pipelines/references/physics-and-methods#cmb-time-ordered-data-to-maps; cosmo-data-pipelines/references/results#cmb-map-making-performance; cosmo-data-pipelines/references/results#history-what-superseded-what; cosmo-data-pipelines/references/surveys-and-data#public-pipeline-software; +1 more: cosmo-data-pipelines 1
+1902.00024	Simionescu	2019	Constraining Gas Motions in the Intra-Cluster Medium	
+1902.00030	Mansfield	2019	The Three Causes of Low-Mass Assembly Bias	cosmo-galaxy-halo-connection/references/physics-and-methods#assembly-bias-and-secondary-dependencies
+1902.00044	Euclid Collaboration	2019	Euclid preparation: IV. Impact of undetected galaxies on weak-lensing shear measurements	cosmo-weak-lensing/deep/shear-calibration#numbers; cosmo-weak-lensing/deep/shear-calibration#what-goes-wrong; cosmo-weak-lensing/deep/shear-calibration#reading-list
+1902.00059	Gressel	2019	Full-sky weak lensing: a nonlinear post-Friedmann treatment	
+1902.00223	Wei	2019	Unbiased Cosmic Opacity Constraints from Standard Sirens and Candles	
+1902.00289	Yin	2019	Observational Constraints on Growth Index with Cosmography	
+1902.00350	Aghanim	2019	PACT I: Combining ACT and Planck data for optimal detection of tSZ signal	
+1902.00459	Carrilho	2019	Magnetogenesis from isocurvature initial conditions	
+1902.00534	Kreisch	2019	The Neutrino Puzzle: Anomalies, Interactions, and Cosmological Tensions	cosmo-neutrinos-dark-matter/references/open-questions#neff-and-light-relics; cosmo-neutrinos-dark-matter/references/physics-and-methods#free-streaming-signatures-that-are-independent; cosmo-neutrinos-dark-matter/references/results#decaying-dark-matter-dark-radiation-and; cosmo-neutrinos-dark-matter/references/surveys-and-data#past-data-sets-superseded-for-these-questions
+1902.00540	Guerreiro	2019	New insight into EM radiation from spinning dust and its influence on the Cosmic Microwave Background	
+1902.00709	Sellentin	2019	Debiasing inference with approximate covariance matrices and other unidentified biases	
+1902.00826	Ooba	2019	Cosmological constraints on the velocity-dependent baryon-dark matter coupling	
+1902.01010	Elahi	2019	Hunting for Galaxies and Halos in simulations with VELOCIraptor	
+1902.01055	Drlica-Wagner	2019	Probing the Fundamental Nature of Dark Matter with the Large Synoptic Survey Telescope	
+1902.01113	Bisnovatyi-Kogan	2019	Spectral distortions in CMB by the bulk Comptonization due to Zeldovich pancakes	
+1902.01142	Sohn	2019	CMB-S4 forecast on the primordial non-Gaussianity parameter of feature models	
+1902.01260	Pierel	2019	Turning Gravitationally Lensed Supernovae into Cosmological Probes	
+1902.01366	Raveri	2019	Reconstructing Gravity on Cosmological Scales	
+1902.01407	Ballardini	2019	Testing extended Jordan-Brans-Dicke theories with future cosmological observations	
+1902.01433	Rose	2019	Think Global, Act Local: The Influence of Environment Age and Host Mass on Type Ia Supernova Light Curves	
+1902.01503	Higuchi	2019	Environmental effects on halo abundance and weak lensing peak statistics toward large underdense regions	
+1902.01566	Paul	2019	Global analysis of luminosity- and colour-dependent galaxy clustering in the Sloan Digital Sky Survey	
+1902.01702	Qi	2019	Cosmic opacity: cosmological-model-independent tests from gravitational waves and Type Ia Supernova	
+1902.01759	Lepers	2019	Quantum mechanical study of the high-temperature $\mathrm{H}^+ + \mathrm{HD} \to \mathrm{D}^+ + \mathrm{H}_2$ reaction for the primordial universe chemistry	
+1902.01783	Martins	2019	Fundamental Physics and Cosmology in the Extremely Large Telescopes Era	
+1902.01815	Kenath	2019	Effects of dark matter in star formation	
+1902.01830	Hung	2019	Advancing the matter bispectrum estimation of large-scale structure: a comparison of dark matter codes	
+1902.01868	Hagstotz	2019	Breaking cosmic degeneracies: Disentangling neutrinos and modified gravity with kinematic information	
+1902.01932	Bellm	2019	The Zwicky Transient Facility: System Overview, Performance, and First Results	cosmo-surveys-facilities/references/physics-and-methods#imaging; cosmo-surveys-facilities/references/physics-and-methods#cadence-and-time-domain-strategy; cosmo-surveys-facilities/references/surveys-and-data#time-domain-surveys
+1902.01988	Qi	2019	Testing the Etherington's distance duality relation at higher redshifts: the combination of radio quasars and gravitational waves	
+1902.02125	Llinares	2019	Non-linear Phenomenology of Disformally Coupled Quintessence	
+1902.02330	Kummer	2019	Simulations of core formation for frequent dark matter self-interactions	
+1902.02438	Fialkov	2019	Signature of Excess Radio Background in the 21-cm Global Signal and Power Spectrum	
+1902.02550	Tarrant	2019	Probing quantum gravity at low energies	
+1902.02695	Caputo	2019	Constraints on millicharged dark matter and axion-like particles from timing of radio waves	
+1902.02785	Leite	2019	Fundamental physics constraints from testing the stability of the fine-structure constant with the ELTs	
+1902.02792	Finkelstein	2019	Conditions for Reionizing the Universe with A Low Galaxy Ionizing Photon Escape Fraction	
+1902.02832	Wu	2019	CO luminosity-Linewidth correlation of low and high redshift galaxies and its possible cosmological utilization	
+1902.02892	Montero-Camacho	2019	Impact of inhomogeneous reionization on the Lyman-$α$ forest	cosmo-lyman-alpha/references/systematics#b5-relics-of-patchy-reionisation
+1902.02946	Hirano	2019	Constraining DHOST theories with linear growth of matter density fluctuations	
+1902.02994	Omar	2019	Role of intracluster supernovae in radio mini-halos in galaxy clusters	
+1902.03004	Ansari	2019	Impact of photometric redshifts on the galaxy power spectrum and BAO scale in the LSST survey	
+1902.03054	Hayashi	2019	Non-sphericity of ultralight axion dark matter haloes in the Galactic dwarf spheroidal galaxies	
+1902.03196	Ryan	2019	Baryon acoustic oscillation, Hubble parameter, and angular size measurement constraints on the Hubble constant, dark energy dynamics, and spatial curvature	
+1902.03234	Aprile	2019	Constraining the Spin-Dependent WIMP-Nucleon Cross Sections with XENON1T	
+1902.03261	Avelino	2019	Type Ia Supernovae are Excellent Standard Candles in the Near-Infrared	
+1902.03580	Qiang	2020	Cosmic Anisotropy and Fast Radio Bursts	
+1902.03624	Bonavera	2019	QSOs sigposting cluster size halos as gravitational lenses: halo mass, projected mass density profile and concentration at $z\sim0.7$	
+1902.03663	Ribli	2019	Weak lensing cosmology with convolutional neural networks on noisy data	
+1902.03786	Chan	2019	A universal constant for dark matter-baryon interplay	
+1902.03928	Adams	2019	The Degree of Fine-Tuning in our Universe -- and Others	
+1902.03951	Chowdhury	2019	Inflation after Planck: Judgment Day	
+1902.04029	Handley	2019	Quantifying tensions in cosmological parameters: Interpreting the DES evidence ratio	cosmo-statistics-inference/skill#what-an-expert-holds-in-mind; cosmo-dark-energy-modified-gravity/references/physics-and-methods#model-comparison-practice; cosmo-dark-energy-modified-gravity/references/systematics#combining-data-sets-that-disagree; cosmo-statistics-inference/references/open-questions#misconceptions-and-stale-claims; cosmo-statistics-inference/references/physics-and-methods#tension-metrics; cosmo-statistics-inference/references/results#tension-metrics-on-the-same-data; cosmo-statistics-inference/references/systematics#informative-priors-and-prior-dependent-evidence; cosmo-statistics-inference/references/systematics#tension-metric-chosen-after-the-fact-or; +5 more: cosmo-statistics-inference 4, cosmo-tensions-anomalies 1
+1902.04031	Amole	2019	Dark Matter Search Results from the Complete Exposure of the PICO-60 C$_3$F$_8$ Bubble Chamber	
+1902.04048	Ajaj	2019	Search for dark matter with a 231-day exposure of liquid argon using DEAP-3600 at SNOLAB	
+1902.04082	Georg	2019	Primordial Black Holes and Co-Decaying Dark Matter	
+1902.04097	Dolinski	2019	Neutrinoless Double-Beta Decay: Status and Prospects	cosmo-neutrinos-dark-matter/references/physics-and-methods#parameterisations-of-the-mass-spectrum
+1902.04246	Terrano	2019	Constraints on axionlike dark matter with masses down to $10^{-23}$ eV/c$^2$	
+1902.04512	Kryukova	2019	Mirror magnetic field and its impact on dark matter distribution in galaxies	
+1902.04550	Alfaro	2020	A nontrivial footprint of standard cosmology in the future observations of low-frequency gravitational waves	
+1902.04585	Ronconi	2019	Cosmic voids uncovered -- first-order statistics of depressions in the biased density field	
+1902.04625	Lynker	2019	Modular Inflation at Higher Level $N$	
+1902.04877	Munshi	2020	Estimating the Integrated Bispectrum from Weak Lensing Maps	
+1902.05088	John	2019	$R_h=ct$ and the eternal coasting cosmological model	
+1902.05286	Martin	2019	Cosmic Inflation: Trick or Treat?	
+1902.05420	Fusco-Femiano	2019	Results from the SuperModel Analysis of the X-COP Galaxy Clusters Sample	
+1902.05508	PTOLEMY collaboration	2019	Neutrino physics with the PTOLEMY project: active neutrino properties and the light sterile case	cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#step-4-forecast-a-dedicated-experiment-ptolemy; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#dirac-or-majorana-and-what-acnb-measures; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#ordering; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#numbers; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#what-goes-wrong; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#reading-list; cosmo-neutrinos-dark-matter/deep/relic-neutrino-background#not-verified
+1902.05532	Asghari	2019	On structure formation from a small-scales-interacting dark sector	
+1902.05569	Akeson	2019	The Wide Field Infrared Survey Telescope: 100 Hubbles for the 2020s	cosmo-surveys-facilities/references/open-questions#slips-already-on-record; cosmo-surveys-facilities/references/physics-and-methods#imaging; cosmo-surveys-facilities/references/surveys-and-data#roman-2-4-m-space-telescope-l2-slitless; cosmo-surveys-facilities/references/surveys-and-data#imaging-surveys; cosmo-surveys-facilities/references/surveys-and-data#not-verified
+1902.05738	Li	2022	Perturbative Resonance during Dark Matter Production and Its Cosmological Implications	
+1902.05894	Shtanov	2019	Viable inflationary magnetogenesis with helical coupling	
+1902.05950	Ho	2020	A Robust and Efficient Deep Learning Method for Dynamical Mass Measurements of Galaxy Clusters	
+1902.05965	Zhang	2019	From Dark Matter to Galaxies with Convolutional Networks	
+1902.06147	Burns	2019	Dark Cosmology: Investigating Dark Matter & Exotic Physics in the Dark Ages using the Redshifted 21-cm Global Spectrum	
+1902.06636	Duque	2019	Point Source Detection and False Discovery Rate Control on CMB Maps	
+1902.06651	Gonzalez-Espinoza	2019	Does the second law hold at cosmic scales?	
+1902.06736	Lozanov	2019	Gravitational perturbations from oscillons and transients after inflation	
+1902.06791	Pascut	2019	Chandra observations of the Abell S0295 cluster	
+1902.06978	Amendola	2019	Measuring gravity at cosmological scales	
+1902.07065	Leloup	2020	Observational status of the Galileon model general solution from cosmological data and gravitational waves	
+1902.07081	Jimenez	2019	The local and distant Universe: stellar ages and $H_0$	
+1902.07108	Pan	2020	Imprints of an extended Chevallier-Polarski-Linder parametrization on the large scale of our universe	
+1902.07147	Castorina	2019	Measuring the growth of structure with intensity mapping surveys	
+1902.07189	Soltis	2019	Percent-Level Test of Isotropic Expansion Using Type Ia Supernovae	
+1902.07226	Tanidis	2019	Developing a unified pipeline for large-scale structure data analysis with angular power spectra -- I. The importance of redshift-space distortions for galaxy number counts	
+1902.07261	Amin	2019	Formation, Gravitational Clustering and Interactions of Non-relativistic Solitons in an Expanding Universe	
+1902.07291	Valdarnini	2019	A multifiltering study of turbulence in a large sample of simulated galaxy clusters	
+1902.07439	Blake	2019	Power spectrum modelling of galaxy and radio intensity maps including observational effects	
+1902.07468	Beck	2019	Dark matter gets DAMPE at high energies	
+1902.07507	Zhu	2019	The $\rm{Y_{SZ,Planck} - Y_{SZ,XMM}}$ scaling relation and its difference between cool-core and non-cool-core clusters	
+1902.07555	Brax	2019	New Bounds on Dark Energy Induced Fifth Forces	
+1902.07667	Cousins	2019	Comment on "Optimal prior for Bayesian inference in a constrained parameter space" by S. Hannestad and T. Tram, arXiv:1710.08899	
+1902.07713	Garaldi	2019	Constraining the Tail-End of Reionization Using Lyman-$α$ Transmission Spikes	
+1902.07719	Jenkins	2020	Shot noise in the astrophysical gravitational-wave background	
+1902.07915	Desgrange	2019	Dynamical spatial curvature as a fit to type Ia supernovae	
+1902.08156	Sazhina	2019	Optical analysis of a CMB cosmic string candidate	
+1902.08161	Ribli	2019	Galaxy shape measurement with convolutional neural networks	
+1902.08187	Cai	2019	When Primordial Black Holes from Sound Speed Resonance Meet a Stochastic Background of Gravitational Waves	
+1902.08268	Lakey	2019	Forecasting Angular Cross Correlations Between Diffuse X-ray Emission and the Thermal Sunyaev-Zel'dovich Effect	
+1902.08282	Brandenberger	2019	Constraints on Superconducting Cosmic Strings from the Global $21$-cm Signal before Reionization	
+1902.08287	Socas-Navarro	2019	Can a negative-mass cosmology explain dark matter and dark energy?	
+1902.08533	Solomon	2019	Massive mimetic cosmology	
+1902.08663	Ito	2019	Dressed Power-law Inflation with Cuscuton	
+1902.08696	Leon	2019	Observational constraints on inflationary potentials within the quantum collapse framework	
+1902.08706	Shaw	2019	The impact of non-Gaussianity on the error covariance for observations of the Epoch of Reionization 21-cm power spectrum	
+1902.08963	Li	2022	Perturbative Resonance in WIMP paradigm and its Cosmological Implications on Cosmic Reheating and Primordial Gravitational Wave Detection	
+1902.09064	Roukema	2019	Does spatial flatness forbid the turnaround epoch of collapsing structures?	
+1902.09120	Matsui	2019	Gravitational wave background from kink-kink collisions on infinite cosmic strings	
+1902.09125	Vidhate	2019	Ghost Collapse : exploring feasibility of spurious Spherical Collapses	
+1902.09423	Gerardi	2019	Reconstruction of the Dark Energy equation of state from latest data: the impact of theoretical priors	
+1902.09456	Pitrou	2020	Radiative transport of relativistic species in cosmology	
+1902.09475	Garrison	2019	Generating Approximate Halo Catalogs for Blind Challenges in Precision Cosmology	
+1902.09519	Bordin	2020	Probing higher-spin fields from inflation with higher-order statistics of the CMB	
+1902.09522	Cui	2019	The large-scale environment from cosmological simulations II: The redshift evolution and distributions of baryons	
+1902.09552	Widmark	2019	21 cm cosmology and spin temperature reduction via spin-dependent dark matter interactions	
+1902.09562	Chatterjee	2019	Ruling out 3 keV warm dark matter using 21 cm-EDGES data	
+1902.09598	Garcia	2019	Stochastic Particle Production in a de Sitter Background	
+1902.09794	Zhang	2019	Non-parametric dark energy reconstruction using the tomographic Alcock-Paczynski test	
+1902.09797	Krolewski	2019	Alignment between filaments and galaxy spins from the MaNGA integral-field survey	cosmo-cosmic-web/skill#what-an-expert-holds-in-mind; cosmo-cosmic-web/references/open-questions#the-spin-alignment-transition; cosmo-cosmic-web/references/open-questions#stale-claims-and-misconceptions; cosmo-cosmic-web/references/results#spin-and-shape-alignments; cosmo-cosmic-web/references/results#history-of-key-numbers; cosmo-cosmic-web/references/surveys-and-data#galaxy-surveys-and-filament-catalogues; cosmo-cosmic-web/references/systematics#alignment-measurement-systematics; cosmo-cosmic-web/deep/spin-alignments#step-1-build-the-skeleton-the-spins-are; +10 more: cosmo-cosmic-web 10
+1902.09919	Duniya	2019	Probing beyond-Horndeski gravity on ultra-large scales	
+1902.10096	Huang	2019	High-redshift Mini-haloes from Modulated Preheating	
+1902.10115	Maeder	2019	Evolution of the early Universe in the scale invariant theory	
+1902.10124	Cataneo	2019	Tests of Gravity with Galaxy Clusters	
+1902.10149	Leclercq	2019	Primordial power spectrum and cosmology from black-box galaxy surveys	
+1902.10155	Shaikh	2019	Joint Bayesian analysis of large angular scale CMB temperature anomalies	
+1902.10488	Broadhurst	2020	Ghostly Galaxies as Solitons of Bose-Einstein Dark Matter	
+1902.10503	Ferreira	2019	Cosmological Tests of Gravity	cosmo-dark-energy-modified-gravity/references/physics-and-methods#what-is-measured
+1902.10636	Pandey	2019	Alleviating the $H_0$ and $σ_8$ anomalies with a decaying dark matter model	
+1902.10687	Traykova	2019	The phenomenology of beyond Horndeski gravity	
+1902.10692	Wright	2020	Investigating the degeneracy between modified gravity and massive neutrinos with redshift-space distortions	
+1902.10694	Martinelli	2019	Constraints on the interacting vacuum -- geodesic CDM scenario	
+1902.10837	Pratt	2019	The galaxy cluster mass scale and its impact on cosmological constraints from the cluster population	cosmo-clusters/references/physics-and-methods; cosmo-clusters/references/physics-and-methods#mass-calibration
+1902.11246	Tarrant	2019	Probing quantum gravity using high-energy astrophysics	
+1902.11265	Kuijken	2019	The fourth data release of the Kilo-Degree Survey: ugri imaging and nine-band optical-IR photometry over 1000 square degrees	cosmo-data-pipelines/references/results#imaging-pipeline-performance; cosmo-data-pipelines/references/results#history-what-superseded-what; cosmo-data-pipelines/references/surveys-and-data#imaging-surveys; cosmo-data-pipelines/references/surveys-and-data#what-each-release-contains; cosmo-data-pipelines/references/surveys-and-data#public-pipeline-software
+1902.11298	Jimenez	2019	Measuring the Homogeneity of the Universe Using Polarization Drift	
+1903.00007	Alsing	2019	Fast likelihood-free cosmology with neural density estimators and active learning	cosmo-beyond-two-point/references/physics-and-methods#method; cosmo-machine-learning/references/physics-and-methods#neural-posterior-likelihood-and-ratio-estimation; cosmo-machine-learning/references/results#history-of-the-key-numbers; cosmo-machine-learning/references/surveys-and-data#public-code-and-data-locations; cosmo-statistics-inference/references/open-questions#simulation-based-inference-validation-and-trust; cosmo-statistics-inference/references/physics-and-methods#what-is-learned; cosmo-statistics-inference/references/physics-and-methods#public-codes; cosmo-statistics-inference/references/results#simulation-based-inference-coverage-and; +3 more: cosmo-statistics-inference 2, cosmo-beyond-two-point 1
+1903.00154	García-Farieta	2019	Clustering and redshift-space distortions in modified gravity models with massive neutrinos	
+1903.00437	Chen	2019	Biased Tracers of Two Fluids in the Lagrangian Picture	
+1903.00540	Stadler	2019	Comprehensive Study of Neutrino-Dark Matter Mixed Damping	
+1903.00701	Li	2019	MeV Dark Matter in light of the Small Scale Crisis	
+1903.00976	Cromer	2019	Improving Constraints on Fundamental Physics Parameters with the Clustering of Sunyaev-Zeldovich Selected Galaxy Clusters	
+1903.01179	De Luca	2020	The Initial Spin Probability Distribution of Primordial Black Holes	
+1903.01473	Alsing	2019	Nuisance hardened data compression for fast likelihood-free inference	
+1903.01709	Garcia	2019	Halo Exclusion Criteria Impacts Halo Statistics	
+1903.01862	Savchenko	2019	New mass bound on fermionic dark matter from a combined analysis of classical dSphs	
+1903.01994	Mukherjee	2019	Is patchy reionization an obstacle in detecting the primordial gravitational wave signal?	
+1903.02007	Ramakrishnan	2019	Cosmic web anisotropy is the primary indicator of halo assembly bias	cosmo-cosmic-web/references/open-questions#does-the-web-affect-galaxies-beyond-halo-mass; cosmo-cosmic-web/references/physics-and-methods#environment-measures-for-haloes-and-galaxies
+1903.02010	Linder	2019	No Run Gravity	
+1903.02030	Merson	2019	Linear bias forecasts for emission line cosmological surveys	
+1903.02036	Barenboim	2019	Inflation meets neutrinos	
+1903.02119	Fukunaga	2019	Efficient self-resonance instability from axions	
+1903.02244	Kaya	2019	A Pre-Merger Stage Galaxy Cluster: Abell 3733	
+1903.02464	de Jong	2019	4MOST: Project overview and information for the First Call for Proposals	cosmo-surveys-facilities/skill#what-an-expert-holds-in-mind; cosmo-surveys-facilities/references/open-questions#stale-claims-that-still-circulate; cosmo-surveys-facilities/references/physics-and-methods#multi-object-spectroscopy; cosmo-surveys-facilities/references/surveys-and-data#4most-4-m-vista-paranal; cosmo-surveys-facilities/references/surveys-and-data#not-verified; cosmo-surveys-facilities/deep/requirements-flowdown#not-verified
+1903.02466	Guiglion	2019	4MOST Survey Strategy Plan	cosmo-surveys-facilities/deep/footprint-tiling-depth#not-verified
+1903.02471	Finoguenov	2019	4MOST Consortium Survey 5: eROSITA Galaxy Cluster Redshift Survey	
+1903.02474	Richard	2019	4MOST Consortium Survey 8: Cosmology Redshift Survey (CRS)	cosmo-data-pipelines/references/surveys-and-data#pipelines-being-built-for-the-next-data; cosmo-surveys-facilities/deep/requirements-flowdown#not-verified
+1903.02476	Swann	2019	4MOST Consortium Survey 10: The Time-Domain Extragalactic Survey (TiDES)	cosmo-surveys-facilities/deep/cadence-time-domain#step-5-plan-the-redshifts-with-the-cadence; cosmo-surveys-facilities/deep/cadence-time-domain#numbers; cosmo-surveys-facilities/deep/cadence-time-domain#reading-list
+1903.02557	Muthukrishna	2019	DASH: Deep Learning for the Automated Spectral Classification of Supernovae and their Hosts	cosmo-machine-learning/references/physics-and-methods#classification-of-transients-and-spectra; cosmo-machine-learning/references/surveys-and-data#public-code-and-data-locations; cosmo-machine-learning/references/systematics#reproducibility-practice
+1903.02561	Kobayashi	2019	Early Cosmological Evolution of Primordial Electromagnetic Fields	
+1903.02595	Mroczkowski	2019	A High-resolution SZ View of the Warm-Hot Universe	
+1903.02666	Fedderke	2019	Axion Dark Matter Detection with CMB Polarization	
+1903.02994	Kawasaki	2019	Effect of nonlinearity between density and curvature perturbations on the primordial black hole formation	
+1903.03026	Schumann	2019	Direct Detection of WIMP Dark Matter: Concepts and Status	
+1903.03105	Shen	2019	Denoising Gravitational Waves with Enhanced Deep Recurrent Denoising Auto-Encoders	
+1903.03125	Rivero	2019	Observable Predictions for Massive-Neutrino Cosmologies with Model-Independent Dark Energy	
+1903.03155	Li	2019	Astrophysical Tests of Dark Matter with Maunakea Spectroscopic Explorer	
+1903.03158	Percival	2019	Cosmology with the MaunaKea Spectroscopic Explorer	
+1903.03263	Sehgal	2019	Science from an Ultra-Deep, High-Resolution Millimeter-Wave Survey	
+1903.03302	Choi	2019	Constraining dark matter-neutrino interactions with IceCube-170922A	
+1903.03383	Zimdahl	2019	Matter Growth in Imperfect Fluid Cosmology	
+1903.03402	Bar	2019	Ultra-light dark matter in disk galaxies	
+1903.03544	Ringeval	2019	A Large Mass Hierarchy from a Small Non-minimal Coupling	
+1903.03628	Hutter	2019	Astro2020 Science White Paper: A proposal to exploit galaxy-21cm synergies to shed light on the Epoch of Reionization	
+1903.03633	Alexanian	2019	Integral representation of the cosmic microwave background spectrum	
+1903.03689	Dvorkin	2019	Neutrino Mass from Cosmology: Probing Physics Beyond the Standard Model	
+1903.03744	Subramanian	2019	From primordial seed magnetic fields to the galactic dynamo	
+1903.04057	Hermans	2019	Likelihood-free MCMC with Amortized Approximate Ratio Estimators	cosmo-machine-learning/references/physics-and-methods#neural-posterior-likelihood-and-ratio-estimation
+1903.04166	Vazza	2019	Detecting shocked intergalactic gas with X-ray and radio observations	
+1903.04218	Chluba	2019	Spectral Distortions of the CMB as a Probe of Inflation, Recombination, Structure Formation and Particle Physics	
+1903.04310	Martins	2019	Fine-structure constant constraints on late-time dark energy transitions	
+1903.04324	Kashlinsky	2019	Populations behind the source-subtracted cosmic infrared background anisotropies	
+1903.04383	Xavier	2019	Largest scales from the largest galaxy surveys: the pseudo Karhunen-Loève method	
+1903.04409	Meerburg	2019	Primordial Non-Gaussianity	
+1903.04419	Hortua	2019	Cosmological Features of Primordial Magnetic Fields	
+1903.04424	Ali-Haimoud	2019	Electromagnetic probes of primordial black holes as dark matter	
+1903.04425	Bechtol	2019	Dark Matter Science in the Era of LSST	
+1903.04496	Kovetz	2019	Astrophysics and Cosmology with Line-Intensity Mapping	
+1903.04503	Acharya	2019	New CMB spectral distortion constraints on decaying dark matter with full evolution of electromagnetic cascades before recombination	
+1903.04510	Morrison	2019	Probing Inhomogeneity in the Helium Ionizing UV Background	
+1903.04513	Diego	2019	Observational signatures of microlensing in gravitational waves at LIGO/Virgo frequencies	
+1903.04518	Finkelstein	2019	Unveiling the Phase Transition of the Universe During the Reionization Epoch with Lyman-alpha	
+1903.04540	Singh	2019	The redshifted 21-cm signal in the EDGES low-band spectrum	
+1903.04550	Walker	2019	Unveiling the Galaxy Cluster - Cosmic Web Connection with X-ray observations in the Next Decade	
+1903.04580	Alvarez	2019	Mapping Cosmic Dawn and Reionization: Challenges and Synergies	
+1903.04597	Bulbul	2019	Probing Macro-Scale Gas Motions and Turbulence in Diffuse Cosmic Plasmas	
+1903.04647	Battaglia	2019	Probing Feedback in Galaxy Formation with Millimeter-wave Observations	
+1903.04657	Caldwell	2019	Astro2020 Science White Paper: Cosmology with a Space-Based Gravitational Wave Observatory	
+1903.04700	Shandera	2019	Probing the origin of our Universe through cosmic microwave background constraints on gravitational waves	
+1903.04730	Palmese	2019	Gravitational wave cosmology and astrophysics with large spectroscopic galaxy surveys	
+1903.04742	Simon	2019	Testing the Nature of Dark Matter with Extremely Large Telescopes	
+1903.04757	Li	2019	The redshift dependence of Alcock-Paczynski effect: cosmological constraints from the current and next generation observations	
+1903.04763	Green	2019	Messengers from the Early Universe: Cosmic Neutrinos and Other Light Relics	
+1903.04825	Brax	2019	Cosmological cancellation of the vacuum energy density	
+1903.04865	Kumar	2019	Dark sector interaction: a remedy of the tensions between CMB and LSS data	
+1903.04944	Basu	2019	"SZ spectroscopy" in the coming decade: Galaxy cluster cosmology and astrophysics in the submillimeter	
+1903.04957	Bellini	2019	Sheer shear: weak lensing with one mode	
+1903.04980	Overzier	2019	Tracing the formation history of galaxy clusters into the epoch of reionization	
+1903.05035	Beaton	2019	Measuring the Hubble Constant Near and Far in the Era of ELT's	
+1903.05042	Kodwani	2019	Initial conditions of the universe: A sign of the sine mode	
+1903.05053	Zagorac	2019	GUT-Scale Primordial Black Holes: Mergers and Gravitational Waves	
+1903.05092	Medezinski	2019	On the Assembly Bias of Cool Core Clusters Traced by H$α$ Nebulae	
+1903.05120	Abolhasani	2019	Resonant Reconciliation of Convex Models and the Planck	
+1903.05128	Scolnic	2019	The Next Generation of Cosmological Measurements with Type Ia Supernovae	
+1903.05140	Gluscevic	2019	Cosmological Probes of Dark Matter Interactions: The Next Decade	
+1903.05161	Pisani	2019	Cosmic voids: a novel probe to shed light on our Universe	cosmo-beyond-two-point/references/physics-and-methods#cosmic-voids
+1903.05199	Becker	2019	Studying the Reionization Epoch with QSO Absorption Lines	
+1903.05606	Mantz	2019	The Future Landscape of High-Redshift Galaxy Cluster Science	
+1903.05645	Achitouv	2019	New constraints on the linear growth rate using cosmic voids in the SDSS DR12 datasets	
+1903.05688	Tangmatitham	2019	Testing the Weak Equivalence Principle with Cosmological Gamma Ray Bursts	
+1903.05924	Wang	2019	Prospective constraints on the primordial black hole abundance from the stochastic gravitational-wave backgrounds produced by coalescing events and curvature perturbations	
+1903.06034	Wang	2019	Illuminating the dark universe with a very high density galaxy redshift survey over a wide area	
+1903.06179	Zhu	2019	Cosmic Reionization On Computers: Reionization Histories of Present-day Galaxies	
+1903.06194	Feix	2019	Isocurvature bounds on axion-like particle dark matter in the post-inflationary scenario	
+1903.06204	Furlanetto	2019	Astro2020 Science White Paper: Insights Into the Epoch of Reionization with the Highly-Redshifted 21-cm Line	
+1903.06212	Furlanetto	2019	Astro 2020 Science White Paper: Fundamental Cosmology in the Dark Ages with 21-cm Line Fluctuations	
+1903.06218	Mirocha	2019	Astro2020 Science White Paper: First Stars and Black Holes at Cosmic Dawn with Redshifted 21-cm Observations	
+1903.06220	Vattis	2019	Late universe decaying dark matter can relieve the H_0 tension	
+1903.06240	Liu	2019	Cosmology with the Highly Redshifted 21cm Line	
+1903.06654	Tanimura	2019	Probing hot gas around luminous red galaxies through the Sunyaev-Zel'dovich effect	
+1903.06682	Handley	2019	Quantifying dimensionality: Bayesian cosmological model complexities	
+1903.06685	Auclair	2019	Cosmic string loop production functions	
+1903.06716	Veena	2019	The Cosmic Ballet II: Spin alignment of galaxies and haloes with large-scale filaments in the EAGLE simulation	
+1903.07046	Faundez	2019	Cross-correlation of POLARBEAR CMB Polarization Lensing with High-$z$ Sub-mm Herschel-ATLAS galaxies	
+1903.07101	MacCrann	2019	Controlling and leveraging small-scale information in tomographic galaxy-galaxy lensing	
+1903.07121	Zaninetti	2019	A new analytical solution for the distance modulus in flat cosmology	
+1903.07160	Jullo	2019	Testing gravity with galaxy-galaxy lensing and redshift-space distortions using CFHT-Stripe 82, CFHTLenS and BOSS CMASS datasets	
+1903.07337	Ding	2020	Detectability of Gravitational Waves from the Coalescence of Massive Primordial Black Holes with Initial Clustering	
+1903.07487	Imrith	2019	The primordial curvature perturbation from lattice simulations	
+1903.07603	Riess	2019	Large Magellanic Cloud Cepheid Standards Provide a 1% Foundation for the Determination of the Hubble Constant and Stronger Evidence for Physics Beyond LambdaCDM	cosmo-distance-ladder-h0/skill#errors-that-recur; cosmo-distance-ladder-h0/references/open-questions#stale-or-wrong-claims-that-still-circulate; cosmo-distance-ladder-h0/references/physics-and-methods#blinding-practice; cosmo-distance-ladder-h0/references/results#history-of-the-key-numbers; cosmo-distance-ladder-h0/references/surveys-and-data#geometric-anchors-current; cosmo-distance-ladder-h0/references/systematics#consistency-of-the-geometric-anchors
+1903.07608	Oleśkiewicz	2019	The connection between halo concentrations and assembly histories: a probe of gravity?	
+1903.07626	Hong	2019	Constraining Cosmology with Big Data Statistics of Cosmological Graphs	
+1903.07652	Kim	2019	Testing Gravity Using Type Ia Supernovae Discovered by Next-Generation Wide-Field Imaging Surveys	
+1903.07687	Wojtak	2019	Magnified or multiply imaged? - Search strategies for gravitationally lensed supernovae in wide-field surveys	
+1903.08008	Vehtari	2019	Rank-normalization, folding, and localization: An improved $\widehat{R}$ for assessing convergence of MCMC	cosmo-statistics-inference/skill#what-an-expert-holds-in-mind; cosmo-statistics-inference/references/open-questions#misconceptions-and-stale-claims; cosmo-statistics-inference/references/physics-and-methods#convergence-criteria-actually-used; cosmo-statistics-inference/references/systematics#unconverged-or-biased-sampling
+1903.08042	Farahi	2019	Mass Variance from Archival X-ray Properties of Dark Energy Survey Year-1 Galaxy Clusters	
+1903.08096	Pietrzyński	2019	A distance to the Large Magellanic Cloud that is precise to one per cent	cosmo-distance-ladder-h0/references/physics-and-methods#geometric-anchors; cosmo-distance-ladder-h0/references/results#other-quantities-worth-having-at-hand; cosmo-distance-ladder-h0/references/surveys-and-data#geometric-anchors-current; cosmo-distance-ladder-h0/references/systematics#not-verified
+1903.08175	Kumar	2019	On the Use of Fast Radio Burst Dispersion Measures as Distance Measures	
+1903.08401	Gheller	2019	A survey of the thermal and non-thermal properties of cosmic filaments	
+1903.08518	Klypin	2019	Suppressing cosmic variance with paired-and-fixed cosmological simulations: average properties and covariances of dark matter clustering statistics	
+1903.08585	Pol	2021	Numerical Simulations of Gravitational Waves from Early-Universe Turbulence	
+1903.08657	Faucher-Giguere	2020	A Cosmic UV/X-ray Background Model Update	
+1903.08798	Winther	2019	Emulators for the non-linear matter power spectrum beyond $Λ$CDM	
+1903.08813	Palmese	2019	Stellar mass as a galaxy cluster mass proxy: application to the Dark Energy Survey redMaPPer clusters	
+1903.08842	Li	2019	Gravitational Production of Superheavy Dark Matter and Associated Cosmological Signatures	
+1903.08848	Feng	2019	Exploring neutrino mass and mass hierarchy in interacting dark energy models	
+1903.08913	Wang	2019	Searching for the Evidence of Dynamical Dark Energy	
+1903.09049	Horowitz	2019	TARDIS Paper I: A Constrained Reconstruction Approach to Modeling the z~2.5 Cosmic Web Probed by Lyman-alpha Forest Tomography	cosmo-cosmic-web/references/physics-and-methods#reconstructing-the-web-from-data; cosmo-cosmic-web/references/surveys-and-data#lyalpha-forest-maps-used-for-the-web; cosmo-simulations-mocks/references/physics-and-methods#constrained-simulations-and-reconstructions-of; cosmo-simulations-mocks/references/results#constrained-simulations-quantified-results; cosmo-simulations-mocks/references/surveys-and-data#constrained-simulations-of-the-local-universe; cosmo-lyman-alpha/deep/tomography-voids#wiener-filter-constrained-flux-reconstruction; cosmo-lyman-alpha/deep/tomography-voids#numbers; cosmo-lyman-alpha/deep/tomography-voids#what-goes-wrong; +1 more: cosmo-lyman-alpha 1
+1903.09154	Creque-Sarbinowski	2019	Direct millicharged dark matter cannot explain EDGES	
+1903.09187	Grohs	2019	Big Bang Nucleosynthesis and Neutrino Cosmology	
+1903.09208	Ferraro	2019	Inflation and Dark Energy from spectroscopy at $z > 2$	
+1903.09323	Mandelbaum	2019	Wide-field Multi-object Spectroscopy to Enhance Dark Energy Science from LSST	
+1903.09324	Hložek	2019	Single-object Imaging and Spectroscopy to Enhance Dark Energy Science from LSST	
+1903.09325	Newman	2019	Deep Multi-object Spectroscopy to Enhance Dark Energy Science from LSST	
+1903.09598	Dimopoulos	2019	Primordial Black Holes from Thermal Inflation	
+1903.09599	Drewes	2022	Measuring the Inflaton Coupling in the CMB	
+1903.09651	Sridhar	2019	Cosmic distance determination from photometric redshift samples using BAO peaks only	
+1903.09656	Wang	2019	How to Optimally Constrain Galaxy Assembly Bias: Supplement Projected Correlation Functions with Count-in-cells Statistics	
+1903.09687	Martínez-Aldama	2019	Can reverberation-measured quasars be used for cosmology?	
+1903.09690	Golat	2020	Evanescent Gravitational Waves	
+1903.09694	Gould	2019	Does History Repeat Itself? Periodic Time Cosmology	
+1903.09715	Pearson	2019	Computing 3 point correlation function randoms counts without the randoms catalogue	
+1903.09883	Slosar	2019	Scratches from the Past: Inflationary Archaeology through Features in the Power Spectrum of Primordial Fluctuations	cosmo-inflation-primordial/references/physics-and-methods#what-is-measured-and-why-it-constrains-the
+1903.10038	Lambiase	2019	Consequences of Modified Cosmologies in DM abundance and PeV IceCube signals	
+1903.10509	Murgia	2019	Lyman-$α$ forest constraints on Primordial Black Holes as Dark Matter	
+1903.10518	Rubin	2019	Constraining the Dimensionality of SN Ia Spectral Variation with Twins	
+1903.10524	Ramanah	2019	Painting halos from cosmic density fields of dark matter with physically motivated neural networks	
+1903.10712	Popa	2019	Cosmological constraints on sterile neutrino Dark Matter production mechanisms	
+1903.10758	Basilakos	2020	Growth index of matter perturbations in the light of Dark Energy Survey	
+1903.10849	McLeod	2020	The Two Body Problem in the Presence of Dark Energy and Modified Gravity: Application to the Local Group	
+1903.10860	Moss	2019	Accelerated Bayesian inference using deep learning	
+1903.10969	Pan	2019	Observational constraints on sign-changeable interaction models and alleviation of the $H_0$ tension	
+1903.10980	Dvornik	2019	The case for two-dimensional galaxy-galaxy lensing	
+1903.11009	Cembranos	2019	Non-comoving Cosmology	
+1903.11052	Domínguez-Fernández	2019	Dynamical evolution of magnetic fields in the intracluster medium	
+1903.11127	Padilla	2021	Cosmological parameter inference with Bayesian statistics	
+1903.11154	Cicciarella	2019	An Hamilton-Jacobi formulation of anisotropic inflation	
+1903.11254	He	2019	An accurate method to determine the systematics due to the peculiar velocities of galaxies in measuring the Hubble constant from gravitational wave standard sirens	
+1903.11402	Gorce	2019	Studying the morphology of reionisation with the triangle correlation function of phases	
+1903.11427	Ando	2019	Halo Substructure Boosts to the Signatures of Dark Matter Annihilation	
+1903.11433	Li	2019	General Cosmography Model with Spatial Curvature	
+1903.11472	Vieira	2019	Constraining the physics of the early Universe	
+1903.11607	McAneny	2019	New Shapes of Primordial Non-Gaussianity from Quasi-Single Field Inflation with Multiple Isocurvatons	
+1903.11608	Lovell	2019	Simulating the dark matter decay signal from the Perseus galaxy cluster	
+1903.11743	Colgáin	2019	A hint of matter underdensity at low $z$?	
+1903.11744	Chang	2019	Tomography of the Cosmic Dawn and Reionization Eras with Multiple Tracers	
+1903.11756	Kessler	2019	Models and Simulations for the Photometric LSST Astronomical Time Series Classification Challenge (PLAsTiCC)	cosmo-machine-learning/references/surveys-and-data#time-domain-classification-challenges; cosmo-machine-learning/references/surveys-and-data#public-code-and-data-locations; cosmo-machine-learning/references/surveys-and-data#timeline-past-current-planned
+1903.11809	Meena	2019	Gravitational lensing of gravitational waves: wave nature and prospects for detection	
+1903.11820	Wolfson	2019	Small field models of inflation that predict a tensor-to-scalar ratio $r=0.03$	
+1903.11843	Ben-Dayan	2019	Constraints on Scalar and Tensor spectra from $N_{eff}$	
+1903.11940	Hiss	2019	A Novel Statistical Method for Measuring the Temperature-Density Relation in the IGM Using the $b$-$N_{\text{HI}}$ Distribution of Absorbers in the Ly$α$ Forest	
+1903.11985	Bohlin	2019	CALSPEC: WFC3 IR Grism Spectrophotometry	cosmo-photometry-photoz/references/surveys-and-data#standards-and-reference-catalogues
+1903.12016	Slosar	2019	Dark Energy and Modified Gravity	
+1903.12097	Domínguez	2019	A new measurement of the Hubble constant and matter content of the Universe using extragalactic background light $γ$-ray attenuation	
+1903.12173	Tröster	2019	Painting with baryons: augmenting N-body simulations with gas using deep generative models	cosmo-machine-learning/references/physics-and-methods#learned-corrections-of-fast-simulations
+1903.12253	Mishra	2020	Baryon density extraction and isotropy analysis of Cosmic Microwave Background using Deep Learning	
+1903.12308	Turner	2020	Cosmology with powerful radio-loud AGNs	
+1903.12346	Davies	2019	Time-dependent behaviour of quasar proximity zones at $z \sim 6$	
+1903.12401	Zhao	2019	Anisotropy of the Universe via the Pantheon supernovae sample revisited	
+1903.12573	Angélil	2019	Primordial Gravitational Waves in the Cosmic Bubble Chamber	
+1903.12580	Castellano	2019	Constraining Dark Matter models with extremely distant galaxies	
+1903.12631	Takalana	2019	Differential Observation Techniques for the SZE-21cm and radio sources	
+1904.00024	Heinrich	2019	BAO Modulation as a Probe of Compensated Isocurvature Perturbations	
+1904.00217	Eikenberry	2019	Astro2020 White Paper: A Direct Measure of Cosmic Acceleration	
+1904.00451	Liu	2019	Blind correction of the EB-leakage in the pixel domain	
+1904.00498	CRESST Collaboration	2019	First results from the CRESST-III low-mass dark matter program	
+1904.00657	Wang	2021	Exploring New Physics Beyond the Standard Cosmology with Dark Energy Survey Year 1 Data	
+1904.00673	Abramo	2019	Fisher matrix for multiple tracers: model independent constraints on the redshift distortion parameter	
+1904.00774	Marra	2019	Observing the dark sector	
+1904.00802	Darling	2019	Extragalactic Proper Motions: Gravitational Waves and Cosmology	
+1904.00884	Chamings	2019	Early dark energy constraints on growing neutrino quintessence cosmologies	
+1904.00970	De Luca	2019	The Ineludible non-Gaussianity of the Primordial Black Hole Abundance	
+1904.00984	Young	2019	Primordial black hole formation and abundance: contribution from the non-linear relation between the density and curvature perturbation	
+1904.00991	Durakovic	2019	Reconstructing the EFT of Inflation from Cosmological Data	
+1904.01016	Agrawal	2023	Rock 'n' Roll Solutions to the Hubble Tension	
+1904.01022	Contarini	2019	Cosmological exploitation of the size function of cosmic voids identified in the distribution of biased tracers	
+1904.01029	Yu	2020	Probing Primordial Chirality with Galaxy Spins	
+1904.01030	Nadathur	2019	Beyond BAO: improving cosmological constraints from BOSS with measurement of the void-galaxy cross-correlation	cosmo-beyond-two-point/skill#errors-that-recur; cosmo-beyond-two-point/references/open-questions#are-the-void-ap-constraints-as-tight-as-quoted; cosmo-beyond-two-point/references/physics-and-methods#void-galaxy-cross-correlation-ap-and-rsd; cosmo-beyond-two-point/references/results#void-galaxy-cross-correlation-ap-and-rsd; cosmo-beyond-two-point/references/results#history-and-what-is-superseded; cosmo-beyond-two-point/references/systematics#rsd-in-the-void-positions-selection-bias; cosmo-beyond-two-point/references/systematics#response-of-the-void-finder-to-the-fiducial; cosmo-beyond-two-point/deep/void-galaxy-rsd-ap#not-verified
+1904.01110	Kamble	2019	Measurements of effective optical depth in the Ly$α$ forest from the BOSS DR12 Quasar sample	
+1904.01174	Doré	2019	WFIRST: The Essential Cosmology Space Observatory for the Coming Decade	
+1904.01180	Yang	2019	Evidence for CII diffuse line emission at redshift $z\sim2.6$	
+1904.01342	Holanda	2019	Galaxy cluster Sunyaev-Zel'dovich effect scaling-relation and type Ia supernova observations as a test for the cosmic distance duality relation	
+1904.01387	Karacayli	2019	Anatomy of Cosmic Tidal Reconstruction	
+1904.01479	Cunnington	2019	Impact of Foregrounds on HI Intensity Mapping Cross-Correlations with Optical Surveys	
+1904.01488	Papageorgiou	2019	Nonlinear perturbations from axion-gauge fields dynamics during inflation	
+1904.01547	Hazra	2020	Joining bits and pieces of reionization history	
+1904.01590	Neufeld	2019	Dark Matter that Interacts with Baryons: Experimental Limits on the Interaction Cross-section for 27 Atomic Nuclei, and Resultant Constraints on the Particle Properties	
+1904.01594	Valerdi	2019	Determination of the primordial helium abundance based on NGC 346 an HII region of the Small Magellanic Cloud	cosmo-bbn/references/surveys-and-data#helium-4-metal-poor-h-ii-region-programmes
+1904.01604	Ni	2019	Predictions for the Abundance of High-redshift Galaxies in a Fuzzy Dark Matter Universe	
+1904.01744	Liao	2019	Constraints on cosmic curvature with lensing time delays and gravitational waves	
+1904.01753	Xu	2019	Forecasting Cosmological Bias due to Local Gravitational Redshift	
+1904.01771	Lu	2019	Primordial Black Hole Microlensing: The Einstein Crossing Time Distribution	
+1904.01958	Rozner	2020	Axion resonances in binary pulsar systems	
+1904.02070	Barreira	2020	Separate Universe Simulations with IllustrisTNG: baryonic effects on power spectrum responses and higher-order statistics	
+1904.02115	Namikawa	2019	CMB Constraints on the Stochastic Gravitational-Wave Background at Mpc scales	
+1904.02116	Namikawa	2019	Evidence for the Cross-correlation between Cosmic Microwave Background Polarization Lensing from POLARBEAR and Cosmic Shear from Subaru Hyper Suprime-Cam	
+1904.02129	Carr	2020	Primordial black holes from the QCD epoch: Linking dark matter, baryogenesis and anthropic selection	
+1904.02180	Speagle	2019	dynesty: A Dynamic Nested Sampling Package for Estimating Bayesian Posteriors and Evidences	cosmo-software-ecosystem/references/physics-and-methods#sampler-families; cosmo-software-ecosystem/references/surveys-and-data#samplers
+1904.02396	Chen	2020	Distinguishing Primordial Black Holes from Astrophysical Black Holes by Einstein Telescope and Cosmic Explorer	
+1904.02458	Li	2019	Implications of the possible 21-cm line excess at cosmic dawn on dynamics of interacting dark energy	
+1904.02599	Shiraishi	2019	General modal estimation for cross-bispectra	
+1904.02625	Park	2019	$Λ$CDM or self-interacting neutrinos? - how CMB data can tell the two models apart	
+1904.02637	Roy	2020	Detectability of the $τ_{es}$-21cm cross-correlation: a tomographic probe of patchy reionization	
+1904.03097	Boyarsky	2019	21-cm observations and warm dark matter models	
+1904.03201	Neyrinck	2020	Halo Spin from Primordial Inner Motions	
+1904.03318	Ureña-López	2019	Scalar field dark matter with a cosh potential, revisited	
+1904.03400	de Sainte Agathe	2019	Baryon acoustic oscillations at z = 2.34 from the correlations of Ly$α$ absorption in eBOSS DR14	cosmo-lyman-alpha/references/physics-and-methods#forest-regions-masks-and-catalogues; cosmo-lyman-alpha/references/physics-and-methods#the-model; cosmo-lyman-alpha/references/results#history-of-the-lyalpha-bao-measurement; cosmo-lyman-alpha/references/surveys-and-data#past-sdss-i-ii-boss-eboss
+1904.03430	Blomqvist	2019	Baryon acoustic oscillations from the cross-correlation of Ly$α$ absorption and quasars in eBOSS DR14	cosmo-lyman-alpha/references/results#history-of-the-lyalpha-bao-measurement; cosmo-lyman-alpha/references/surveys-and-data#past-sdss-i-ii-boss-eboss
+1904.03772	Arora	2020	Power law pseudo phase-space density profiles of dark matter halos: fluke of physics?	
+1904.03781	Croker	2020	Implications of Symmetry and Pressure in Friedmann Cosmology. II. Stellar Remnant Black Hole Mass Function	
+1904.03790	Li	2019	Revisiting Metastable Dark Energy and Tensions in the Estimation of Cosmological Parameters	
+1904.04041	Wang	2019	A model independent constraint on the temporal evolution of the speed of light	
+1904.04086	Bastero-Gil	2019	Reexamination of the warm inflation curvature perturbations spectrum	
+1904.04106	Doussot	2019	Improved supervised learning methods for EoR parameters reconstruction	
+1904.04124	Liu	2019	From top-hat masking to smooth transitions: P-filter and its application to polarized microwave sky maps	
+1904.04149	Dai	2019	Revisiting the Instability Problem of Interacting Dark Energy Model in the Parametrized Post-Friedmann Framework	
+1904.04199	Baxter	2019	Constraining the Rotational Kinematic Sunyaev-Zel'dovich Effect in Massive Galaxy Clusters	
+1904.04260	Svensmark	2020	Estimating the dark matter velocity anisotropy to the cluster edge	
+1904.04262	Jain	2019	Statistics of Inflating Regions in Eternal Inflation	
+1904.04274	Gurung-Lopez	2020	Lyman-alpha emitters in a cosmological volume II: the impact of the intergalactic medium	
+1904.04683	Li	2019	Testing the scale-dependent hemispherical asymmetry with the 21-cm power spectrum from the epoch of reionization	
+1904.05048	Repp	2019	A Gravitational Ising Model for the Statistical Bias of Galaxies	
+1904.05210	Dakin	2019	Dark energy perturbations in $N$-body simulations	
+1904.05348	Hotinli	2020	The search for anisotropy in the gravitational-wave background with pulsar-timing arrays	
+1904.05350	Vossberg	2019	The density distribution of accreting cosmic filaments as shaped by Kelvin-Helmholtz instability	
+1904.05364	Taylor	2019	Cosmic Shear: Inference from Forward Models	
+1904.05503	Park	2019	Alcock-Paczynski Test with the Evolution of Redshift-Space Galaxy Clustering Anisotropy	
+1904.05589	Abolhasani	2019	Cherenkov in the Sky: Measuring the Sound Speed of Primordial Scalar Fluctuations	
+1904.05707	Ramberg	2019	Probing the Early Universe with Axion Physics and Gravitational Waves	
+1904.05874	Melville	2020	Positivity in the sky	
+1904.06135	Ntelis	2021	Cosmological constraints from cosmic homogeneity	
+1904.06219	Davies	2019	Dark-Ages Reionisation & Galaxy Formation Simulation XVI: The Thermal Memory of Reionisation	
+1904.06248	Clerc	2019	Towards mapping turbulence in the intra-cluster medium -- I. Sample variance in spatially-resolved X-ray line diagnostics	
+1904.06249	Cucchetti	2019	Towards mapping turbulence in the intra-cluster medium -- II. Measurement uncertainties in the estimation of structure functions	
+1904.06289	Lin	2019	Dynamical Analysis of Attractor Behavior in Constant Roll Inflation	
+1904.06294	Arjona	2019	Designing Horndeski and the effective fluid approach	
+1904.06840	Kapahtia	2019	Morphology of 21cm brightness temperature during the Epoch of Reioinization using Contour Minkowski Tensor	
+1904.06948	Lentz	2019	Axion Structure Formation II: The Wrath of Collapse	
+1904.06951	Hurier	2019	Cosmological constraints from the mass accretion rate I: galaxy cluster number count evolution	
+1904.07173	Kitching	2019	Propagating Residual Biases in Cosmic Shear Power Spectra	
+1904.07237	Yıldırım	2020	Time-delay cosmographic forecasts with strong lensing and JWST stellar kinematics	
+1904.07239	Wagner	2019	Generalised model-independent characterisation of strong gravitational lenses VI: the origin of the formalism intrinsic degeneracies and their influence on $H_0$	
+1904.07249	Gonzalez	2019	Exploring the CMB Power Suppression in Canonical Inflation Models	
+1904.07253	Sorce	2019	Virgo: an unlikely cluster of galaxies because of its environment	
+1904.07503	Vallejo-Peña	2019	Are primordial black holes produced by entropy perturbations in single field inflationary models?	
+1904.07524	Murata	2019	The mass-richness relation of optically-selected clusters from weak gravitational lensing and abundance with Subaru HSC first-year data	cosmo-clusters/deep/optical-selection-projection; cosmo-clusters/deep/optical-selection-projection#step-1-separate-the-richness-noise-from-the; cosmo-clusters/deep/optical-selection-projection#numbers; cosmo-clusters/deep/optical-selection-projection#what-goes-wrong; cosmo-clusters/deep/optical-selection-projection#reading-list
+1904.07608	Johnson	2019	Low-energy modified gravity signatures on the large-scale structures	
+1904.07610	Hurier	2019	Evolution of the mass-richness relation for the redMaPPer catalog	
+1904.07757	Cusin	2019	Stochastic gravitational wave background anisotropies in the mHz band: astrophysical dependencies	
+1904.07795	Pitrou	2020	QED corrections to the big-bang nucleosynthesis reaction rates	
+1904.07797	Cusin	2019	Properties of the stochastic astrophysical gravitational wave background: astrophysical sources dependencies	
+1904.07810	Forastieri	2019	Cosmological constraints on neutrino self-interactions with a light mediator	
+1904.07831	Babb	2019	Dicarbon formation in collisions of two carbon atoms	
+1904.07841	Daverio	2019	General Relativistic Cosmological N-body Simulations I: time integration	
+1904.07855	Pogosian	2019	Future CMB constraints on cosmic birefringence and implications for fundamental physics	
+1904.07868	Muñoz	2019	A Standard Ruler at Cosmic Dawn	
+1904.07881	Muñoz	2019	Robust Velocity-induced Acoustic Oscillations at Cosmic Dawn	
+1904.07887	Zubeldia	2019	Cosmological constraints from Planck galaxy clusters with CMB lensing mass bias calibration	cosmo-clusters/skill#what-an-expert-holds-in-mind; cosmo-clusters/references/open-questions#the-planck-mass-bias-which-number-and-is-there; cosmo-clusters/references/physics-and-methods#what-is-measured-and-why-it-constrains-cosmology; cosmo-clusters/references/physics-and-methods#mass-calibration; cosmo-clusters/references/results#planck-sz-clusters-and-the-mass-bias-question; cosmo-clusters/references/results#history-of-the-cluster-amplitude; cosmo-clusters/references/surveys-and-data#lensing-data-sets-used-for-mass-calibration; cosmo-clusters/deep/cmb-cluster-lensing#step-2-prepare-the-maps; +10 more: cosmo-clusters 10
+1904.07896	Martins	2019	Consistency of local and astrophysical tests of the stability of fundamental constants	
+1904.07905	Gouin	2019	Weak lensing in the Horizon-AGN simulation lightcone. Small scale baryonic effects	
+1904.08217	Farrag	2019	Probing 21cm cosmology and radiative neutrino decays	
+1904.08851	de Mattia	2019	Integral constraints in spectroscopic surveys	cosmo-galaxy-clustering/skill#systematics-a-referee-checks; cosmo-galaxy-clustering/references/physics-and-methods#window-function-and-integral-constraints; cosmo-galaxy-clustering/references/systematics#window-integral-constraints-and-wide-angle-terms; cosmo-galaxy-clustering/deep/estimators-window#step-5-model-the-integral-constraints-the-data; cosmo-galaxy-clustering/deep/estimators-window#random-redshifts-and-the-radial-ic; cosmo-galaxy-clustering/deep/estimators-window#imaging-weights-and-the-angular-ic; cosmo-galaxy-clustering/deep/estimators-window#numbers; cosmo-galaxy-clustering/deep/estimators-window#what-goes-wrong; +1 more: cosmo-galaxy-clustering 1
+1904.08859	Castorina	2019	Redshift-weighted constraints on primordial non-Gaussianity from the clustering of the eBOSS DR14 quasars in Fourier space	cosmo-inflation-primordial/references/physics-and-methods#scale-dependent-bias-large-scale-structure; cosmo-inflation-primordial/references/results#local-shape-from-scale-dependent-bias-power; cosmo-inflation-primordial/references/results#history-of-the-key-numbers; cosmo-inflation-primordial/references/surveys-and-data#galaxy-and-quasar-surveys; cosmo-inflation-primordial/deep/lss-bispectrum-png#step-4-measure-p-and-b-without-window; cosmo-inflation-primordial/deep/lss-bispectrum-png#numbers; cosmo-inflation-primordial/deep/lss-bispectrum-png#reading-list
+1904.08912	Alexander	2019	Axion-Dilaton Destabilization and the Hubble Tension	
+1904.08927	Li	2019	Cosmology-independent estimate of the fraction of baryon mass in the IGM from fast radio burst observations	
+1904.08976	The LIGO Scientific Collaboration	2019	Search for sub-solar mass ultracompact binaries in Advanced LIGO's second observing run	
+1904.09003	Grin	2019	Gravitational probes of ultra-light axions	
+1904.09104	Yang	2019	Constraints on the small scale curvature perturbation using Planck-2015 data	
+1904.09121	Saga	2019	Secondary CMB temperature anisotropies from magnetic reheating	
+1904.09242	Davoudiasl	2019	Ultra Light Boson Dark Matter and Event Horizon Telescope Observations of M87*	
+1904.09296	Liu	2019	Code package for calculating modified cosmic ionization and thermal histories with dark matter and other exotic energy injections	cosmo-early-universe-exotica/references/physics-and-methods#energy-injection-during-recombination-and-the; cosmo-early-universe-exotica/references/physics-and-methods#public-codes; cosmo-early-universe-exotica/references/systematics#energy-injection-and-magnetic-field-limits
+1904.09590	Mifsud	2019	Complementary probes of inflationary cosmology	
+1904.09698	Zhang	2019	Detecting the neutrino mass and mass hierarchy from global data	
+1904.09904	Pordeus-da-Silva	2019	Theoretical foundations of the reduced relativistic gas in the cosmological perturbed context	
+1904.09988	Rau	2020	Estimating redshift distributions using Hierarchical Logistic Gaussian processes	
+1904.09999	Ghara	2019	Impact of Ly$α$ heating on the global 21-cm signal from the Cosmic Dawn	
+1904.10000	Nadler	2019	Constraints on Dark Matter Microphysics from the Milky Way Satellite Population	cosmo-neutrinos-dark-matter/references/open-questions#interacting-and-decaying-dark-matter; cosmo-neutrinos-dark-matter/references/results#interacting-dark-matter-95-upper-limits; cosmo-neutrinos-dark-matter/references/surveys-and-data#milky-way-and-local-group; cosmo-neutrinos-dark-matter/references/systematics#interacting-and-self-interacting-dark-matter; cosmo-neutrinos-dark-matter/deep/interacting-decaying-dm#step-5-carry-the-linear-result-to-the-data; cosmo-neutrinos-dark-matter/deep/interacting-decaying-dm#numbers; cosmo-neutrinos-dark-matter/deep/interacting-decaying-dm#reading-list
+1904.10024	Brzycki	2019	A Parameter Space Exploration of Galaxy Cluster Mergers II: Effects of Magnetic Fields	
+1904.10033	Contreras	2019	Towards detection of relativistic effects in galaxy number counts using kSZ Tomography	
+1904.10298	Tada	2019	Primordial black hole tower: Dark matter, earth-mass, and LIGO black holes	
+1904.10363	Tanaka	2020	Detectability of CMB Weak Lensing and HI Cross Correlation and constraints on cosmological parameters	
+1904.10418	Dinda	2019	A model independent parametrization of the late time cosmic acceleration: constraints on the parameters from recent observations	
+1904.10459	Davies	2019	Ionization bias and the ghost proximity effect near $z\gtrsim6$ quasars in the shadow of proximate absorption systems	
+1904.10483	Adshead	2019	Gravitational waves from fermion production during axion inflation	
+1904.10521	Huang	2020	Accounting for Correlations When Fitting Extra Cosmological Parameters	
+1904.10544	Linder	2019	Developments in Cosmic Growth and Gravitation	
+1904.10857	Fialkov	2019	Extracting the Global Signal from 21-cm Fluctuations: the Multi-Tracer Approach	
+1904.10965	Birrer	2019	Astrometric requirements for strong lensing time-delay cosmography	
+1904.10971	Sato-Polito	2019	Constraints on the primordial curvature power spectrum from primordial black holes	
+1904.10981	Cayuso	2019	Towards testing CMB anomalies using the kinetic and polarized Sunyaev Zel'dovich effects	
+1904.11055	Tomlinson	2019	Efficient parallel algorithm for estimating higher-order polyspectra	
+1904.11068	Ribeiro	2019	Observational Constraints on the Dark Energy Equation of State	
+1904.11070	Philcox	2020	RascalC: A Jackknife Approach to Estimating Single and Multi-Tracer Galaxy Covariance Matrices	cosmo-galaxy-clustering/references/physics-and-methods#covariance-and-likelihood; cosmo-galaxy-clustering/references/physics-and-methods#public-codes-and-pipelines; cosmo-statistics-inference/references/physics-and-methods#analytic-and-semi-analytic-covariances; cosmo-statistics-inference/references/physics-and-methods#public-codes; cosmo-statistics-inference/references/results#numbers-stated-in-the-papers; cosmo-statistics-inference/references/surveys-and-data#desi; cosmo-statistics-inference/references/systematics#jackknife-and-internal-covariance-estimates; cosmo-statistics-inference/references/systematics#analytic-covariance-missing-terms-and-cosmology
+1904.11294	Lazeyras	2019	A robust measurement of the first higher-derivative bias of dark matter halos	
+1904.11428	Fujita	2019	Scale-invariant Helical Magnetic Fields from Inflation	
+1904.11448	Markovic	2019	Assessing non-linear models for galaxy clustering I: unbiased growth forecasts from multipole expansion	
+1904.11470	Sola	2019	Signs of Interacting Vacuum and Dark Matter in the Universe	
+1904.11482	García-Bellido	2019	A common origin for baryons and dark matter	
+1904.11556	Odegard	2019	Determination of the Cosmic Infrared Background from COBE/FIRAS and Planck HFI Observations	
+1904.11623	Trott	2019	Robust statistics toward detection of the 21 cm signal from the Epoch of Reionisation	
+1904.11670	Kale	2019	A radio halo surrounding the Brightest Cluster Galaxy in RXCJ0232.2-4420: a mini-halo in transition ?	
+1904.11751	Liu	2019	Complementary constraints on dark energy equation of state from strongly lensed gravitational wave	
+1904.11773	Dakin	2019	Fully relativistic treatment of decaying cold dark matter in $N$-body simulations	
+1904.11920	Mehrabi	2019	Information gains from Monte Carlo Markov Chains	
+1904.11923	Modi	2019	Intensity mapping with neutral hydrogen and the Hidden Valley simulations	
+1904.11966	Heitmann	2019	HACC Cosmological Simulations: First Data Release	
+1904.11970	Heitmann	2019	The Outer Rim Simulation: A Path to Many-Core Supercomputers	cosmo-simulations-mocks/references/physics-and-methods#n-body-methods-and-codes; cosmo-simulations-mocks/references/surveys-and-data#gravity-only-suites
+1904.11980	Yang	2020	Forecasting Interacting Vacuum-Energy Models using Gravitational Waves	
+1904.12071	Digman	2019	Forecasting Super-Sample Covariance in Future Weak Lensing Surveys with SuperSCRAM	
+1904.12089	Gong	2019	Probing galaxy cluster and intra-cluster gas with luminous red galaxies	
+1904.12241	Yapici	2019	Fast Mock Catalog Generation for Large Scale Structure Modeling	
+1904.12310	Kodwani	2019	Screened fifth forces in parity-breaking correlation functions	
+1904.12440	Minami	2019	Simultaneous determination of the cosmic birefringence and miscalibrated polarisation angles from CMB experiments	cosmo-inflation-primordial/references/physics-and-methods#cosmic-birefringence
+1904.12703	Lee	2019	A solution to the initial condition problems of inflation : NATON	
+1904.12846	Zamudio-Fernandez	2019	HIGAN: Cosmic Neutral Hydrogen with Generative Adversarial Networks	
+1904.12864	Takahashi	2019	Anthropic Bound on Dark Radiation and its Implications for Reheating	
+1904.12878	Inomata	2023	Gravitational Waves Induced by Scalar Perturbations during a Gradual Transition from an Early Matter Era to the Radiation Era	
+1904.12879	Inomata	2023	Enhancement of Gravitational Waves Induced by Scalar Perturbations due to a Sudden Transition from an Early Matter Era to the Radiation Era	
+1904.12903	Brando	2019	Modified Gravity Away from a $Λ$CDM Background	
+1904.12995	Mocanu	2019	Consistency of cosmic microwave background temperature measurements in three frequency bands in the 2500-square-degree SPT-SZ survey	
+1904.13261	Sarkar	2019	Stochastic gravitational wave background from accreting primordial black hole binaries during early inspiral stage	
+1904.13265	Zhang	2019	Predicting CMB dust foreground using galactic 21 cm data	
+1904.13347	Pandey	2019	Constraints on the redshift evolution of astrophysical feedback with Sunyaev-Zeldovich effect cross-correlations	cosmo-cmb-lss-cross-correlations/references/physics-and-methods#thermal-sunyaev-zel-dovich-x-lss; cosmo-cmb-lss-cross-correlations/references/results#tsz-x-galaxy-positions-bias-weighted-pressure
+1904.13378	Wilson	2019	Cosmology with dropout selection: Straw-man surveys and CMB lensing	
+1904.13392	Raghunathan	2019	An Inpainting Approach to Tackle the Kinematic and Thermal SZ Induced Biases in CMB-Cluster Lensing Estimators	
+1905.00013	Henden	2019	The redshift evolution of X-ray and Sunyaev-Zel'dovich scaling relations in the FABLE simulations	
+1905.00017	Vega-Ferrero	2019	Probability of magnification in the $\textit{Hubble Frontier Fields}$ clusters	
+1905.00022	Lawson	2019	Gravitationally trapped axions on Earth	
+1905.00025	Diego	2020	Free-form lens model and mass estimation of the high redshift galaxy cluster ACT-CL J0102-4915, "El Gordo"	
+1905.00209	Chung	2021	A partial inventory of observational anisotropies in single-dish line-intensity mapping	
+1905.00221	Rameez	2019	Concerns about the reliability of publicly available SNe Ia data	
+1905.00361	Zhu	2020	Measuring dark matter-neutrino relative velocity on cosmological scales	
+1905.00370	Georgiou	2019	GAMA+KiDS: Alignment of galaxies in galaxy groups and its dependence on galaxy scale	
+1905.00371	Sang	2019	Stochastic Gravitational-Wave Background from Axion-Monodromy Oscillons in String Theory During Preheating	
+1905.00375	Wittman	2019	Dynamics of Merging Galaxy Clusters from Simulated Analogs	
+1905.00410	Vicinanza	2019	Minkowski Functionals of Convergence Maps and the Lensing Figure of Merit	
+1905.00426	Lenz	2019	Large-scale Maps of the Cosmic Infrared Background from Planck	cosmo-cmb-lss-cross-correlations/references/open-questions#not-verified-and-leads-without-a-bibliography; cosmo-cmb-lss-cross-correlations/deep/cib-cross-correlations#step-1-choose-the-cib-map; cosmo-cmb-lss-cross-correlations/deep/cib-cross-correlations#reading-list
+1905.00436	Schuster	2020	The bias of cosmic voids in the presence of massive neutrinos	
+1905.00649	Shokri	2019	Cosmic Microwave Background constraints on non-minimal couplings in inflationary models with power law potentials	
+1905.00746	Garcia	2020	On the amount of peculiar velocity field information in supernovae from LSST and beyond	cosmo-peculiar-velocities/references/open-questions#forecasts-all-rows-are-forecasts-not
+1905.00868	Sarkar	2019	Dissecting the Compton scattering kernel I: Isotropic media	
+1905.00899	Jinno	2019	Gravitational waves from first-order phase transitions: Ultra-supercooled transitions and the fate of relativistic shocks	
+1905.00906	Bhowmick	2019	The evolution of galaxy intrinsic alignments in the MassiveBlack II universe	
+1905.00912	Kruuse	2019	Photometric redshift galaxies as tracers of the filamentary network	
+1905.01103	Rajvanshi	2019	Reconstruction of Dynamical Dark Energy Potentials: Quintessence, Tachyon and interacting models	
+1905.01133	Keihänen	2019	Estimating the galaxy two-point correlation function using a split random catalog	
+1905.01176	Pinkwart	2019	Linking multipole vectors and pseudoentropies for CMB analysis	
+1905.01179	Bartelmann	2019	Cosmic Structure Formation with Kinetic Field Theory	
+1905.01184	Jiao	2019	Toward a direct measurement of the cosmic acceleration: roadmap and forecast on FAST	cosmo-distance-ladder-h0/references/alternative-distance-probes#redshift-drift-sandage-loeb-test
+1905.01214	Tenkanen	2019	Dark matter from scalar field fluctuations	
+1905.01230	Young	2019	The primordial black hole formation criterion re-examined: parameterisation, timing, and the choice of window function	
+1905.01293	Mitsou	2020	General and consistent statistics for cosmological observations	
+1905.01372	Allys	2019	The RWST, a comprehensive statistical description of the non-Gaussian structures in the ISM	
+1905.01433	Leauthaud	2019	Deep+Wide Lensing Surveys will Provide Exquisite Measurements of the Dark Matter Halos of Dwarf Galaxies	
+1905.01612	He	2020	Modelling the tightest relation between galaxy properties and dark matter halo properties from hydrodynamical simulations of galaxy formation	
+1905.01710	Davies	2019	The self similarity of weak lensing peaks	
+1905.01741	Dalianis	2019	PBH remnants as dark matter produced in thermal, matter and runaway-quintessence post-inflationary scenarios	
+1905.01803	Cai	2019	Probing cosmic anisotropy with GW/FRB as upgraded standard sirens	
+1905.02008	Stref	2019	Remnants of Galactic subhalos and their impact on indirect dark matter searches	
+1905.02078	Chisari	2019	Unequal time correlators and the Zeldovich approximation	
+1905.02084	Feng	2019	An excess of non-Gaussian fluctuations in the cosmic infrared background consistent with gravitational lensing	
+1905.02208	Tie	2019	UV Background Fluctuations and Three-Point Correlations in the Large Scale Clustering of the Lyman-alpha Forest	
+1905.02209	Bellm	2019	The Zwicky Transient Facility: Surveys and Scheduler	cosmo-surveys-facilities/deep/cadence-time-domain#step-2-simulate-the-survey-and-score-it-with; cosmo-surveys-facilities/deep/cadence-time-domain#multi-programme-scheduling; cosmo-surveys-facilities/deep/cadence-time-domain#numbers; cosmo-surveys-facilities/deep/cadence-time-domain#reading-list
+1905.02278	Adhikari	2020	Super-CMB fluctuations and the Hubble tension	
+1905.02410	Vernstrom	2019	Differences in Faraday Rotation Between Adjacent Extragalactic Radio Sources as a Probe of Cosmic Magnetic Fields	
+1905.02441	Huang	2019	Revisiting Ryskin's Model of Cosmic Acceleration	
+1905.02555	Colgáin	2019	Testing the Swampland: $H_0$ tension	
+1905.02727	Blinov	2019	Constraining the Self-Interacting Neutrino Interpretation of the Hubble Tension	
+1905.02739	Thomas	2020	Using large scale structure data and a halo model to constrain Generalised Dark Matter	
+1905.02792	Faria	2019	Low redshift constraints on energy-momentum-powered gravity models	
+1905.03431	Boddy	2019	Angular distribution of gamma-ray emission from velocity-dependent dark matter annihilation in subhalos	
+1905.03442	Gurzadyan	2019	H_0 tension: clue to common nature of dark sector?	
+1905.03450	Desjacques	2020	Axion core - halo mass and the black hole - halo mass relation: constraints on a few parsec scales	
+1905.03753	García-García	2019	$α$-attractor dark energy in view of next-generation cosmological surveys	
+1905.03779	Lin	2019	Non-Gaussianity in the Weak Lensing Correlation Function Likelihood -- Implications for Cosmological Parameter Biases	cosmo-statistics-inference/references/physics-and-methods#likelihoods-and-when-the-gaussian-approximation; cosmo-statistics-inference/references/physics-and-methods#data-compression; cosmo-statistics-inference/references/results#non-gaussian-likelihood-and-parameter-dependent; cosmo-statistics-inference/references/systematics#non-gaussian-likelihood-treated-as-gaussian; cosmo-statistics-inference/deep/likelihood-form#step-1-know-where-non-gaussianity-is-expected; cosmo-statistics-inference/deep/likelihood-form#step-2-one-point-test-of-each-element-in-the; cosmo-statistics-inference/deep/likelihood-form#step-4-if-the-test-fails-build-a-non-gaussian; cosmo-statistics-inference/deep/likelihood-form#choices-and-what-they-cost; +4 more: cosmo-statistics-inference 4
+1905.03796	Chernoff	2019	Prospects of Cosmic Superstring Detection through Microlensing of Extragalactic Point-Like Sources	
+1905.03832	ZuHone	2019	Testing Emergent Gravity with Optical, X-ray, and Weak Lensing Measurements in Massive, Relaxed Galaxy Clusters	
+1905.03923	Li	2019	Distortions in the Surface of Last Scattering	
+1905.04052	Gómez-Valent	2019	$H_0$ from cosmic chronometers and Type Ia supernovae, with Gaussian processes and the weighted polynomial regression method	
+1905.04182	Hsueh	2019	SHARP -- VII. New constraints on the dark matter free-streaming properties and substructure abundance from gravitationally lensed quasars	cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#step-4-solve-the-lens-equation-for-each; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#numbers; cosmo-neutrinos-dark-matter/deep/strong-lensing-substructure#reading-list
+1905.04217	Hadzhiyska	2019	Improving Small-Scale CMB Lensing Reconstruction	
+1905.04323	Domènech	2023	Lensing anomaly and oscillations in the primordial power spectrum	
+1905.04336	Kun	2019	Dark Matter as a Non-Relativistic Bose-Einstein Condensate with Massive Gravitons	
+1905.04404	Wittman	2021	Precision Weak Gravitational Lensing Using Velocity Fields: Fisher Matrix Analysis	
+1905.04477	Nakama	2019	Ultracompact minihalos associated with stellar-mass primordial black holes	
+1905.04514	Wang	2019	Exploring the deviation of cosmological constant by a generalized pressure dark energy model	
+1905.04896	Angelinelli	2020	Turbulent pressure support and hydrostatic mass-bias in the intracluster medium	
+1905.05122	Bose	2020	Assessing non-linear models for galaxy clustering II: model validation and forecasts for Stage IV surveys	
+1905.05129	Ruppin	2019	Impact of the mean pressure profile of galaxy clusters on the cosmological constraints from the $Planck$ tSZ power spectrum	
+1905.05135	Bose	2019	Assessing non-linear models for galaxy clustering III: Theoretical accuracy for Stage IV surveys	
+1905.05166	Peirone	2019	Cosmological data favor Galileon ghost condensate over $Λ$CDM	
+1905.05399	Li	2019	Contribution of Radio Halos to the Foreground for SKA EoR Experiments	
+1905.05440	Keihänen	2020	Beam-deconvolved Planck LFI maps	
+1905.05697	Planck Collaboration	2020	Planck 2018 results. IX. Constraints on primordial non-Gaussianity	cosmo-galaxy-clustering/skill#what-an-expert-holds-in-mind; cosmo-inflation-primordial/skill#what-an-expert-holds-in-mind; cosmo-galaxy-clustering/references/open-questions#misconceptions-and-stale-claims; cosmo-galaxy-clustering/references/results#local-primordial-non-gaussianity-from-scale; cosmo-galaxy-clustering/references/results#history-of-the-key-numbers; cosmo-inflation-primordial/references/open-questions#can-large-scale-structure-overtake-the-cmb-on; cosmo-inflation-primordial/references/open-questions#internal-tensions-between-analyses; cosmo-inflation-primordial/references/open-questions#misconceptions-and-stale-claims; +26 more: cosmo-inflation-primordial 25, observational-cosmology 1
+1905.05724	Armendariz-Picon	2020	On the Expected Production of Gravitational Waves During Preheating	
+1905.05766	Delos	2019	Predicting the density profiles of the first halos	
+1905.05769	Maselli	2020	The Photon Spectrum of Asymmetric Dark Stars	
+1905.05770	Ji	2019	Reheating constraints to WIMPflation	
+1905.05772	Patwa	2019	Detecting 21 cm EoR Signal using Drift Scans: Correlation of Time-ordered Visibilities	
+1905.05777	Wu	2019	A Measurement of the Cosmic Microwave Background Lensing Potential and Power Spectrum from 500 deg$^2$ of SPTpol Temperature and Polarization Data	
+1905.05846	Münchmeyer	2019	Fast Wiener filtering of CMB maps with Neural Networks	
+1905.06066	Sugiyama	2020	On the wave optics effect on primordial black hole constraints from optical microlensing search	
+1905.06082	Chisari	2019	Modelling baryonic feedback for survey cosmology	cosmo-simulations-mocks/references/open-questions#is-percent-level-gravity-only-accuracy-still; cosmo-simulations-mocks/references/open-questions#accuracy-requirements-for-stage-iv-surveys-as; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models
+1905.06240	Scherrer	2019	Diffusion-limited Relic Particle Production	
+1905.06260	Burrage	2019	The Shape Dependence of Vainshtein Screening in the Cosmic Matter Bispectrum	
+1905.06283	Ryabinkov	2019	Power-spectrum simulations of radial redshift distributions	
+1905.06300	Pattison	2019	Stochastic inflation beyond slow roll	
+1905.06454	Harnois-Deraps	2019	Cosmic Shear Covariance Matrix in $w$CDM: Cosmology Matters	
+1905.06660	Amendola	2019	Beyond self-acceleration: force- and fluid-acceleration	
+1905.06795	Pace	2019	Dark sector evolution in Horndeski models	cosmo-software-ecosystem/deep/modified-gravity-solvers#step-1-choose-what-the-code-is-told-a-theory-a; cosmo-software-ecosystem/deep/modified-gravity-solvers#which-code-for-which-question; cosmo-software-ecosystem/deep/modified-gravity-solvers#numbers; cosmo-software-ecosystem/deep/modified-gravity-solvers#what-goes-wrong; cosmo-software-ecosystem/deep/modified-gravity-solvers#reading-list; cosmo-software-ecosystem/deep/modified-gravity-solvers#not-verified
+1905.06864	Louis	2020	Consistency of CMB experiments beyond cosmic variance	
+1905.06949	Akarsu	2019	Constraints on a Bianchi type I spacetime extension of the standard $Λ$CDM model	
+1905.06958	Chardin	2019	A deep learning model to emulate simulations of cosmic reionization	
+1905.07024	Walsh	2019	Probing Galaxy Assembly Bias in BOSS Galaxies Using Void Probabilities	
+1905.07128	Ando	2019	Discovery prospects of dwarf spheroidal galaxies for indirect dark matter searches	
+1905.07132	Weltman	2019	Fast Radio Burst Cosmology and HIRAX	
+1905.07161	Trott	2019	Gridded and direct Epoch of Reionisation bispectrum estimates using the Murchison Widefield Array	
+1905.07178	Wang	2020	Signatures of primordial gravitational waves in matter power spectrum	
+1905.07304	Bouali	2019	Cosmological constraints of phantom dark energy models	
+1905.07335	CRESST Collaboration	2020	Description of CRESST-III Data	
+1905.07345	Reverberi	2019	$\texttt{fRevolution}$ $-$ Relativistic Cosmological Simulations in $f(R)$ Gravity I: Methodology	
+1905.07378	Firouzjaee	2020	Black hole shadow with a cosmological constant for cosmological observers	
+1905.07472	Stephens	2020	An Informational Approach to Cosmological Parameter Estimation	
+1905.07488	Greenberg	2019	Automatic Posterior Transformation for Likelihood-Free Inference	cosmo-machine-learning/references/physics-and-methods#neural-posterior-likelihood-and-ratio-estimation
+1905.07539	Takeda	2019	Forecasts for warm dark matter from weakly lensed Type Ia supernovae	
+1905.07557	Sunayama	2019	On the measurements of assembly bias and splashback radius using optically selected galaxy clusters	cosmo-galaxy-halo-connection/references/open-questions#is-galaxy-assembly-bias-detected; cosmo-galaxy-halo-connection/references/open-questions#misconceptions-and-stale-claims; cosmo-galaxy-halo-connection/references/results#assembly-bias-and-conformity-detections
+1905.07803	Lu	2019	The matter fluctuation amplitude inferred from the weak lensing power spectrum and correlation function in CFHTLenS data	
+1905.07895	Shirasaki	2019	The Pseudo Evolution of Galaxy-Cluster Masses and Its Connection to Mass Density Profile	
+1905.07943	Patil	2019	Suppressing the thermal SZ-induced variance in CMB-cluster lensing estimators	
+1905.08103	Chabanier	2019	Matter power spectrum: from Ly$α$ forest to CMB scales	
+1905.08137	Chavanis	2019	Derivation of the core mass -- halo mass relation of fermionic and bosonic dark matter halos from an effective thermodynamical model	
+1905.08200	Campeti	2019	Principal component analysis of the primordial tensor power spectrum	
+1905.08228	Adler	2020	Implications of a frame dependent dark energy for the spacetime metric, cosmography, and effective Hubble constant	
+1905.08260	Bonvin	2019	COSMOGRAIL XVIII: time delays of the quadruply lensed quasar WFI2033-4723	
+1905.08262	Yoo	2019	Cosmological Information Contents on the Light-Cone	
+1905.08286	Yang	2019	Listening to the sound of dark sector interactions with gravitational wave standard sirens	
+1905.08329	Tully	2019	Cosmicflows-3: Cosmography of the Local Void	
+1905.08530	Hong	2019	2MTF - VII. 2MASS Tully-Fisher survey final data release: distances for 2,062 nearby spiral galaxies	
+1905.08696	Zennaro	2019	How to add massive neutrinos to your $Λ$CDM simulation -- extending cosmology rescaling algorithms	
+1905.08754	Copeland	2020	Towards determining the neutrino mass hierarchy: weak lensing and galaxy clustering forecasts with baryons and intrinsic alignments	
+1905.08799	Bose	2019	Revealing the galaxy-halo connection in IllustrisTNG	
+1905.08864	Andrade	2019	Revisiting the statistical isotropy of GRB sky distribution	
+1905.08888	Thorne	2019	Removal of Galactic foregrounds for the Simons Observatory primordial gravitational wave search	
+1905.08890	Barrera-Hinojosa	2020	GRAMSES: a new route to general relativistic $N$-body simulations in cosmology. Part I. Methodology and code description	
+1905.08991	Kondo	2019	Weak Lensing Measurement of Filamentary Structure with the SDSS BOSS and Subaru Hyper Suprime-Cam Data	
+1905.09288	Yoo	2019	$\bar T$: A New Cosmological Parameter?	
+1905.09299	McClintock	2019	Reconstructing Probability Distributions with Gaussian Processes	
+1905.09338	Rusu	2019	H0LiCOW XII. Lens mass model of WFI2033-4723 and blind measurement of its time-delay distance and $H_0$	
+1905.09353	Bradshaw	2019	Physical Correlations of the Scatter between Galaxy Mass, Stellar Content, and Halo Mass	
+1905.09619	Pittordis	2019	Testing Modified Gravity with Wide Binaries in GAIA DR2	
+1905.09664	Rezaei	2019	Effects of dark matter pressure on the ellipticity of cosmic voids	
+1905.09687	Ishak	2019	Modified Gravity and Dark Energy models Beyond $w(z)$CDM Testable by LSST	
+1905.09689	Holanda	2019	An estimate of the dark matter density from galaxy clusters and supernovae data	
+1905.09781	Collett	2019	Model-independent determination of $H_0$ and $Ω_{K0}$ from strong lensing and type Ia supernovae	
+1905.09800	Moews	2020	Gaussbock: Fast parallel-iterative cosmological parameter estimation with Bayesian nonparametrics	
+1905.09802	Carrasco	2019	MIFAL: fully automated Multiple-Image Finder ALgorithm for strong-lens modelling -- proof of concept	
+1905.09920	Cohn	2019	Multiwavelength cluster mass estimates and machine learning	
+1905.10156	Bîrzan	2019	A Massive Cluster at z = 0.288 Caught in the Process of Formation: The Case of Abell 959	
+1905.10198	Keeley	2020	Implications of a transition in the dark energy equation of state for the $H_0$ and $σ_8$ tensions	
+1905.10216	Keeley	2020	Debiasing Cosmic Gravitational Wave Sirens	
+1905.10303	Stasyszyn	2019	Faraday Rotation Measure Dependence on Galaxy Clusters Dynamics	
+1905.10375	Granett	2022	Measuring the growth of structure by matching dark matter haloes to galaxies with VIPERS and SDSS	
+1905.10376	Pfeffer	2019	Deconfusing intensity maps with neural networks	
+1905.10410	Bernal	2019	Primordial Gravitational Waves in Nonstandard Cosmologies	
+1905.10492	Velasquez-Toribio	2019	Reconstruction of the Cosmic Equation of State for High Redshift	
+1905.10972	Dolgov	2020	Massive primordial black holes in contemporary universe	
+1905.11122	Zhang	2019	Gravitational wave standard sirens and cosmological parameter measurement	
+1905.11210	Sadri	2021	Observational constraints on interacting Tsallis holographic dark energy models	
+1905.11290	Gariazzo	2019	Thermalisation of sterile neutrinos in the early Universe in the 3+1 scheme with full mixing matrix	
+1905.11364	Peirone	2019	Cosmological constraints and phenomenology of a beyond-Horndeski model	
+1905.11372	Domcke	2019	The Different Regimes of Axion Gauge Field Inflation	
+1905.11423	Esposito	2019	A non-perturbative test of consistency relations and their violation	
+1905.11636	Weiss	2019	Effects of baryons on weak lensing peak statistics	
+1905.11721	Adamek	2019	The large-scale general-relativistic correction for Newtonian mocks	
+1905.11737	Tenkanen	2019	Standard model Higgs field and hidden sector cosmology	
+1905.11745	Bar	2019	Looking for ultralight dark matter near supermassive black holes	
+1905.11886	Dong	2019	Towards a Model-Independent Measurement of the Halo Mass Function with Observables	
+1905.11960	Figueroa	2019	Ability of LIGO and LISA to probe the equation of state of the early Universe	
+1905.11974	Aazami	2019	Magnification Cross Sections for the Elliptic Umbilic Caustic Surface	
+1905.12000	Arendse	2020	Low-redshift measurement of the sound horizon through gravitational time-delays	
+1905.12212	Wang	2020	Solar System Tests of a New Class of $f(z)$ Theory	
+1905.12378	Bengaly	2019	Testing the Cosmological Principle in the radio sky	
+1905.12450	Perico	2019	Cosmic voids in modified gravity scenarios	
+1905.12485	Shiraishi	2019	Tensor Non-Gaussianity Search: Current Status and Future Prospects	
+1905.12496	Taubenberger	2019	The Hubble Constant determined through an inverse distance ladder including quasar time delays and Type Ia supernovae	
+1905.12573	Di Dio	2024	Rotation of the CMB polarisation by foreground lensing	
+1905.12618	Lin	2019	Acoustic Dark Energy: Potential Conversion of the Hubble Tension	
+1905.12640	Keating	2020	Long troughs in the Lyman-$\alpha$ forest below redshift 6 due to islands of neutral hydrogen	cosmo-reionization-21cm/references/physics-and-methods#lyman-series-absorption-in-quasar-spectra; cosmo-reionization-21cm/references/results#end-of-reionisation-from-the-lyalpha-forest; cosmo-reionization-21cm/references/results#not-verified
+1905.12647	Thomas	2020	Controlling systematics in ground-based CMB surveys with partial boresight rotation	
+1905.12682	Mawdsley	2019	Dark Energy Survey Year 1 Results: Wide field mass maps via forward fitting in harmonic space	
+1905.12815	Fan	2019	Jet Power of Jetted Active Galactic Nuclei: Implication for Evolution and Unification	
+1905.12836	Miao	2019	Bounding the mass of graviton in a dynamic regime with binary pulsars	
+1905.12970	Saulder	2021	Distance measurements to early-type galaxies by improving the fundamental plane	
+1905.13202	Atal	2019	Primordial black hole formation with non-Gaussian curvature perturbations	
+1905.13330	Naik	2019	Constraints on Chameleon f(R)-Gravity from Galaxy Rotation Curves of the SPARC Sample	
+1905.13431	Xie	2026	Probing the Hubble Tension with an Infinite-Future Condition on the Hubble Parameter	
+1905.13459	De Luca	2019	Gravitational Waves from Peaks	
+1905.13486	Bhatt	2020	Baryon-Dark matter interaction in presence of magnetic fields in light of EDGES signal	
+1905.13580	Enqvist	2019	Structure Formation with Two Periods of Inflation: Beyond PLaIn $Λ$CDM	
+1905.13650	Centers	2020	Stochastic fluctuations of bosonic dark matter	
+1905.13661	Streblyanska	2019	Optical validation and characterization of \Planck\ PSZ2 sources at the Canary Islands observatories. I. First year of LP15 observations	
+1906.00006	Lam	2019	A New Approach to Free-Form Cluster Lens Modeling Inspired by the JPEG Image Compression Method	
+1906.00010	Blanco	2019	Annihilation Signatures of Hidden Sector Dark Matter Within Early-Forming Microhalos	
+1906.00409	Verza	2019	The Void Size Function in Dynamical Dark Energy Cosmologies	
+1906.00516	Wang	2019	Accurate Modeling of the Projected Galaxy Clustering in Photometric Surveys: I. Tests with Mock Catalogs	
+1906.00557	Fu	2019	Nonlinear preheating with nonminimally coupled scalar fields in the Starobinsky model	
+1906.00721	Kadota	2019	Cross-correlation between 21-cm radiation and CMB B modes from the cosmic birefringence in the presence of a light scalar field	
+1906.00730	Brax	2019	Impact of kinetic and potential self-interactions on scalar dark matter	
+1906.00967	Buschmann	2019	Early-Universe Simulations of the Cosmological Axion	
+1906.00968	van Daalen	2019	Exploring the effects of galaxy formation on matter clustering through a library of simulation power spectra	cosmo-simulations-mocks/skill#what-an-expert-holds-in-mind; cosmo-simulations-mocks/references/open-questions#misconceptions-and-stale-claims; cosmo-simulations-mocks/references/physics-and-methods#hydrodynamics-and-sub-grid-models; cosmo-simulations-mocks/references/results#baryonic-suppression-of-the-matter-power; cosmo-simulations-mocks/references/results#history-of-the-key-numbers; cosmo-simulations-mocks/references/results#not-verified; cosmo-simulations-mocks/references/surveys-and-data#hydrodynamical-suites-galaxy-formation; cosmo-simulations-mocks/references/surveys-and-data#public-access-status-and-what-comes-next; +2 more: cosmo-simulations-mocks 1, cosmo-weak-lensing 1
+1906.00975	Svensmark	2019	On the mass mismatch between simulations and weak-lensing measurements	
+1906.00977	Ghirardini	2019	The polytropic state of the intracluster medium in the X-COP cluster sample	
+1906.00997	Konstandin	2020	The Effective Field Theory of Large Scale Structure at Three Loops	
+1906.01018	Kacprzak	2019	Monte Carlo Control Loops for cosmic shear cosmology with DES Year 1	cosmo-photometry-photoz/deep/population-forward-models#step-5-fit-the-hyper-parameters; cosmo-photometry-photoz/deep/population-forward-models#step-6-turn-the-fit-into-n-z-and-an-uncertainty; cosmo-photometry-photoz/deep/population-forward-models#numbers; cosmo-photometry-photoz/deep/population-forward-models#reading-list; cosmo-photometry-photoz/deep/population-forward-models#not-verified
+1906.01136	Lee	2019	Producing a BOSS-CMASS sample with DES imaging	
+1906.01336	Li	2019	Inflation model selection revisited	
+1906.01348	Eggemeier	2019	Formation and mass growth of axion stars in axion miniclusters	
+1906.01593	Belgacem	2019	Testing modified gravity at cosmological distances with LISA standard sirens	
+1906.01655	Chakraborty	2019	Detailed study of the ELAIS N1 field with the uGMRT - I. Characterizing the 325 MHz foreground for redshifted 21 cm observations	
+1906.01679	Argüeso	2019	Confusion noise due to clustered extragalactic point sources. Application of logarithmic cumulants for parameter estimation	
+1906.02094	Choi	2019	Probing Dynamics of Boson Stars by Fast Radio Bursts and Gravitational Wave Detection	
+1906.02173	Byrohl	2019	Radiative Transfer Distortions of Lyman-$α$ Emitters: a New Fingers-of-God Damping in the Clustering in Redshift Space	
+1906.02195	González-Morán	2019	Independent Cosmological Constraints from high-z HII Galaxies	cosmo-distance-ladder-h0/references/alternative-distance-probes#samples-and-results
+1906.02217	Franco	2020	A null test to probe the scale-dependence of the growth of structure as a test of General Relativity	
+1906.02259	Corasaniti	2019	Average Dark Matter Halo Sparsity Relations as Consistency Check of Mass Estimates in Galaxy Cluster Samples	
+1906.02339	Bartalucci	2019	The Most Massive galaxy Clusters (M2C) across cosmic time: link between radial total mass distribution and dynamical state	
+1906.02476	Mao	2019	The impact of inhomogeneous subgrid clumping on cosmic reionization	
+1906.02552	Planck Collaboration	2019	Planck 2018 results. VII. Isotropy and Statistics of the CMB	cosmo-tensions-anomalies/skill#what-an-expert-holds-in-mind; cosmo-tensions-anomalies/references/open-questions#large-angle-cmb-anomalies-evidence-or-flukes; cosmo-tensions-anomalies/references/open-questions#what-the-next-data-will-decide; cosmo-tensions-anomalies/references/physics-and-methods#large-angle-cmb-anomalies; cosmo-tensions-anomalies/references/results#summary-of-sizes-at-the-snapshot; cosmo-tensions-anomalies/references/results#large-angle-cmb-anomalies; cosmo-tensions-anomalies/references/surveys-and-data#large-angle-cmb-maps; cosmo-tensions-anomalies/references/systematics#large-angle-cmb-anomalies; +21 more: cosmo-tensions-anomalies 21
+1906.02670	Chassande-Mottin	2019	Gravitational wave observations, distance measurement uncertainties, and cosmology	
+1906.02742	Giblin	2019	On the road to percent accuracy II: calibration of the non-linear matter power spectrum for arbitrary cosmologies	
+1906.02874	Qin	2019	The Redshift Space Momentum Power Spectrum II: measuring the growth rate from the combined 2MTF and 6dFGSv surveys	cosmo-peculiar-velocities/references/physics-and-methods#momentum-power-spectrum; cosmo-peculiar-velocities/references/results#published-fsigma8-from-peculiar-velocities
+1906.02875	Howlett	2019	The Redshift-Space Momentum Power Spectrum I: Optimal Estimation From Peculiar Velocity Surveys	cosmo-peculiar-velocities/references/physics-and-methods#momentum-power-spectrum; cosmo-peculiar-velocities/deep/two-point-statistics#step-2-build-the-fields-and-their-weights; cosmo-peculiar-velocities/deep/two-point-statistics#step-4-model-one-loop-spectra-with-shared; cosmo-peculiar-velocities/deep/two-point-statistics#step-6-fit; cosmo-peculiar-velocities/deep/two-point-statistics#which-multipoles; cosmo-peculiar-velocities/deep/two-point-statistics#pfkp-and-the-effective-depth; cosmo-peculiar-velocities/deep/two-point-statistics#numbers; cosmo-peculiar-velocities/deep/two-point-statistics#what-goes-wrong; +2 more: cosmo-peculiar-velocities 2
+1906.03035	Carter	2019	The Impact of the Fiducial Cosmology Assumption on BAO Cosmological Parameter Inference	
+1906.03156	Fluri	2019	Cosmological constraints with deep learning from KiDS-450 weak lensing maps	cosmo-beyond-two-point/references/physics-and-methods#statistics; cosmo-beyond-two-point/references/results#higher-order-weak-lensing; cosmo-beyond-two-point/references/surveys-and-data#lensing-data-sets-used-for-higher-order
+1906.03160	Arjona	2019	Analytic expressions for the background evolution of massive neutrinos and dark matter particles	
+1906.03589	Hardwick	2019	Testing Inflationary Cosmology	
+1906.03617	Einasto	2019	The biasing phenomenon	
+1906.03682	Levshakov	2019	Testing the weak equivalence principle by differential measurements of fundamental constants in the Magellanic Clouds	
+1906.03942	Ragavendra	2019	Unique contributions to the scalar bispectrum in `just enough inflation'	
+1906.04107	Amante	2020	Testing dark energy models with a new sample of strong-lensing systems	
+1906.04162	Yang	2019	Challenging bulk viscous unified scenarios with cosmological observations	
+1906.04196	Arbey	2020	Evolution of primordial black hole spin due to Hawking radiation	
+1906.04208	Pan	2019	Forecasted constraints on modified gravity from Sunyaev Zel'dovich tomography	
+1906.04262	Yutong	2021	Tests of Acoustic Scale Shifts in Halo-based Mock Galaxy Catalogues	
+1906.04298	Jiménez	2019	Extensions to the halo occupation distribution model for more accurate clustering predictions	
+1906.04326	Herrera	2019	Top-Hat Spherical Collapse with Clustering Dark Energy. I. Radius Evolution and Critical Contrast Density	
+1906.04707	Euclid Collaboration	2019	Euclid preparation III. Galaxy cluster detection in the wide photometric survey, performance and algorithm selection	cosmo-clusters/deep/optical-selection-projection; cosmo-clusters/deep/optical-selection-projection#step-2-calibrate-the-background-noise-by; cosmo-clusters/deep/optical-selection-projection#step-3-calibrate-correlated-projections-in-n; cosmo-clusters/deep/optical-selection-projection#numbers; cosmo-clusters/deep/optical-selection-projection#what-goes-wrong; cosmo-clusters/deep/optical-selection-projection#reading-list
+1906.04729	Kallosh	2019	B-mode Targets	
+1906.04730	Ballardini	2019	Constraining primordial non-Gaussianity using two galaxy surveys and CMB lensing	
+1906.04748	Hansen	2020	Distinguishing cosmologies using the turn-around radius near galaxy clusters	
+1906.04750	Arbey	2019	Constraining primordial black hole masses with the isotropic gamma ray background	
+1906.04946	Vallejo-Peña	2019	Coordinate independent approach to the calculation of the effects of local structure on the luminosity distance	
+1906.04958	Suyama	2019	Clustering of primordial black holes with non-Gaussian initial fluctuations	
+1906.05042	Fidler	2019	Lensing anomalies from the epoch of reionisation	
+1906.05164	Tsaprazi	2020	Relativistic approach to the kinematics of large-scale peculiar motions	
+1906.05198	Jeong	2019	The Odd-Parity Galaxy Bispectrum	
+1906.05285	Wagner	2019	A model-independent characterisation of strong gravitational lensing by observables	
+1906.05300	Savastano	2019	Primordial dark matter halos from fifth forces	
+1906.05726	Krishak	2020	Robust model comparison tests of DAMA/LIBRA annual modulation	
+1906.05866	Samushia	2019	Proper Fourier decomposition formalism for cosmological fields in spherical shells	
+1906.05873	Chakraborty	2019	Full-Sky Lensing Reconstruction of 21 cm Intensity Maps	
+1906.05876	Speagle	2019	Galaxy-Galaxy Lensing in HSC: Validation Tests and the Impact of Heterogeneous Spectroscopic Training Sets	
+1906.05920	Shandarin	2019	The Caustic Design of the Dark Matter Web	
+1906.05950	Montero-Camacho	2019	Revisiting constraints on asteroid-mass primordial black holes as dark matter candidates	
+1906.05991	L'Huillier	2020	Defying the laws of Gravity I: model-independent reconstruction of the Universe expansion from growth data	
+1906.06041	Hamana	2019	Cosmological constraints from cosmic shear two-point correlation functions with HSC survey first-year data	cosmo-weak-lensing/references/results#history-of-the-key-numbers; cosmo-weak-lensing/references/results#what-supersedes-what; cosmo-weak-lensing/references/surveys-and-data#hsc-ssp-subaru-hyper-suprime-cam
+1906.06107	Demianski	2019	Observational tests of the Glavan, Prokopec and Starobinsky model of dark energy	
+1906.06109	Balaguera-Antolínez	2019	One simulation to have them all: performance of the Bias Assignment Method against N-body simulations	
+1906.06324	Jyoti	2019	Cosmic Time Slip: Testing Gravity on Supergalactic Scales with Strong-Lensing Time Delays	
+1906.06339	Lucie-Smith	2019	An interpretable machine learning framework for dark matter halo formation	
+1906.06499	Salcedo	2019	Cosmology with Stacked Cluster Weak Lensing and Cluster-Galaxy Cross-Correlations	
+1906.06630	Voivodic	2019	Excursion Set Halos -- ExSHalos: A New Parameter Free Method for Fast Generation of Halo Catalogues	
+1906.06701	Hashimoto	2020	Constraining dark matter annihilation with HSC Low Surface Brightness Galaxies	
+1906.06790	Yoo	2024	Abundance of primordial black holes with local non-Gaussianity in peak theory	
+1906.06831	Pookkillath	2020	Baryon Physics and Tight Coupling Approximation in Boltzmann Codes	
+1906.07032	Sarkar	2019	Redshift space distortions of the {\rm HI} 21-cm intensity mapping signal due to the internal motions within galaxies	
+1906.07060	Titarchuk	2019	The cosmic microwave background spectral modification due to thermal Comptonization in galaxy clusters. Analytical consideration	
+1906.07135	Kehagias	2019	Non-Gaussian Formation of Primordial Black Holes: Effects on the Threshold	
+1906.07143	Elsner	2020	Cosmology Inference from Biased Tracers using the EFT-based Likelihood	
+1906.07204	Dimastrogiovanni	2019	Searching for Fossil Fields in the Gravity Sector	
+1906.07440	Kitazawa	2019	On CMB B-modes and the Onset of Inflation	
+1906.07504	Zhang	2020	Prospect for constraining holographic dark energy with gravitational wave standard sirens from the Einstein Telescope	
+1906.07584	Govoni	2019	A radio ridge connecting two galaxy clusters in a filament of the cosmic web	cosmo-cosmic-web/references/results#filament-gas-detections; cosmo-cosmic-web/references/surveys-and-data#gas-in-filaments-x-ray-sz-radio-and-frb-data
+1906.07683	Mirzatuny	2020	An Accurate Fitting Function For Scale-dependent Growth Rate in Hu-Sawicki $f(R)$ Gravity	
+1906.07729	Ntampaka	2019	Cluster Cosmology with the Velocity Distribution Function of the HeCS-SZ Sample	
+1906.07735	Mena	2019	Constraining the primordial black hole abundance with 21cm cosmology	
+1906.07740	DeRocco	2019	Constraining primordial black hole abundance with the Galactic 511 keV line	
+1906.07910	Greig	2019	Reionisation & Cosmic Dawn Astrophysics from the Square Kilometre Array: Impact of Observing Strategies	
+1906.08217	Carr	2020	Cosmic Conundra Explained by Thermal History and Primordial Black Holes	
+1906.08261	Agrawal	2019	$H_0$ Tension, Swampland Conjectures and the Epoch of Fading Dark Matter	
+1906.08263	Shajib	2019	Unified lensing and kinematic analysis for any elliptical mass profile	
+1906.08275	Li	2020	A Simple Phenomenological Emergent Dark Energy Model can Resolve the Hubble Tension	
+1906.08355	Hollowed	2019	Lightcone Construction for HACC Cosmological Simulations with LANTERN	
+1906.08417	Wang	2020	A parallax distance to 3C 273 through spectroastrometry and reverberation mapping	
+1906.08558	Naskar	2020	Enhanced tensor non-Gaussianities in presence of a source	
+1906.08651	Bloomfield	2019	A Bumpy Start to a Smooth Ride: Onset of Inflation amid Backreaction from Inhomogeneities	
+1906.08680	Lange	2019	New perspectives on the BOSS small-scale lensing discrepancy for the Planck $Λ$CDM Cosmology	
+1906.08697	Vasudevan	2019	Time-sliced perturbation theory with primordial non-Gaussianity and effects of large bulk flows on inflationary oscillating features	
+1906.08748	Barrera-Hinojosa	2020	Relativistic effects in the large-scale structure with effective dark energy fluids	
+1906.08758	Beutler	2019	Primordial Features from Linear to Nonlinear Scales	cosmo-inflation-primordial/references/open-questions#primordial-features-residual-hints; cosmo-inflation-primordial/references/open-questions#what-the-next-data-will-decide; cosmo-inflation-primordial/references/physics-and-methods#primordial-features; cosmo-inflation-primordial/references/results#primordial-features; cosmo-inflation-primordial/references/systematics#primordial-features
+1906.08760	Fabbian	2023	CMB lensing reconstruction biases in cross-correlation with large-scale structure probes	
+1906.08814	Phipps	2019	Exclusion Limits on Hidden-Photon Dark Matter near 2 neV from a Fixed-Frequency Superconducting Lumped-Element Resonator	
+1906.08909	Bachega	2020	Forecasting the Interaction in Dark Matter-Dark Energy Models with Standard Sirens From the Einstein Telescope	
+1906.08943	Eastwood	2019	The 21 cm Power Spectrum from the Cosmic Dawn: First Results from the OVRO-LWA	
+1906.08978	Dizgah	2019	Primordial Black Holes from Broad Spectra: Abundance and Clustering	
+1906.09042	Baratta	2019	High-precision Monte-Carlo modelling of galaxy distribution	
+1906.09112	Enqvist	2019	Constraints on decaying dark matter from weak lensing and cluster counts	
+1906.09127	McDonald	2019	Improved renormalization group computation of likelihood functions for cosmological data sets	
+1906.09141	Bae	2019	Fingerprint matching of beyond-WIMP dark matter: neural network approach	
+1906.09189	Martinelli	2019	CMB tensions with low-redshift $H_0$ and $S_8$ measurements: impact of a redshift-dependent type-Ia supernovae intrinsic luminosity	
+1906.09244	Caprini	2019	Reconstructing the spectral shape of a stochastic gravitational wave background with LISA	
+1906.09262	Joudaki	2020	KiDS+VIKING-450 and DES-Y1 combined: Cosmology with cosmic shear	
+1906.09382	Robles	2019	A Halo Merger Tree Generation and Evaluation Framework	
+1906.09522	Jaber	2019	Imprint of a Steep Equation of State in the growth of structure	
+1906.09588	Liao	2019	The cosmic distance duality relation with strong lensing and gravitational waves: an opacity-free test	
+1906.09733	Sau	2019	Neutrino currents in wakes of cosmic strings	
+1906.10013	Baldi	2019	Spectral imaging of the thermal Sunyaev-Zel'dovich effect in X-COP galaxy clusters: method and validation	
+1906.10052	Huffenberger	2019	The Power Spectra of Polarized, Dusty Filaments	
+1906.10113	Ballesteros	2020	X-ray and gamma-ray limits on the primordial black hole abundance from Hawking radiation	
+1906.10134	Sehgal	2019	CMB-HD: An Ultra-Deep, High-Resolution Millimeter-Wave Survey Over Half the Sky	
+1906.10136	Gelmini	2021	Possible Hints of Sterile Neutrinos in Recent Measurements of the Hubble Parameter	
+1906.10218	Rossi	2020	Cosmological constraints on post-Newtonian parameters in effectively massless scalar-tensor theories of gravity	
+1906.10359	Bolliet	2020	Including massive neutrinos in thermal Sunyaev Zeldovich power spectrum and cluster counts analyses	
+1906.10381	Liu	2019	General solutions of the leakage in integral transforms and applications to the EB-leakage and detection of the cosmological gravitational wave background	
+1906.10455	Sereno	2019	The XXL Survey: XXXVIII. Scatters and correlations of X-ray proxies in the bright XXL cluster sample	
+1906.10690	Delos	2019	Tidal evolution of dark matter annihilation rates in subhalos	
+1906.10704	Ramanah	2019	Wiener filtering and pure E/B decomposition of CMB maps with anisotropic correlated noise	
+1906.10744	Avila	2019	The angular scale of homogeneity in the Local Universe with the SDSS blue galaxies	
+1906.10825	Qi	2020	A new cosmological probe using super-massive black hole shadows	
+1906.10987	He	2019	Formation threshold of rotating primordial black holes	
+1906.11219	Hanımeli	2020	Low-redshift tests of Newtonian cosmologies with a time-varying gravitational constant	
+1906.11255	Di Valentino	2019	Late time transitions in the quintessence field and the $H_0$ tension	
+1906.11549	Yuan	2019	Probing Primordial-Black-Hole Dark Matter with Scalar Induced Gravitational Waves	
+1906.11628	Cuceu	2020	Baryon Acoustic Oscillations and the Hubble Constant: Past, Present and Future	
+1906.11697	Yang	2019	Dark sectors with dynamical coupling	
+1906.11765	García-García	2019	Disconnected pseudo-$C_\ell$ covariances for projected large-scale structure data	
+1906.11814	Camarena	2019	Local determination of the Hubble constant and the deceleration parameter	
+1906.11823	Obuljen	2019	Anisotropic halo assembly bias and redshift-space distortions	
+1906.11837	Tenkanen	2019	Axion dark matter from Higgs inflation with an intermediate $H_*$	
+1906.11845	Hannuksela	2019	Extreme Dark Matter Tests with Extreme Mass Ratio Inspirals	
+1906.11848	Safarzadeh	2020	Ultra-light Dark Matter is Incompatible with the Milky Way's Dwarf Satellites	
+1906.12026	Banerjee	2019	Signatures of Self-Interacting dark matter on cluster density profile and subhalo distributions	
+1906.12244	Biagetti	2021	The Hunt for Primordial Interactions in the Large Scale Structures of the Universe	
+1906.12258	Pisanti	2019	Astrophysical neutrinos: theory	
+1906.12333	Dalang	2019	Limitations on Standard Sirens tests of gravity from screening	
+1906.12347	Lombriser	2020	Consistency of the local Hubble constant with the cosmic microwave background	
+1907.00043	Chen	2020	The Reconstructed Power Spectrum in the Zeldovich Approximation	
+1907.00071	Jalilvand	2021	A new estimator for gravitational lensing using galaxy and intensity mapping surveys	
+1907.00179	Zhang	2020	Forecast for weighing neutrinos in cosmology with SKA	
+1907.00331	Das	2019	Can we constrain the dark energy equation of state parameters using configuration entropy?	
+1907.00499	Erdim	2019	Chandra observation of a cold front in Abell 2554	
+1907.00568	Li	2019	Model Comparison of Dark Energy models Using Deep Network	
+1907.00750	Okumura	2019	Intrinsic alignment statistics of density and velocity fields at large scales: Formulation, modeling, and baryon acoustic oscillation features	
+1907.00755	Witzemann	2020	Prospects for cosmic magnification measurements using HI intensity mapping	
+1907.00916	Remazeilles	2020	Mapping the relativistic electron gas temperature across the sky	
+1907.00985	Linder	2019	Photometric Supernovae Redshift Systematics Requirements	
+1907.00989	Naidoo	2019	Beyond two-point statistics: using the minimum spanning tree as a tool for cosmology	
+1907.01033	Jesus	2020	Kinematic Constraints on Spatial Curvature from Supernovae Ia and Cosmic Chronometers	
+1907.01125	Hannestad	2020	Fitting functions on the cheap: the relative nonlinear matter power spectrum	
+1907.01455	Garriga	2019	Enhanced cosmological perturbations and the merger rate of PBH binaries	
+1907.01487	Belgacem	2019	Cosmology and dark energy from joint gravitational wave-GRB observations	
+1907.01496	Archidiacono	2019	Constraining Dark Matter -- Dark Radiation interactions with CMB, BAO, and Lyman-$α$	
+1907.01680	He	2020	Constraining the inner density slope of massive galaxy clusters	
+1907.01819	Sarkar	2019	Modelling the post-reionization neutral hydrogen (${\rm HI}$) 21-cm bispectrum	
+1907.01838	Wang	2020	A preliminary forecast for cosmological parameter estimation with gravitational-wave standard sirens from TianQin	
+1907.02047	Belgacem	2019	Nonlocal gravity and gravitational-wave observations	
+1907.02081	Shao	2019	Screening maps of the local Universe I -- Methodology	
+1907.02086	Maitra	2019	Three- and two-point spatial correlations of intergalactic medium at $z\sim 2$ using projected quasar triplets	
+1907.02118	Gonçalves	2019	Variation in the fine-structure constant, distance-duality relation and the next generation of high-resolution spectrograph	
+1907.02156	Gupta	2020	Fractional Polarisation of Extragalactic Sources in the 500-square-degree SPTpol Survey	
+1907.02273	Kawasaki	2019	Formation of supermassive primordial black holes by Affleck-Dine mechanism	
+1907.02305	Rahman	2020	Dynamic Dark Energy Equation of State (EoS) and Hubble Constant analysis using type Ia supernovae from Union 2.1 dataset	
+1907.02328	Agrawal	2019	Constraining neutrino mass and dark energy with peculiar velocities and lensing dispersions of Type Ia supernovae	
+1907.02330	Modi	2019	Reconstructing large-scale structure with neutral hydrogen surveys	
+1907.02486	Weiland	2021	An Examination of Galactic Polarization with Application to the Planck TB Correlation	
+1907.02502	Farahi	2019	Detection of anti-correlation of hot and cold baryons in galaxy clusters	
+1907.02533	Chen	2019	A SHARP view of H0LiCOW: $H_{0}$ from three time-delay gravitational lens systems with adaptive optics imaging	
+1907.02608	Sims	2019	Joint estimation of the Epoch of Reionization power spectrum and foregrounds	

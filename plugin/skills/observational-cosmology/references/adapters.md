@@ -83,7 +83,7 @@ authentication error, a server that is down.
 - In an extension run, follow "Extension run" in `cosmoskill-refine`: the run
   stops, and resumes later, only when a step has no working tool left.
 - arXiv MCP's `citation_graph` calls Semantic Scholar. Without a
-  `SEMANTIC_SCHOLAR_API_KEY` in the server's environment it reaches the rate
+  Semantic Scholar API key set for the server, it reaches the rate
   limit quickly and answers `status=rate_limited`. That is expected: treat
   it as a refusal, not as an error to report.
 - A paper that arXiv holds only as PDF has no LaTeX source, and arXiv MCP

@@ -282,8 +282,10 @@ the sections added, changed, moved or retired. Contributions follow
 
 ## Repository layout
 
-The plugin is in `plugin/` (manifest, skills, licence); the rest of the
-repository (docs, tests, tools, release manifests) is for maintainers.
+The plugin is in `plugin/` (manifest, skills, licence, scripts). `directory/` is the
+copy submitted to Anthropic's plugin directory, written by `tools/build_directory.py`: it has
+no scripts, and its tables are `.txt` files. The rest of the repository (docs, tests, tools,
+release manifests) is for maintainers.
 
 ## Licence
 

@@ -1,0 +1,229 @@
+key	id	first_author	year	title	role
+H0DN2025	2510.23823	H0DN Collaboration	2025	The Local Distance Network: a community consensus report on the measurement of the Hubble constant at 1% precision	results
+Riess2025	2509.01667	Riess	2025	The Perfect Host: JWST Cepheid Observations in a Background-Free SN Ia Host Confirm No Bias in Hubble-Constant Measurements	results
+Riess2022	2112.04510	Riess	2021	A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team	results
+Freedman2024	2408.06153	Freedman	2024	Status Report on the Chicago-Carnegie Hubble Program (CCHP): Measurement of the Hubble Constant Using the Hubble and James Webb Space Telescopes	results
+TDCOSMO2025	2506.03023	TDCOSMO Collaboration	2025	TDCOSMO 2025: Cosmological constraints from strong lensing time delays	results
+Planck2018VI	1807.06209	Planck Collaboration	2018	Planck 2018 results. VI. Cosmological parameters	results
+Camphuis2025	2506.20707	Camphuis	2025	SPT-3G D1: CMB temperature and polarization power spectra and cosmology from 2019 and 2020 observations of the SPT-3G Main field	results
+Louis2025	2503.14452	Louis	2025	The Atacama Cosmology Telescope: DR6 Power Spectra, Likelihoods and $\Lambda$CDM Parameters	results
+DESI2025BAO	2503.14738	DESI Collaboration	2025	DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints	results
+Efstathiou2021	2103.08723	Efstathiou	2021	To H0 or not to H0?	method
+Bansal2026	2602.06293	Bansal	2026	On the Difficulties with Late-Time Solutions for the Hubble Tension	critique
+Efstathiou2026	2607.29562	Efstathiou	2026	Late Time Dynamical Dark Energy and the CMB-Distance Ladder Tension	method
+Khalife2025	2507.23355	Khalife	2025	SPT-3G D1: Axion Early Dark Energy with CMB experiments and DESI	results
+Poulin2025	2505.08051	Poulin	2025	Impact of ACT DR6 and DESI DR2 for Early Dark Energy and the Hubble tension	results
+Calabrese2025	2503.14454	Calabrese	2025	The Atacama Cosmology Telescope: DR6 Constraints on Extended Cosmological Models	results
+Stiskalek2025b	2506.10518	Stiskalek	2025	Testing the local supervoid solution to the Hubble tension with direct distance tracers	results
+Kenworthy2019	1901.08681	Kenworthy	2019	The Local Perspective on the Hubble Tension: Local Structure Does Not Impact Measurement of the Hubble Constant	systematics
+Stiskalek2026a	2603.09880	Stiskalek	2026	Forward-modelling Milky Way Cepheids: selection effects and physical priors in the Gaia-HST calibration	systematics
+Hogas2026	2601.22215	Högås	2026	Physically-motivated priors in the local distance ladder significantly reduce the Hubble tension	critique
+Jedamzik2021	2010.04158	Jedamzik	2020	Why reducing the cosmic sound horizon alone can not fully resolve the Hubble tension	critique
+Wright2025	2503.19441	Wright	2025	KiDS-Legacy: Cosmological constraints from cosmic shear with the complete Kilo-Degree Survey	results
+DES2026b	2602.10065	DES Collaboration	2026	Dark Energy Survey Year 6 Results: Cosmological Constraints from Cosmic Shear	results
+DES2026Y6	2601.14559	DES Collaboration	2026	Dark Energy Survey Year 6 Results: Cosmological Constraints from Galaxy Clustering and Weak Lensing	results
+deJanvry2025	2511.18134	de Janvry	2025	Cosmic Shear constraints from HSC Year 3 with clustering calibration of the tomographic redshift distributions from DESI	results
+Tristram2023	2309.10034	Tristram	2023	Cosmological parameters derived from the final (PR4) Planck data release	results
+Pantos2026	2602.12238	Pantos	2026	Status of the $S_8$ Tension: A 2026 Review of Probe Discrepancies	review
+Ghirardini2024	2402.08458	Ghirardini	2024	The SRG/eROSITA all-sky survey: Cosmology constraints from cluster abundances in the western Galactic hemisphere	results
+Bocquet2024II	2401.02075	Bocquet	2024	SPT Clusters with DES and HST Weak Lensing. II. Cosmological Constraints from the Abundance of Massive Halos	results
+Lesci2025	2507.14285	Lesci	2025	AMICO galaxy clusters in KiDS-1000: cosmological constraints and mass calibration from counts and weak lensing	results
+Aymerich2025a	2509.02068	Aymerich	2025	Cosmological constraints from the Planck cluster catalogue with DES shear profiles and Chandra observations	results
+Farren2023	2309.05659	Farren	2023	The Atacama Cosmology Telescope: Cosmology from cross-correlations of unWISE galaxies and ACT DR6 CMB lensing	results
+Sailer2024	2407.04607	Sailer	2024	Cosmological constraints from the cross-correlation of DESI Luminous Red Galaxies with CMB lensing from Planck PR4 and ACT DR6	results
+Salcido2026	2605.11083	Salcido	2026	FLAMINGO: The thermal history of the Universe from tSZ effect cross-correlations and its dependencies on cosmology and baryon physics	results
+Bigwood2025	2512.04209	Bigwood	2025	Confronting cosmic shear astrophysical uncertainties: DES Year 3 revisited	critique
+Motloch2019	1912.06601	Motloch	2019	Lensing-like tensions in the Planck legacy release	critique
+Sailer2025	2504.16932	Sailer	2025	Dispu$\tau$able: the high cost of a low optical depth	critique
+Jhaveri2025	2504.21813	Jhaveri	2025	Turning a negative neutrino mass into a positive optical depth	critique
+Kageura2026	2601.09644	Kageura	2026	A New Constraint on the Optical Depth from the Reionization History Independent of CMB Large-Scale E-Mode Polarization	results
+Omori2026	2608.31136	Omori	2026	SPT-3G D1: Quadratic-Estimator CMB Lensing Reconstruction and Cosmology	results
+Cozzumbo2025	2511.01967	Cozzumbo	2025	A short blanket for cosmology: the CMB lensing anomaly behind the preference for a negative neutrino mass	critique
+Lodha2025	2503.14743	Lodha	2025	Extended Dark Energy analysis using DESI DR2 BAO measurements	results
+Popovic2025	2511.07517	Popovic	2025	The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results And Evidence For Evolving Dark Energy With An Updated Type Ia Supernova Calibration	results
+Hoyt2026	2601.19424	Hoyt	2026	Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae	results
+Camilleri2026	2609.05053	Camilleri	2026	Supernovae Unite: Combining Pantheon+ and DES-SN5YR	results
+DES2026DDE	2605.27221	DES Collaboration	2026	Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey	results
+ForeroSanchez2026	2606.23936	Forero-Sánchez	2026	Cosmological constraints from the DESI DR1 Bispectrum Full-Shape and DR2 BAO	results
+Ong2025	2511.10631	Ong	2025	A Bayesian Perspective on Evidence for Evolving Dark Energy	critique
+Elbers2025	2503.14744	Elbers	2025	Constraints on Neutrino Physics from DESI DR2 BAO and DR1 Full Shape	results
+Elbers2024	2407.10965	Elbers	2024	Negative neutrino masses as a mirage of dark energy	critique
+Watkins2023	2302.02028	Watkins	2023	Analyzing the Large-Scale Bulk Flow using CosmicFlows4: Increasing Tension with the Standard Cosmological Model	results
+Whitford2023	2306.11269	Whitford	2023	Evaluating bulk flow estimators for CosmicFlows-4 measurements	critique
+Nusser2026cf4	2608.14265	Nusser	2026	Cosmicflows-4 and the Cosmological Consistency of Large-Scale Motions	critique
+Stiskalek2025aniso	2509.14997	Stiskalek	2025	No evidence for local $H_0$ anisotropy from Tully--Fisher or supernova distances	results
+Gandhi2026	2605.12499	Gandhi	2026	Measuring cosmic bulk flow with kinetic Sunyaev-Zel'dovich velocity reconstruction	results
+DiValentino2019	1911.02087	Di Valentino	2019	Planck evidence for a closed Universe and a possible crisis for cosmology	critique
+Efstathiou2020	2002.06892	Efstathiou	2020	The evidence for a spatially flat Universe	critique
+Eskilt2026	2608.06480	Eskilt	2026	Cosmic birefringence from a joint analysis of ACT and Planck	results
+Hou2022	2206.03625	Hou	2022	Measurement of Parity-Odd Modes in the Large-Scale 4-Point Correlation Function of SDSS BOSS DR12 CMASS and LOWZ Galaxies	results
+Krolewski2024	2407.03397	Krolewski	2024	No evidence for parity violation in BOSS	critique
+Slepian2025	2508.09133	Slepian	2025	Measurement of Parity-Violating Modes of the Dark Energy Spectroscopic Instrument (DESI) Year 1 Luminous Red Galaxies' 4-Point Correlation Function	results
+Lemos2021	2012.09554	Lemos	2020	Assessing tension metrics with Dark Energy Survey and Planck data	method
+HandleyLemos2019	1902.04029	Handley	2019	Quantifying tensions in cosmological parameters: Interpreting the DES evidence ratio	foundation
+RaveriHu2019	1806.04649	Raveri	2018	Concordance and Discordance in Cosmology	foundation
+Charnock2017	1703.05959	Charnock	2017	Planck confronts large scale structure: methods to quantify discordance	method
+DiValentino2025	2504.01669	Di Valentino	2025	The CosmoVerse White Paper: Addressing observational tensions in cosmology with systematics and fundamental physics	review
+Schoneberg2022	2107.10291	Schöneberg	2021	The $H_0$ Olympics: A fair ranking of proposed models	review
+Poulin2023	2302.09032	Poulin	2023	The Ups and Downs of Early Dark Energy solutions to the Hubble tension: a review of models, hints and constraints circa 2023	review
+EllisBaldwin1984	doi:10.1093/mnras/206.2.377	Ellis	1984	On the expected anisotropy of radio source counts	foundation
+Planck2013XXVII	1303.5087	Planck Collaboration	2013	Planck 2013 results. XXVII. Doppler boosting of the CMB: Eppur si muove	results
+Secrest2021	2009.14826	Secrest	2020	A Test of the Cosmological Principle with Quasars	results
+Secrest2022	2206.05624	Secrest	2022	A Challenge to the Standard Cosmological Model	results
+Dam2023	2212.07733	Dam	2022	Testing the Cosmological Principle with CatWISE Quasars: A Bayesian Analysis of the Number-Count Dipole	results
+Siewert2021	2010.08366	Siewert	2020	The Cosmic Radio Dipole: Estimators and Frequency Dependence	results
+Wagenveld2025	2503.02470	Wagenveld	2025	The kinematic contribution to the cosmic number count dipole	results
+Bohme2025	2509.16732	Böhme	2025	Overdispersed radio source counts and excess radio dipole detection	results
+LandStrykowski2026	2607.25703	Land-Strykowski	2026	Simulation-based tension quantification of the cosmic dipole	method
+Bashir2025	2511.00822	Bashir	2025	The CatWISE2020 Quasar dipole: A Reassessment of the Cosmic Dipole Anomaly	critique
+Secrest2025	2505.23526	Secrest	2025	Colloquium: The Cosmic Dipole Anomaly	review
+WuXia2026	2608.30914	Wu	2026	Measuring peculiar velocity and tomographic redshift dipole with DESI DR1 catalogs	results
+Sorrenti2024	2403.17741	Sorrenti	2024	The low multipoles in the Pantheon+SH0ES data	results
+DalangBonvin2022	2111.03616	Dalang	2021	On the kinematic cosmic dipole tension	critique
+vonHausegger2024	2404.07929	von Hausegger	2024	The expected kinematic matter dipole is robust against source evolution	critique
+vonHausegger2025	2510.23769	von Hausegger	2025	Clustering properties of the CatWISE2020 quasar catalogue and their impact on the cosmic dipole anomaly	systematics
+Planck2018VII	1906.02552	Planck Collaboration	2019	Planck 2018 results. VII. Isotropy and Statistics of the CMB	results
+Schwarz2016	1510.07929	Schwarz	2015	CMB Anomalies after Planck	review
+Jones2023	2310.12859	Jones	2023	Strong Evidence Against a Statistically Isotropic Universe	results
+GuthNamjoo2026	2602.10178	Guth	2026	Statistical isotropy of the universe and the look-elsewhere effect	critique
+Billi2023	2312.09989	Billi	2023	The anomaly of the CMB power with the latest Planck data	results
+Jung2024	2406.11543	Jung	2024	Revisiting the large-scale CMB anomalies: The impact of the SZ signal from the Local Universe	systematics
+Owusu2023	2211.16139	Owusu	2022	The CMB cold spot under the lens: ruling out a supervoid interpretation	critique
+GimenoAmo2025	2504.05597	Gimeno-Amo	2025	Exploring Statistical Isotropy in Planck Data Release 4: Angular Clustering and Cosmological Parameter Variations Across the Sky	results
+Labbe2023	2207.12446	Labbe	2022	A population of red candidate massive galaxies ~600 Myr after the Big Bang	results
+BoylanKolchin2023	2208.01611	Boylan-Kolchin	2022	Stress Testing $Λ$CDM with High-redshift Galaxy Candidates	method
+Xiao2024	2309.02492	Xiao	2023	Accelerated Formation of Ultra-Massive Galaxies in the First Billion Years	results
+Xiao2026	2602.03030	Xiao	2026	From Grism to IFU: Revising the Redshift and Nature of the Massive Dusty Galaxy S1 with JWST and ALMA	critique
+Prada2026	2604.18683	Prada	2026	Galaxies at z > 10: ΛCDM predicts increased Star Formation Efficiency	results
+Schoneberg2026	2607.13283	Schöneberg	2026	The $H_0$ world cup. II. A comprehensive competition between proposed Hubble tension solutions	review
+Sabogal2026	2607.21244	Sabogal	2026	Hubble tension: the shape wall	critique
+LeeZhou2026	2606.06495	Lee	2026	What it takes to solve the Hubble tension through Modifications of Cosmological Recombination II: in light of ACT DR6 and DESI DR2	results
+Krolewski2025	2511.23432	Krolewski	2025	A measurement of $H_0$ from DESI DR1 using energy densities	results
+Marshall2006	astro-ph/0412535	Marshall	2004	Bayesian evidence as a tool for comparing datasets	foundation
+ParkRozo2019	1907.05798	Park	2019	Concordance Cosmology?	foundation
+LinIshak2017	1705.05303	Lin	2017	Cosmological discordances: a new measure, marginalization effects, and application to geometry vs growth current data sets	foundation
+Raveri2020	1912.04880	Raveri	2019	Quantifying concordance of correlated cosmological data sets	method
+RaveriDoux2021	2105.03324	Raveri	2021	Non-Gaussian estimates of tensions in cosmological parameters	method
+Bevins2024	2407.15478	Bevins	2024	Calibrating Bayesian Tension Statistics using Neural Ratio Estimation	method
+Abdalla2022	2203.06142	Abdalla	2022	Cosmology Intertwined: A Review of the Particle Physics, Astrophysics, and Cosmology Associated with the Cosmological Tensions and Anomalies	review
+Mittal2025	2509.20651	Mittal	2025	Cosmic Multipoles in Galaxy Surveys II: Comparing Different Methods in Assessing the Cosmic Dipole	method
+Takeuchi2026	2602.07389	Takeuchi	2026	A General Formulation of the Kinematic Dipole as a Functional of Selection and Source Properties: Beyond the Ellis--Baldwin Approximation	critique
+Bonnefous2026	2602.05700	Bonnefous	2026	The kinematic cosmic dipole beyond Ellis and Baldwin	method
+Lee2026	2608.06458	Lee	2026	Dipole Anisotropy in Newly Sampled AGN Population: Still in Tension with CMB Dipole	results
+Bertacca2026	2610.17022	Bertacca	2026	The Cosmic Radio Dipole and Observer Effects in SKA all-sky surveys	forecast
+Efstathiou2025	2505.02658	Efstathiou	2025	Baryon Acoustic Oscillations from a Different Angle	critique
+Zaldarriaga2026	2606.30527	Zaldarriaga	2026	Universal distance modes from DESI BAO and Type Ia supernovae: what do cosmological rulers actually measure?	method
+EfstathiouMaHanson2009	0911.5399	Efstathiou	2009	Large-Angle Correlations in the Cosmic Microwave Background	critique
+Shi2022	2206.05920	Shi	2022	Testing CMB Anomalies in E-mode Polarization with Current and Future Data	method
+Chiocchetta2020	2012.00024	Chiocchetta	2020	Lack-of-correlation anomaly in CMB large scale polarisation maps	results
+Yoho2013	1310.7603	Yoho	2013	Probing Large-Angle Correlations with the Microwave Background Temperature and Lensing Cross Correlation	forecast
+DouZhao2026	2604.20699	Dou	2026	Forecasts of CMB $E$-mode anomalies for AliCPT-1	forecast
+Lovell2022	2208.10479	Lovell	2022	Extreme Value Statistics of the Halo and Stellar Mass Distributions at High Redshift: are JWST Results in Tension with ΛCDM?	method
+Comini2026	2604.13866	Comini	2026	Dark energy, spatial curvature, and star formation efficiency from JWST photometric and spectroscopic high-redshift galaxies	method
+Krishnan2025	2511.13708	Krishnan	2025	Statistics Meet Systematics: Resolution of the Massive Early JWST Galaxy Tension	critique
+Yogeswaren2026	2610.08731	Yogeswaren	2026	Halo Mass Function Constraints on Early Galaxy and AGN Populations in the JWST Era	method
+Bhattacharjee2026	2608.20288	Bhattacharjee	2026	Transient Early Dark Energy-Like Dynamics as a Mechanism for Enhanced Early Structure Formation in the JWST Era	results
+Cimatti2023	2302.07899	Cimatti	2023	Revisiting oldest stars as cosmological probes: new constraints on the Hubble constant	method
+Valcin2025	2503.19481	Valcin	2025	The Age of the Universe with Globular Clusters III: Gaia distances and hierarchical modeling	results
+Valcin2026	2603.04872	Valcin	2026	The Age of the Universe with Globular Clusters IV: Multiple Stellar Populations	results
+Tomasetti2025	2509.02692	Tomasetti	2025	The oldest Milky Way stars: New constraints on the age of the Universe and the Hubble constant	results
+Banik2026	2607.00764	Banik	2026	The age of the Universe from a large sample of the oldest Galactic stars	results
+Planck2018X	1807.06211	Planck Collaboration	2018	Planck 2018 results. X. Constraints on inflation	results
+Zhang2009	0908.3988	Zhang	2009	Disks in the sky: A reassessment of the WMAP "cold spot"	critique
+Cruz2009	0901.1986	Cruz	2009	The WMAP cold spot	review
+Naidoo2017	1703.07894	Naidoo	2017	The cosmic microwave background Cold Spot anomaly: the impact of sky masking and the expected contribution from the Integrated Sachs-Wolfe effect	systematics
+Kovacs2021	2112.07699	Kovács	2021	The DES view of the Eridanus supervoid and the CMB Cold Spot	results
+Herold2025	2509.03720	Herold	2025	Nearly Full-Sky Low-Multipole Cosmic Microwave Background Temperature Anisotropy: III. CMB Temperature Anomalies	systematics
+Sanyal2026	2601.13830	Sanyal	2026	Examination of frequency and scale dependence of CMB hemispherical power asymmetry	results
+Lynch2026	2607.28774	Lynch	2026	Local bandpower diagnostics for the hemispherical power asymmetry in CMB E-mode polarization	method
+Copi2026	2606.24886	Copi	2026	The Topology of the Universe	review
+CamarenaMarra2021	2101.08641	Camarena	2021	On the use of the local prior on the absolute magnitude of Type Ia supernovae in cosmological inference	method
+Peng2025	2509.11902	Peng	2025	Testing $n_s=1$ in light of the latest ACT and SPT data	results
+WangPiao2025	2511.16606	Wang	2025	Dark energy after pre-recombination early dark energy in light of DESI DR2 and the latest ACT and SPT data	results
+Hogg2004	astro-ph/0411197	Hogg	2004	Cosmic homogeneity demonstrated with luminous red galaxies	foundation
+Scrimgeour2012	1205.6812	Scrimgeour	2012	The WiggleZ Dark Energy Survey: the transition to large-scale cosmic homogeneity	results
+Ntelis2017	1702.02159	Ntelis	2017	Exploring cosmic homogeneity with the BOSS DR12 galaxy sample	results
+Goncalves2020	2010.06635	Gonçalves	2020	Measuring the cosmic homogeneity scale with SDSS-IV DR16 Quasars	results
+LopesDias2026	2606.07854	Lopes-Dias	2026	Measurements of the Angular Homogeneity Scale from DESI DR1	results
+Heinesen2020	2006.15022	Heinesen	2020	Cosmological homogeneity scale estimates are dressed	critique
+Nadathur2013	1306.1700	Nadathur	2013	Seeing patterns in noise: Gigaparsec-scale `structures' that do not violate homogeneity	critique
+Moresco2022	2201.07241	Moresco	2022	Unveiling the Universe with Emerging Cosmological Probes	review
+Clifton2008	0807.1443	Clifton	2008	Living in a Void: Testing the Copernican Principle with Distant Supernovae	foundation
+ZhangStebbins2010	1009.3967	Zhang	2010	Confirmation of the Copernican principle at Gpc radial scale and above from the kinetic Sunyaev Zel'dovich effect power spectrum	results
+ZibinMoss2011	1105.0909	Zibin	2011	Linear kinetic Sunyaev-Zel'dovich effect and void models for acceleration	critique
+Bull2011	1108.2222	Bull	2011	The kSZ effect as a test of general radial inhomogeneity in LTB cosmology	results
+Moss2010	1007.3725	Moss	2010	Precision cosmology defeats void models for acceleration	results
+Zumalacarregui2012	1201.2790	Zumalacarregui	2012	Tension in the Void: Cosmic Rulers Strain Inhomogeneous Cosmologies	results
+ZhangZhang2026	2610.05729	Zhang	2026	Testing $Λ$LTB as an alternative to dynamical dark energy	results
+Buchert2008	0707.2153	Buchert	2007	Dark Energy from structure: a status report	review
+GreenWald2011	1011.4920	Green	2010	A new framework for analyzing the effects of small scale inhomogeneities in cosmology	critique
+Buchert2015	1505.07800	Buchert	2015	Is there proof that backreaction of inhomogeneities is irrelevant in cosmology?	critique
+Wiltshire2007	gr-qc/0702082	Wiltshire	2007	Cosmic clocks, cosmic variance and cosmic averages	foundation
+Dam2017	1706.07236	Dam	2017	Apparent cosmic acceleration from type Ia supernovae	results
+Lane2023	2311.01438	Lane	2023	Cosmological foundations revisited with Pantheon+	results
+Seifert2024	2412.15143	Seifert	2024	Supernovae evidence for foundational change to cosmological models	results
+Saulder2018	1811.11976	Saulder	2018	Hubble flow variations as a test for inhomogeneous cosmology	critique
+Wiltshire2018	1812.01586	Wiltshire	2018	Comment on "Hubble flow variations as a test for inhomogeneous cosmology"	critique
+Keenan2013	1304.2884	Keenan	2013	Evidence for a ~300 Mpc Scale Under-density in the Local Galaxy Distribution	foundation
+Haslbauer2020	2009.11292	Haslbauer	2020	The KBC void and Hubble tension contradict $Λ$CDM on a Gpc scale $-$ Milgromian dynamics as a possible solution	results
+Banik2026Void	2602.03928	Banik	2026	The local void model for the Hubble and BAO tensions	review
+McAlpine2025	2505.10682	McAlpine	2025	The Manticore Project I: a digital twin of our cosmic neighbourhood from Bayesian field-level analysis	critique
+Khalife2023	2312.09814	Khalife	2023	Review of Hubble tension solutions with new SH0ES and SPT-3G data	review
+DiValentino2021realm	2103.01183	Di Valentino	2021	In the Realm of the Hubble tension $-$ a Review of Solutions	review
+Benevento2020	2002.11707	Benevento	2020	Can Late Dark Energy Transitions Raise the Hubble constant?	critique
+Knox2019	1908.03663	Knox	2019	The Hubble Hunter's Guide	method
+Vagnozzi2023	2308.16628	Vagnozzi	2023	Seven hints that early-time new physics alone is not sufficient to solve the Hubble tension	critique
+Hill2020	2003.07355	Hill	2020	Early Dark Energy Does Not Restore Cosmological Concordance	critique
+Ivanov2020EDE	2006.11235	Ivanov	2020	Constraining Early Dark Energy with Large-Scale Structure	critique
+DAmico2020EDE	2006.12420	D'Amico	2020	The Hubble Tension in Light of the Full-Shape Analysis of Large-Scale Structure Data	critique
+Smith2020EDE	2009.10740	Smith	2020	Early dark energy is not excluded by current large-scale structure data	results
+Mazurenko2023	2311.17988	Mazurenko	2023	A simultaneous solution to the Hubble tension and observed bulk flow within 250 ${h^{-1}}$ Mpc	results
+Mazurenko2024	2412.12245	Mazurenko	2024	The redshift dependence of the inferred $H_0$ in a local void solution to the Hubble tension	results
+Banik2025BAOvoid	2501.17934	Banik	2025	Testing the local void hypothesis using baryon acoustic oscillation measurements over the last twenty years	results
+Banik2026z0	2606.02712	Banik	2026	Constraints on the gravitational potential from DESI DR2 BAO and its implications for the local void scenario	results
+Wong2021LocalHole	2107.08505	Wong	2021	The Local Hole: a galaxy under-density covering 90% of sky to ~200 Mpc	data
+Boehringer2019	1907.12402	Boehringer	2019	Observational evidence for a local underdensity in the Universe and its effect on the measurement of the Hubble Constant	data
+Hoscheit2018	1801.01890	Hoscheit	2018	The KBC Void: Consistency with Supernovae Type Ia and the Kinematic SZ Effect in a $Λ$LTB Model	results
+Wu2017	1706.09723	Wu	2017	Sample variance in the local measurements of the Hubble constant	critique
+Cai2020void	2012.08292	Cai	2020	Do the observational data favor a local void?	critique
+Castello2021	2110.04226	Castello	2021	A Cosmological Underdensity Does Not Solve the Hubble Tension	critique
+Camarena2022void	2205.05422	Camarena	2022	A void in the Hubble tension? The end of the line for the Hubble bubble	critique
+Qu2025	2504.20038	Qu	2025	Unified and consistent structure growth measurements from joint ACT, SPT and \textit{Planck} CMB lensing	results
+Li2025CLASS	2501.11904	Li	2025	A Measurement of the Largest-Scale CMB E-mode Polarization with CLASS	results
+DiegoPalazuelos2025	2509.13654	Diego-Palazuelos	2025	Cosmic Birefringence from the Atacama Cosmology Telescope Data Release 6	results
+Eskilt2022	2205.13962	Eskilt	2022	Improved Constraints on Cosmic Birefringence from the WMAP and Planck Cosmic Microwave Background Polarization Data	results
+McAlpine2022	2202.04099	McAlpine	2022	SIBELIUS-DARK: a galaxy catalogue of the Local Volume from a constrained realisation simulation	results
+Wu2022	2203.05416	Wu	2022	Optical selection bias and projection effects in stacked galaxy cluster weak lensing	systematics
+Pesce2020	2001.09213	Pesce	2020	The Megamaser Cosmology Project. XIII. Combined Hubble constant constraints	results
+Stiskalek2026	2609.17684	Stiskalek	2026	A reanalysis of the megamaser Hubble constant: from spot catalogues to peculiar velocities	results
+DES2020	2002.11124	DES Collaboration	2020	Dark Energy Survey Year 1 Results: Cosmological Constraints from Cluster Abundances and Weak Lensing	results
+LopezCorredoira2024	2411.13621	Lopez-Corredoira	2024	Underestimation of Hubble constant error bars: a historical analysis	critique
+Popovic2026	2602.12822	Popovic	2026	On The Stability Of $H_0$ And The Inverse Distance Ladder	systematics
+Artis2024	2410.09499	Artis	2024	The SRG/eROSITA All-Sky Survey : Constraints on the structure growth from cluster number counts	results
+Watkins2026	2608.06247	Watkins	2026	A low value of $H_0$ in tension with the distance ladder from Megamasers using peculiar velocity reconstruction	results
+DESI2024	2411.12022	DESI Collaboration	2024	DESI 2024 VII: Cosmological Constraints from the Full-Shape Modeling of Clustering Measurements	results
+Riess2024	2401.04773	Riess	2024	JWST Observations Reject Unrecognized Crowding of Cepheid Photometry as an Explanation for the Hubble Tension at 8 sigma Confidence	systematics
+Li2025	2504.08921	Li	2025	The Complete Sample of Available SNe Ia Luminosity Calibrations from the TRGB Observed with either HST or JWST	results
+Percival2026	2607.22425	Percival	2026	Selection effects in correlated observations with application to distance-ladder observations	systematics
+DarkEnergySurvey2023	2305.17173	Dark Energy Survey	2023	DES Y3 + KiDS-1000: Consistent cosmology combining cosmic shear surveys	results
+Aymerich2024	2402.04006	Aymerich	2024	Cosmological constraints from the Chandra-Planck galaxy cluster sample	systematics
+Yoon2025	2510.01122	Yoon	2025	KiDS-1000 cosmic shear reanalysis using MetaCalibration	systematics
+Huang2025	2502.04212	Huang	2025	The DESI DR1/DR2 evidence for dynamical dark energy is biased by low-redshift supernovae	critique
+Keeley2025	2506.15091	Keeley	2025	Could We Be Fooled about Phantom Crossing?	critique
+Carr2025	2512.03232	Carr	2025	The DESI DR1 Peculiar Velocity Survey: global zero-point and $H_0$ constraints	results
+Heinesen2023	2305.16084	Heinesen	2023	Bulk flows in the local Universe and the importance of relativistic effects	systematics
+TDCOSMO2026	2610.14781	TDCOSMO Collaboration	2026	TDCOSMO 2026: A 3% measurement of the Hubble constant from strong lensing and stellar kinematics	results
+TDCOSMO2026b	2610.14881	TDCOSMO Collaboration	2026	TDCOSMO 2026: new insights on the Hubble tension from strong lensing time delays	results
+GWTC5Cosmo2026	2605.27227	The LIGO Scientific Collaboration	2026	GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation	results
+Najera2026	2610.23657	Nájera	2026	Does the inverse distance ladder rule out late-time solutions to the Hubble tension? A model-independent test using DES-Dovekie supernovae and DESI DR2 BAO	critique
+Schuldt2026	2610.12595	Schuldt	2026	Narrowing down the Hubble constant value by exploiting the extended surface brightness of the supernova Refsdal host galaxy	results
+Layton2026	2610.26493	Layton	2026	Exploring the Evidence for Evolving Dark Energy with the Jeffreys prior	critique
+Ge2026	2610.20977	Ge	2026	Disentangling geometry & growth in cosmic neutrino mass constraints: a more physical split and diagnostic	results
+Hamana2026	2608.05530	Hamana	2026	photo-3x2-pt: Cosmology from cosmic shear and galaxy clustering with a single photometric galaxy catalog	results
+Romanello2026	2610.31767	Romanello	2026	AMICO galaxy clusters in KiDS-1000: Cosmological constraints from the two-point correlation function	results
+Weiner2026	2610.12552	Weiner	2026	A Burst of Reionization in the Dark Ages	results
+Sirletti2026	2610.29764	Sirletti	2026	Alleviating CMB-BAO tension with a large cosmic birefringence angle during reionization induced by energy injection to axion-like particles	results
+Bansal2026b	2609.36462	Bansal	2026	Everything Everywhere All At Once: A Hierarchical Framework for Mapping Anisotropies in the Local Universe	results
+Dai2026	2610.28739	Dai	2026	Prior volume effect inflates the gravitational-wave background in pulsar timing arrays	critique
+Dong2026	2610.31181	Dong	2026	A cosmological intercept tension in local distance ladders	systematics
+Artola2026	2610.16496	Artola	2026	Sensitivity of calibration-free DESI DR2 BAO--supernova constraints to a distance-duality tilt	critique

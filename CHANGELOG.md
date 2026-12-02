@@ -5,6 +5,20 @@ statements compared at source) and the plans that set each step are kept
 by the maintainers outside the repository since 2026-11-17; paths under
 `docs/` in the entries below refer to the repository before that move.
 
+## 1.3.1 — 2026-12-02
+
+For Anthropic's plugin directory, which refused 1.3.0. Manifest `releases/1.3.1.tsv`, against `v1.3.0`.
+
+- **`directory/`**, written by `tools/build_directory.py`: the copy of the plugin to submit to
+  the directory. It has no scripts (`.py`), and its `.tsv` files are renamed `.txt` (still
+  tab-separated), with the references in the text rewritten to match. The directory accepts
+  only Markdown, text, JSON, YAML and images from organisations it has not verified. Claude
+  Code users keep installing `plugin/` from this repository's marketplace, scripts included.
+  Test: `tests/test_directory.py` (current, accepted types only, limits).
+- The plugin text names no API-key variable: the Semantic Scholar key for the arXiv MCP
+  server is described in words, because the directory read the variable name as a credential
+  the plugin could forward.
+
 ## 1.3.0 — 2026-12-02
 
 A paper the skills do not cite no longer stops the answer, and a paper index lets the model

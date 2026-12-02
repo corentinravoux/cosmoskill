@@ -1,0 +1,183 @@
+key	id	first_author	year	title	role
+Phillips1993	doi:10.1086/186970	Phillips	1993	The absolute magnitudes of Type IA supernovae	foundation
+Riess1998	astro-ph/9805201	Riess	1998	Observational Evidence from Supernovae for an Accelerating Universe and a Cosmological Constant	foundation
+Perlmutter1999	astro-ph/9812133	Perlmutter	1998	Measurements of Omega and Lambda from 42 High-Redshift Supernovae	foundation
+Kunz2007	astro-ph/0611004	Kunz	2006	Bayesian Estimation Applied to Multiple Species: Towards cosmology with a million supernovae	method
+Guy2007	astro-ph/0701828	Guy	2007	SALT2: using distant supernovae to improve the use of Type Ia supernovae as distance indicators	method
+Kessler2009	0908.4280	Kessler	2009	SNANA: A Public Software Package for Supernova Analysis	code
+Kelly2010	0912.0929	Kelly	2009	Hubble Residuals of Nearby Type Ia Supernovae Are Correlated with Host Galaxy Masses	systematics
+Sullivan2010	1003.5119	Sullivan	2010	The Dependence of Type Ia Supernova Luminosities on their Host Galaxies	systematics
+Davis2011	1012.2912	Davis	2010	The effect of peculiar velocities on supernova cosmology	systematics
+Conley2011	1104.1443	Conley	2011	Supernova Constraints and Systematic Uncertainties from the First 3 Years of the Supernova Legacy Survey	results
+Goobar2011	1102.1431	Goobar	2011	Supernova cosmology: legacy and future	review
+Kessler2013	1209.2482	Kessler	2012	Testing Models of Intrinsic Brightness Variations in Type Ia Supernovae, and their Impact on Measuring Cosmological Parameters	systematics
+Betoule2014	1401.4064	Betoule	2014	Improved Cosmological Constraints from a Joint Analysis of the SDSS-II and SNLS Supernova Samples	results
+Rubin2015	1507.01602	Rubin	2015	UNITY: Confronting Supernova Cosmology's Statistical and Systematic Uncertainties in a Unified Bayesian Framework	method
+Scolnic2015	1508.05361	Scolnic	2015	Supercal: Cross-Calibration of Multiple Photometric Systems to Improve Cosmological Measurements with Type Ia Supernovae	method
+Shariff2016	1510.05954	Shariff	2015	BAHAMAS: new SNIa analysis reveals inconsistencies with standard cosmology	method
+Kessler2017	1610.04677	Kessler	2016	Correcting Type Ia Supernova Distances for Selection Biases and Contamination in Photometrically Identified Samples	method
+Foley2018	1711.02474	Foley	2017	The Foundation Supernova Survey: Motivation, Design, Implementation, and First Data Release	data
+Scolnic2018	1710.00845	Scolnic	2017	The Complete Light-curve Sample of Spectroscopically Confirmed Type Ia Supernovae from Pan-STARRS1 and Cosmological Constraints from The Combined Pantheon Sample	results
+Jones2018b	1805.05911	Jones	2018	Should Type Ia Supernova Distances be Corrected for their Local Environments?	systematics
+Leibundgut2018	doi:10.1007/s11214-018-0491-8	Leibundgut	2018	Type Ia Supernova Cosmology	review
+Abbott2019	1811.02374	Abbott	2018	First Cosmology Results using Type Ia Supernovae from the Dark Energy Survey: Constraints on Cosmological Parameters	results
+Kessler2019	1811.02379	Kessler	2018	First Cosmology Results using Type Ia Supernova from the Dark Energy Survey: Simulations to Correct Supernova Distance Biases	method
+Hinton2019	1811.02381	Hinton	2018	Steve: A Hierarchical Bayesian Model for Supernova Cosmology	method
+Jones2019	1811.09286	Jones	2018	The Foundation Supernova Survey: Measuring Cosmological Parameters with Supernovae from a Single Telescope	results
+Moller2019	1901.06384	Möller	2019	SuperNNova: an open-source framework for Bayesian, Neural Network based supernova classification	code
+Davis2019	1907.12639	Davis	2019	Can redshift errors bias measurements of the Hubble Constant?	systematics
+Rose2020	2002.12382	Rose	2020	Evidence for Cosmic Acceleration is Robust to Observed Correlations Between Type Ia Supernova Luminosity and Stellar Age	critique
+Scolnic2020	2002.00974	Scolnic	2020	Supernova Siblings: Assessing the Consistency of Properties of Type Ia Supernovae that Share the Same Parent Galaxies	systematics
+Smith2020	2001.11294	Smith	2020	First Cosmology Results using Type Ia Supernovae from the Dark Energy Survey: The Effect of Host Galaxy Properties on Supernova Luminosity	systematics
+Rigault2020	1806.03849	Rigault	2018	Strong Dependence of Type Ia Supernova Standardization on the Local Specific Star Formation Rate	systematics
+Brout2021	2004.10206	Brout	2020	It's Dust: Solving the Mysteries of the Intrinsic Scatter and Host-Galaxy Dependence of Standardized Type Ia Supernova Brightnesses	method
+BroutHinton2021	2012.05900	Brout	2020	Binning is Sinning (Supernova Version): The Impact of Self-Calibration in Cosmological Analyses with Type Ia Supernovae	method
+Popovic2021	2102.01776	Popovic	2021	Improved Treatment of Host-Galaxy Correlations in Cosmological Analyses With Type Ia Supernovae	method
+Nicolas2021	2005.09441	Nicolas	2020	Redshift evolution of the underlying type Ia supernova stretch distribution	systematics
+Kenworthy2021	2104.07795	Kenworthy	2021	SALT3: An Improved Type Ia Supernova Model for Measuring Cosmic Distances	method
+Rose2021	2111.03081	Rose	2021	A Reference Survey for Supernova Cosmology with the Nancy Grace Roman Space Telescope	forecast
+Mandel2022	2008.07538	Mandel	2020	A Hierarchical Bayesian SED Model for Type Ia Supernovae in the Optical to Near-Infrared	method
+Brout2022cosmo	2202.04077	Brout	2022	The Pantheon+ Analysis: Cosmological Constraints	results
+Scolnic2022	2112.03863	Scolnic	2021	The Pantheon+ Analysis: The Full Dataset and Light-Curve Release	data
+Brout2022calib	2112.03864	Brout	2021	The Pantheon+ Analysis: SuperCal-Fragilistic Cross Calibration, Retrained SALT2 Light Curve Model, and Calibration Systematic Uncertainty	method
+Carr2022	2112.01471	Carr	2021	The Pantheon+ Analysis: Improving the Redshifts and Peculiar Velocities of Type Ia Supernovae Used in Cosmological Analyses	systematics
+Peterson2022	2110.03487	Peterson	2021	The Pantheon+ Analysis: Evaluating Peculiar Velocity Corrections in Cosmological Analyses with Nearby Type Ia Supernovae	systematics
+Riess2022	2112.04510	Riess	2021	A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team	results
+deJaeger2022	2203.08974	de Jaeger	2022	A 5% measurement of the Hubble constant from Type II supernovae	results
+Lee2022	2107.06288	Lee	2021	Evidence for strong progenitor age dependence of type Ia supernova luminosity standardization process	critique
+Wiseman2022	2207.05583	Wiseman	2022	A galaxy-driven model of type Ia supernova luminosity variations	systematics
+Popovic2023	2112.04456	Popovic	2021	The Pantheon+ Analysis: Forward-Modeling the Dust and Intrinsic Colour Distributions of Type Ia Supernovae, and Quantifying their Impact on Cosmological Inferences	method
+Brownsberger2023	2110.03486	Brownsberger	2021	The Pantheon+ Analysis: Dependence of Cosmological Constraints on Photometric-Zeropoint Uncertainties of Supernova Surveys	systematics
+Taylor2023	2301.10644	Taylor	2023	SALT2 Versus SALT3: Updated Model Surfaces and Their Impacts on Type Ia Supernova Cosmology	systematics
+Vincenzi2023	2111.10382	Vincenzi	2021	The Dark Energy Survey Supernova Program: Cosmological biases from supernova photometric classification	systematics
+Kessler2023	2306.05819	Kessler	2023	Binning is Sinning: Redemption for Hubble Diagram using Photometrically Classified Type Ia Supernovae	method
+Kelly2023	2305.06367	Kelly	2023	Constraints on the Hubble constant from Supernova Refsdal's reappearance	results
+Axelrod2023	doi:10.3847/1538-4357/acd333	Axelrod	2023	All-sky Faint DA White Dwarf Spectrophotometric Standards for Astrophysical Observatories: The Complete Sample	method
+Rubin2023	2311.12098	Rubin	2023	Union Through UNITY: Cosmology with 2,000 SNe Using a Unified Bayesian Framework	results
+DES2024	2401.02929	DES Collaboration	2024	The Dark Energy Survey: Cosmology Results With ~1500 New High-redshift Type Ia Supernovae Using The Full 5-year Dataset	results
+Vincenzi2024	2401.02945	Vincenzi	2024	The Dark Energy Survey Supernova Program: Cosmological Analysis and Systematic Uncertainties	systematics
+Sanchez2024	2406.05046	Sánchez	2024	The Dark Energy Survey Supernova Program: Light curves and 5-Year data release	data
+Qu2024	2307.13696	Qu	2023	The Dark Energy Survey Supernova Program: Cosmological Biases from Host Galaxy Mismatch of Type Ia Supernovae	systematics
+Camilleri2024	2406.05048	Camilleri	2024	The Dark Energy Survey Supernova Program: Investigating Beyond-ΛCDM	results
+Shah2024	2406.05047	Shah	2024	The Dark Energy Survey : Detection of weak lensing magnification of supernovae and constraints on dark matter haloes	results
+Grayling2024	2401.08755	Grayling	2024	Scalable hierarchical BayeSN inference: Investigating dependence of SN Ia host galaxy dust properties on stellar mass and redshift	systematics
+Suyu2024	2301.07729	Suyu	2023	Strong gravitational lensing and microlensing of supernovae	review
+DESI2024	2404.03002	DESI Collaboration	2024	DESI 2024 VI: Cosmological Constraints from the Measurements of Baryon Acoustic Oscillations	results
+Efstathiou2024	2408.07175	Efstathiou	2024	Evolving Dark Energy or Supernovae Systematics?	critique
+Notari2024	2411.11685	Notari	2024	BAO vs. SN evidence for evolving dark energy	critique
+Dhawan2024	2409.18668	Dhawan	2024	The axis of systematic bias in SN~Ia cosmology and implications for DESI 2024 results	critique
+Rigault2024	2409.04346	Rigault	2024	ZTF SN Ia DR2: Overview	data
+Ginolin2024a	2405.20965	Ginolin	2024	ZTF SN Ia DR2: Environmental dependencies of stretch and luminosity of a volume limited sample of 1,000 Type Ia Supernovae	systematics
+Ginolin2024b	2406.02072	Ginolin	2024	ZTF SN Ia DR2: Colour standardisation of Type Ia Supernovae and its dependence on environment	systematics
+Dhawan2024sib	2406.01434	Dhawan	2024	ZTF SN~Ia DR2: Cosmology-independent constraints on Type Ia supernova standardisation from supernova siblings	results
+Pierel2024	2411.11953	Pierel	2024	Testing for Intrinsic Type Ia Supernova Luminosity Evolution at z>2 with JWST	results
+Vogl2024	2411.04968	Vogl	2024	No rungs attached: A distance-ladder free determination of the Hubble constant through type II supernova spectral modelling	results
+Pascale2024	2403.18902	Pascale	2024	SN H0pe: The First Measurement of $H_0$ from a Multiply-Imaged Type Ia Supernova, Discovered by JWST	results
+DESI2025	2503.14738	DESI Collaboration	2025	DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints	results
+Vincenzi2025	2501.06664	Vincenzi	2025	Comparing the DES-SN5YR and Pantheon+ SN cosmology analyses: Investigation based on "Evolving Dark Energy or Supernovae systematics?"	critique
+Huang2025	2502.04212	Huang	2025	The DESI DR1/DR2 evidence for dynamical dark energy is biased by low-redshift supernovae	critique
+Popovic2025cal	2506.05471	Popovic	2025	A Reassessment of the Pantheon+ and DES 5YR Calibration Uncertainties: Dovekie	method
+Kessler2025	2506.04402	Kessler	2025	Cosmology Constraints from Type Ia Supernova Simulations of the Nancy Grace Roman Space Telescope Strategy Recommended by the High Latitude Time Domain Survey Definition Committee	forecast
+Wojtak2025	2506.22150	Wojtak	2025	Stretch to stretch, dust to dust: lower-value local $H_{0}$ measurement from two-population modelling of type Ia supernovae	critique
+Acevedo2025	2508.10877	Acevedo	2025	The Dark Energy Bedrock All-Sky Supernova Program: Cross Calibration, Simulations, and Cosmology Forecasts	data
+Sherman2025	2508.10878	Sherman	2025	The Dark Energy Bedrock All-Sky Supernova Program: Motivation, Design, Implementation, and Preliminary Data Release	data
+Karchev2025	2508.15899	Karchev	2025	CIGaRS I: Combined simulation-based inference from type Ia supernovae and host photometry	method
+Lacroix2025	2509.04073	Lacroix	2025	ZTF SNe Ia DR2: Towards cosmology-grade ZTF supernova light curves using scene modeling photometry	systematics
+Ormondroyd2025	2509.13220	Ormondroyd	2025	Dynamic or Systematic? Bayesian model selection between dark energy and supernova biases	critique
+Pierel2025	2509.12301	Pierel	2025	Cosmology with supernova Encore in the strong lensing cluster MACS J0138-2155: Time delays & Hubble constant measurement	results
+Son2025	2510.13121	Son	2025	Strong Progenitor Age-bias in Supernova Cosmology. II. Alignment with DESI BAO and Signs of a Non-Accelerating Universe	critique
+Popovic2025des	2511.07517	Popovic	2025	The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results And Evidence For Evolving Dark Energy With An Updated Type Ia Supernova Calibration	results
+Mitra2025	2512.06319	Mitra	2025	A Fully Photometric Approach to Type Ia Supernova Cosmology in the LSST Era: Host Galaxy Redshifts and Supernova Classification	forecast
+Marlin2025	2512.21903	Marlin	2025	TITAN DR1: An Improved, Validated, and Systematically-Controlled Recalibration of ATLAS Photometry toward Type Ia Supernova Cosmology	data
+Wiseman2026	2601.13785	Wiseman	2026	Still Accelerating: Type Ia supernova cosmology is robust to host galaxy age evolution	critique
+Hoyt2026	2601.19424	Hoyt	2026	Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae	results
+Rubin2026	2601.19854	Rubin	2026	Banana Split: Improved Cosmological Constraints with Two Light-Curve-Shape and Color Populations Using Union3.1+UNITY1.8	results
+Boyd2026	2603.11165	Boyd	2026	FlowSN: Neural Simulation-Based Inference under Realistic Selection Effects applied to Supernova Cosmology	method
+Murakami2026	2604.16597	Murakami	2026	Old Universe, Young SNe Ia: A Statistical Analysis of Type Ia Supernova Progenitor Age from 6,983 TITAN Host Galaxies, and Implications for Cosmology	critique
+Anumba2026	2604.19746	Anumba	2026	Calibration-Induced Systematics in SALT3 Training and Their Impact on Dark Energy Constraints from Stage IV Supernova Surveys	forecast
+Truong2026	2604.18859	Truong	2026	Testing $Λ$CDM versus dynamical dark energy in one year: A DESI spectroscopic follow-up program for Rubin supernovae	forecast
+Ginolin2026	2605.06799	Ginolin	2026	On the origin of the environmental dependence of SN Ia magnitudes: A BayeSN view of the ZTF SN Ia DR2	systematics
+Chung2026	2605.21586	Chung	2026	Still non-accelerating: age-bias correction in supernova cosmology is robust to host-progenitor age mapping	critique
+DES2026	2605.27221	DES Collaboration	2026	Constraints on Dynamical Dark Energy from Multiple Probes in the Full Dark Energy Survey	results
+Wojtak2026	2606.17802	Wojtak	2026	Two-population model of type Ia supernovae and their associations with host galaxies in ZTF DR2	method
+Grayling2026	2606.19429	Grayling	2026	BayeSN $\times$ Dovekie: Joint Photometric Cross-calibration and SED Modelling of Type Ia Supernovae	method
+Popovic2026	2607.28725	Popovic	2026	A Simulation Based Inference Approach to Modelling of Type Ia Supernova Populations	method
+RoyChoudhury2026	2607.24443	Roy Choudhury	2026	Updated 1.1% Precision Values of the Hubble Constant with Corrected Pantheon+ and Dark Energy Survey (DES)-DOVEKIE Type Ia Supernovae	results
+Mortsell2026	2608.28430	Mörtsell	2026	Follow-up of SN 2025wny V: Lens Modelling and Cosmography of a Strongly Lensed Superluminous Supernova at $z = 2.015$ using Space Data	results
+Camilleri2026	2609.05053	Camilleri	2026	Supernovae Unite: Combining Pantheon+ and DES-SN5YR	results
+Lee2026	2609.05321	Lee	2026	Supernovae Unite: Host-Galaxy Mass Measurements of Type Ia Supernovae and Their Impact on Cosmology	systematics
+Holas2026	2609.39804	Holas	2026	An improved standardization framework for Type II-P supernovae using a hierarchical Bayesian approach	method
+Riess1996	astro-ph/9604143	Riess	1996	A Precise Distance Indicator: Type Ia Supernova Multicolor Light Curve Shapes	foundation
+Hamuy1996	astro-ph/9609059	Hamuy	1996	The Absolute Luminosities of the Calan/Tololo Type Ia Supernovae	foundation
+Perlmutter1997	astro-ph/9608192	Perlmutter	1996	Measurements of the Cosmological Parameters Omega and Lambda from the First 7 Supernovae at z >= 0.35	foundation
+Phillips1999	astro-ph/9907052	Phillips	1999	The Reddening-Free Decline Rate Versus Luminosity Relationship for Type Ia Supernovae	foundation
+Tripp1999	astro-ph/9904347	Tripp	1999	Determination of the Hubble Constant Using a Two-Parameter Luminosity Correction for Type Ia Supernovae	foundation
+Guy2005	astro-ph/0506583	Guy	2005	SALT: a Spectral Adaptive Light curve Template for Type Ia Supernovae	foundation
+Astier2006	astro-ph/0510447	Astier	2005	The Supernova Legacy Survey: Measurement of Omega_M, Omega_Lambda and w from the First Year Data Set	results
+Guy2010	1010.4743	Guy	2010	The Supernova Legacy Survey 3-year sample: Type Ia Supernovae photometric distances and cosmological constraints	results
+Lampeitl2010	1005.4687	Lampeitl	2010	The Effect of Host Galaxies on Type Ia Supernovae in the SDSS-II Supernova Survey	foundation
+March2011	1102.3237	March	2011	Improved constraints on cosmological parameters from SNIa data	foundation
+Hlozek2012	1111.5328	Hlozek	2011	Photometric Supernova Cosmology with BEAMS and SDSS-II	method
+ScolnicKessler2016	1603.01559	Scolnic	2016	Measuring Type Ia Supernova Populations of Stretch and Color and Predicting Distance Biases	method
+Mandel2009	0908.0536	Mandel	2009	Type Ia Supernova Light Curve Inference: Hierarchical Bayesian Analysis in the Near Infrared	foundation
+Marriner2011	1107.4631	Marriner	2011	A More General Model for the Intrinsic Scatter in Type Ia Supernova Distance Moduli	method
+Kessler2009sdss	0908.4274	Kessler	2009	First-year Sloan Digital Sky Survey-II (SDSS-II) Supernova Results: Hubble Diagram and Cosmological Parameters	results
+Kessler2010	1008.1024	Kessler	2010	Results from the Supernova Photometric Classification Challenge	foundation
+Lochner2016	1603.00882	Lochner	2016	Photometric Supernova Classification With Machine Learning	method
+Regnault2009	0908.3808	Regnault	2009	Photometric Calibration of the Supernova Legacy Survey Fields	foundation
+Betoule2013	1212.4864	Betoule	2012	Improved Photometric Calibration of the SNLS and the SDSS Supernova Surveys	method
+Bohlin2014	1406.1707	Bohlin	2014	Techniques and Review of Absolute Flux Calibration from the Ultraviolet to the Mid-Infrared	review
+Bohlin2020	2005.10945	Bohlin	2020	New Grids of Pure-Hydrogen White-Dwarf NLTE Model Atmospheres \newline and the HST/STIS Flux Calibration	method
+Fitzpatrick1999	astro-ph/9809387	Fitzpatrick	1998	Correcting for the Effects of Interstellar Extinction	foundation
+Schlafly2011	1012.4804	Schlafly	2010	Measuring Reddening with SDSS Stellar Spectra and Recalibrating SFD	method
+Carrick2015	1504.04627	Carrick	2015	Cosmological parameters from the comparison of peculiar velocities with predictions from the 2M++ density field	method
+Holz2005	astro-ph/0412173	Holz	2004	Safety in numbers: Gravitational Lensing Degradation of the Luminosity Distance-Redshift Relation	foundation
+Jonsson2010	1002.1374	Jonsson	2010	Constraining dark matter halo properties using lensed SNLS supernovae	method
+Hamuy2002	astro-ph/0201279	Hamuy	2002	Type II Supernovae as Standardized Candles	foundation
+Burns2020	2004.13069	Burns	2020	SN 2013aa and SN 2017cbv: Two Sibling Type Ia Supernovae in the spiral galaxy NGC 5643	results
+Sullivan2006	astro-ph/0605455	Sullivan	2006	Rates and properties of type Ia supernovae as a function of mass and star-formation in their host galaxies	foundation
+Jha2007	astro-ph/0612666	Jha	2006	Improved Distances to Type Ia Supernovae with Multicolor Light Curve Shapes: MLCS2k2	method
+Kowalski2008	0804.4142	Kowalski	2008	Improved Cosmological Constraints from New, Old and Combined Supernova Datasets	results
+Perrett2010	1006.2254	Perrett	2010	Real-time Analysis and Selection Biases in the Supernova Legacy Survey	foundation
+Burns2011	1010.4040	Burns	2010	The Carnegie Supernova Project: Light Curve Fitting with SNooPy	code
+Suzuki2012	1105.3470	Suzuki	2011	The Hubble Space Telescope Cluster Supernova Survey: V. Improving the Dark Energy Constraints Above z>1 and Building an Early-Type-Hosted Supernova Sample	results
+Rigault2013	1309.1182	Rigault	2013	Evidence of Environmental Dependencies of Type Ia Supernovae from the Nearby Supernova Factory indicated by Local Hα	systematics
+Kelly2015	1411.6009	Kelly	2014	Multiple Images of a Highly Magnified Supernova Formed by an Early-Type Cluster Galaxy Lens	data
+Goobar2017	1611.00014	Goobar	2016	iPTF16geu: A multiply imaged, gravitationally lensed type Ia supernova	data
+Roman2018	1706.07697	Roman	2017	Dependence of Type Ia supernova luminosities on their local environment	systematics
+Kang2020	1912.04903	Kang	2019	Early-type Host Galaxies of Type Ia Supernovae. II. Evidence for Luminosity Evolution in Supernova Cosmology	critique
+Thorp2021	2102.05678	Thorp	2021	Testing the Consistency of Dust Laws in SN Ia Host Galaxies: A BayeSN Examination of Foundation DR1	systematics
+Biswas2021	2103.16978	Biswas	2021	Two c's in a pod: Cosmology independent measurement of the Type Ia supernova colour-luminosity relation with a sibling pair	results
+Qu2021	2106.04370	Qu	2021	SCONE: Supernova Classification with a Convolutional Neural Network	code
+Moller2022	2201.11142	Möller	2022	The Dark Energy Survey 5-year photometrically identified Type Ia Supernovae	data
+Refsdal1964	doi:10.1093/mnras/128.4.307	Refsdal	1964	On the Possibility of Determining Hubble's Parameter and the Masses of Galaxies from the Gravitational Lens Effect	foundation
+Cardelli1989	doi:10.1086/167900	Cardelli	1989	The relationship between infrared, optical, and ultraviolet extinction	foundation
+Hinton2020	doi:10.21105/joss.02122	Hinton	2020	Pippin: A pipeline for supernova cosmology	code
+Aleo2023	2211.07128	Aleo	2022	The Young Supernova Experiment Data Release 1 (YSE DR1): Light Curves and Photometric Classification of 1975 Supernovae	data
+Kim2024	2412.14181	Kim	2024	Comments on the Union3 "Spline-Interpolated Distance Moduli" Model	critique
+Boyd2025	2412.08809	Boyd	2024	DAmodel: Hierarchical Bayesian Modelling of DA White Dwarfs for Spectrophotometric Calibration	method
+Kirshner1974	doi:10.1086/153123	Kirshner	1974	Distances to extragalactic supernovae	foundation
+BroutRiess2023	2311.08253	Brout	2023	The Impact of Dust on Cepheid and Type Ia Supernova Distances	review
+ScolnicVincenzi2023	2311.16830	Scolnic	2023	The Role of Type Ia Supernovae in Constraining the Hubble Constant	review
+Rigault2024lc	2406.02073	Rigault	2024	ZTF SN Ia DR2: Study of Type Ia Supernova lightcurve fits	critique
+Amenouche2024	2409.04650	Amenouche	2024	ZTF SN Ia DR2: Simulations and volume limited sample	method
+Kenworthy2025	2502.09713	Kenworthy	2025	ZTF SN Ia DR2: Improved SN Ia colors through expanded dimensionality with SALT3+	method
+Goliath2001	astro-ph/0104009	Goliath	2001	Supernovae and the Nature of the Dark Energy	foundation
+Chen2024PhotoZ	2407.16744	Chen	2024	Evaluating Cosmological Biases using Photometric Redshifts for Type Ia Supernova Cosmology with the Dark Energy Survey Supernova Program	results
+RuhlmannKleider2022	2207.03789	Ruhlmann-Kleider	2022	Type Ia supernova Hubble diagrams with host galaxy photometric redshifts	method
+Mitra2022	2210.07560	Mitra	2022	Using Host Galaxy Photometric Redshifts to Improve Cosmological Constraints with Type Ia Supernova in the LSST Era	forecast
+Mitra2026Audit	2607.06734	Mitra	2026	Machine Learning Closure Audits for LSST Photometric Supernova Cosmology	critique
+Lusso2020	2008.08586	Lusso	2020	Quasars as standard candles III. Validation of a new sample for cosmological studies	data
+Liang2008	0802.4262	Liang	2008	A Cosmology-Independent Calibration of Gamma-Ray Burst Luminosity Relations and the Hubble Diagram	method
+Huang2025GRB	2506.08929	Huang	2025	Gamma-Ray Bursts Calibrated by Using Artificial Neural Networks from the Pantheon+ Sample	results
+Risaliti2019	1811.02590	Risaliti	2018	Cosmological constraints from the Hubble diagram of quasars at high redshifts	results
+Yang2020QSO	1911.01681	Yang	2019	Cosmography and flat $Λ$CDM tensions at high redshift	critique
+Khadka2020QSO	2012.09291	Khadka	2020	Determining the range of validity of quasar X-ray and UV flux measurements for constraining cosmological model parameters	critique
+Khadka2021QSO	2107.07600	Khadka	2021	Do quasar X-ray and UV flux measurements provide a useful test of cosmological models?	critique
+OColgain2022	2203.10558	Ó Colgáin	2022	Revealing Intrinsic Flat $Λ$CDM Biases with Standardizable Candles	critique
+Sacchi2025	2508.00732	Sacchi	2025	The X-ray$-$UV Luminosity Relation of eROSITA Quasars	data
+Chavez2026	2607.14254	Chávez	2026	Charting the expansion of the Universe from z$\sim$0 to z$\sim$14 with HII galaxies	results
+Schuldt2026Refsdal	2610.12595	Schuldt	2026	Narrowing down the Hubble constant value by exploiting the extended surface brightness of the supernova Refsdal host galaxy	results
+Najera2026	2610.23657	Nájera	2026	Does the inverse distance ladder rule out late-time solutions to the Hubble tension? A model-independent test using DES-Dovekie supernovae and DESI DR2 BAO	critique
+Layton2026	2610.26493	Layton	2026	Exploring the Evidence for Evolving Dark Energy with the Jeffreys prior	critique
+Blum2026	2609.13525	Blum	2026	Supernova Cousins: The Intrinsic Dispersion and Environmental Dependence of Type Ia Supernovae in Galaxy Groups with TITAN	results

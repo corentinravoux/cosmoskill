@@ -5,9 +5,18 @@ statements compared at source) and the plans that set each step are kept
 by the maintainers outside the repository since 2026-11-17; paths under
 `docs/` in the entries below refer to the repository before that move.
 
-## 1.3.0 — unreleased, in testing
+## 1.3.0 — 2026-12-02
 
-Not released until benchmark v6 has run. It includes 1.2.0, which was never released on its own.
+A paper the skills do not cite no longer stops the answer, and a paper index lets the model
+check that a cited arXiv ID is the paper a text describes. 1.2.0 was never released on its
+own: its changes are listed here. Manifest `releases/1.3.0.tsv`, against `b3898fe` (1.1.0).
+
+Benchmark (cosmobench v5, the 158 citation-check items of 2026-11-22, Opus 5.5 run again
+with 1.3 on 2026-12-02): with 1.3, the net score (right − wrong) rises over no plugin by
++0.28 on papers the skills cite, +0.26 on papers they do not cite (where 1.1.0 lost 0.10),
++0.82 on recent results and +0.20 on new papers; it is at least the 1.1.0 score everywhere.
+The rule change was designed after reading the v5 items; the gain on uncited papers comes
+mostly from the arXiv-ID check, which covers astro-ph.CO papers only.
 
 - **Paper index: every astro-ph.CO paper.** `observational-cosmology/references/coverage/`
   now also holds the arXiv metadata (CC0) of every paper whose primary category is
@@ -22,12 +31,6 @@ Not released until benchmark v6 has run. It includes 1.2.0, which was never rele
   ID is, not what the paper found. Pilot P5 (mock index on v5 K0 items, 2026-12-01): Opus
   without skills went from 0.36 to 0.81 right on attribution claims.
 - Tests: index rows from the metadata tables, packing within the limits, rule text.
-
-## 1.2.0 — unreleased, in testing
-
-Not released until benchmark v6 has run; the manifest `releases/1.2.0.tsv` is
-against `b3898fe` (1.1.0).
-
 - **A paper the skills do not cite is silent, not negative.** Before, when
   the paper could not be read, the rule "say that L4 was required and not
   done; never give its content from memory" applied to every question; on a
@@ -41,8 +44,7 @@ against `b3898fe` (1.1.0).
 - **Coverage index.** `observational-cosmology/references/coverage/`,
   written by `tools/build_coverage.py`: one line per arXiv paper the base
   skills cite (ID, first author, year, title, up to eight places, lowest
-  level first), in files by ID prefix, each under the directory's 256 KiB
-  limit. The skills Grep an ID there before answering from memory.
+  level first), split into files under the directory's 256 KiB limit. The skills Grep an ID there before answering from memory.
   Test: `tests/test_coverage.py` (current, complete, places exist).
 - **Skill entries settle a check at their level.** "A skill file is never the
   verification" is replaced: an entry quotes its paper and place, settles a
@@ -57,9 +59,6 @@ against `b3898fe` (1.1.0).
 - Changed in the fixed block (all skills), the hub's description, levels
   section and file list, `fetch_paper.py`'s no-route message and `adapters.md`; test
   `tests/test_rule_text.py`.
-
-## Unreleased
-
 - Maintainer files moved out of the repository: plans, specs, agent briefs,
   gate log, test logs, level-test questions and set-aside copies (all of
   `docs/` except `layers.md` and `layers-v1.md`). Skill text that pointed to

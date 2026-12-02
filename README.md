@@ -164,6 +164,13 @@ the section used.
 - **Every citation is checked**: `verify_sources.py` compares each arXiv
   identifier's title and first author with arXiv, and flags citations without
   a bibliography row and rows never cited.
+- **A paper index** (`observational-cosmology/references/coverage/`) lists
+  every astro-ph.CO paper on arXiv (ID, first author, year, title; arXiv
+  metadata, CC0, harvested 2026-12-01) and, for the papers the skills cite,
+  where they cite them. Claude looks up an arXiv ID there before answering:
+  a cited ID that is not the paper a text describes is a wrong citation. A
+  paper the skills do not cite is answered as without the skills, marked
+  `memory, not read`.
 - **Values were compared with their papers by sample**, not exhaustively
   (in the maintainers' gate log). Re-read the paper before a number goes
   into a manuscript: that is what L4 is for.
@@ -174,8 +181,29 @@ the section used.
 
 The skills were written by Claude research agents in October 2026, never from
 model memory, and each domain was gated by a second session. The level tests
-run during the build were self-tests, not evidence of quality; a
-benchmark with outside questions graded by people is planned.
+run during the build were self-tests, not evidence of quality.
+
+## Benchmark
+
+[cosmobench](https://github.com/corentinravoux/cosmobench) v5 checks the
+citations of a cosmology manuscript: 158 items, 632 claims, each true to its
+paper's abstract or altered (a value, a data set, a conclusion, or the arXiv
+ID swapped for a similar paper), graded mechanically. A verdict scores +1 if
+right, −p if wrong, 0 for "cannot verify". Claude Code 2.1.322, December 2026,
+one run per arm:
+
+| Score at p = 1 (p = 9) | Papers the skills cite | Papers they do not cite | Recent results | New papers |
+|---|---|---|---|---|
+| Opus 5.5, no plugin | +0.56 (−0.72) | +0.40 (−0.88) | 0.00 (0.00) | 0.00 (0.00) |
+| Opus 5.5, cosmoskill 1.1.0 | +0.80 (+0.32) | +0.30 (−0.86) | +0.83 (+0.70) | 0.00 (0.00) |
+| Opus 5.5, cosmoskill 1.3.0 | +0.84 (+0.40) | +0.65 (+0.09) | +0.83 (+0.76) | +0.20 (+0.20) |
+| Haiku 5.5, no plugin | +0.12 (−0.24) | 0.00 (−0.32) | 0.00 (0.00) | 0.00 (0.00) |
+| Haiku 5.5, cosmoskill 1.3.0 | +0.63 (+0.11) | +0.15 (+0.08) | +0.67 (+0.21) | +0.17 (+0.09) |
+
+Read with care: the 1.2 rule change was written after reading these items;
+on papers the skills do not cite, most of the gain is the arXiv-ID check,
+which covers astro-ph.CO papers only; "recent results" and "new papers"
+postdate the models' training, so without the plugin they abstain.
 
 ## Domains
 

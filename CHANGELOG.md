@@ -7,12 +7,12 @@ by the maintainers outside the repository since 2026-11-17; paths under
 
 ## 1.3.2 — 2026-12-03
 
-One copy of the plugin's content. Manifest `releases/1.3.2.tsv`, against `v1.3.1`.
+Manifest `releases/1.3.2.tsv`, against `v1.3.1`.
 
+- `directory/` and `tools/build_directory.py` are removed: the plugin is published from
+  `plugin/` only, scripts included, and is not submitted to Anthropic's directory for now.
 - Every table in `plugin/` is a `.txt` file (still tab-separated): `sources`, `subtopics`,
-  `retired-keys`, `sweeps` and the paper index under `references/coverage/`. `directory/` is now
-  `plugin/` without the scripts, nothing renamed or rewritten; it goes once the organisation is
-  verified and `plugin/` can be submitted as it is.
+  `retired-keys`, `sweeps` and the paper index under `references/coverage/`.
 - Layer tables are `.txt` too (`sources`, `found-via`, `sweeps`). `layers.py` renames a layer's
   old `.tsv` tables the first time it reads the layer. Test: `tests/test_layers.py`.
 

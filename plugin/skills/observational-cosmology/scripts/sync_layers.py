@@ -10,7 +10,7 @@ layer found (project, then personal) with the base:
   ok          key present, fingerprint unchanged                exit 0
   unstamped   a v0 note without `base:`                         exit 0
   changed     key present, the base text changed since          exit 2, 3 for an override
-  moved       key listed in references/retired-keys.tsv with    exit 2, 3 for an override
+  moved       key listed in references/retired-keys.txt with    exit 2, 3 for an override
               a replacement
   retired     key retired with no replacement                   exit 2, 3 for an override
   missing     key absent and not listed as retired              exit 2, 3 for an override

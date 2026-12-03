@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | CMB bispectrum estimators, validation | `deep/cmb-bispectrum.md` |
 | BB likelihood for r: purification, windows, null tests | `deep/tensor-bmode-likelihood.md` |
 | Slow-roll fits, reheating priors, model evidences | `deep/slow-roll-model-comparison.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

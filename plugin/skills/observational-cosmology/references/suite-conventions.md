@@ -16,7 +16,7 @@ cosmo-<domain>/
     ├── results.md                   dated headline results with provenance
     ├── systematics.md               canonical systematics and mitigations
     ├── open-questions.md            controversies, tensions, forecasts
-    └── sources.tsv                  key, id, first_author, year, title, role
+    └── sources.txt                  key, id, first_author, year, title, role
 ```
 
 These five reference files are standard. A skill may add topical files; its
@@ -27,7 +27,7 @@ which question. Load one reference at a time.
 <!-- key: citations-and-provenance -->
 
 - Prose cites `arXiv:<id>` or `doi:<doi>`. Every cited identifier has one row
-  in `sources.tsv`, and every row is cited.
+  in `sources.txt`, and every row is cited.
 - Only numbers read in a paper are given (owner, 2026-10-23). Every number
   names its paper (`arXiv:` or `doi:`) and the place it was read, in a flag:
 
@@ -107,10 +107,10 @@ date.
      stale.
    - `SKILL.md`: the "What an expert holds in mind" bullets when a headline
      moved, and "Errors that recur" when a common statement became wrong.
-   - `sources.tsv`: one row per new paper cited.
+   - `sources.txt`: one row per new paper cited.
 5. **Bump the snapshot date** in every file touched.
 6. **Keys.** A new section needs a key; an existing key is never renamed.
-   A section that is removed is recorded in `references/retired-keys.tsv`,
+   A section that is removed is recorded in `references/retired-keys.txt`,
    because a researcher's notes may be attached to it.
 7. **Run the upkeep tools**, from the repository root:
 
@@ -142,19 +142,19 @@ steps above are unchanged when no adapter is present.
 
 1. Run the extension run on the domain (`cosmoskill-refine`, "Extension
    run"). It writes accepted entries to the personal layer, each with how
-   its paper was found (`via:` lines and `found-via.tsv`), and ends with a
+   its paper was found (`via:` lines and `found-via.txt`), and ends with a
    sweep record in the layer (`layers.py sweep <skill> --record ...`).
 2. Promote: `promote.py <skill> source <id>` for each paper, `promote.py
    <skill> dossier <name>`, `promote.py <skill> note <file>#<key>` (a
    proposal under `docs/proposals/`), and `promote.py <skill> sweep`, which
-   copies the layer's sweep record into this hub's `references/sweeps.tsv`.
+   copies the layer's sweep record into this hub's `references/sweeps.txt`.
 3. Fold the proposals in by hand through steps 3 to 9 above.
 4. Run `python3 tools/sync_blocks.py`: it renders the new sweep line
    ("Swept for newer papers up to ...") into the skill's block, and the
    release fingerprints cover it.
 
 The base keeps one sweep row per skill and no per-paper provenance: the
-columns of `sources.tsv` do not change, and how each paper was found stays
+columns of `sources.txt` do not change, and how each paper was found stays
 in the owner's layer.
 
 Never refresh from memory. A value remembered and a value read differ often

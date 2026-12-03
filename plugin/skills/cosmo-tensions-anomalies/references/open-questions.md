@@ -4,7 +4,7 @@ Scope: what the next data will decide, and stale tension claims that still circu
 
 Snapshot: 2026-10-26
 
-Flags as in `results.md`: `[src]` read this session in the cited paper; `[sec: X]` taken from the reference files of sibling skill X (abbreviations at the top of `results.md`); `[der]` a derivation in words, without a number (no number is computed here, owner's rule of 2026-10-23). "ID in sibling" means the paper is cited with its arXiv ID in that sibling and is not in this skill's `sources.tsv`.
+Flags as in `results.md`: `[src]` read this session in the cited paper; `[sec: X]` taken from the reference files of sibling skill X (abbreviations at the top of `results.md`); `[der]` a derivation in words, without a number (no number is computed here, owner's rule of 2026-10-23). "ID in sibling" means the paper is cited with its arXiv ID in that sibling and is not in this skill's `sources.txt`.
 
 ## 1. Live controversies
 <!-- key: live-controversies -->

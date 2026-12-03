@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Setting up and validating a training-based (ML) photo-z | `deep/machine-learning-photoz.md` |
 | Passband extinction coefficients; dust-map choice and its cost | `deep/chromatic-extinction.md` |
 | Clustering redshifts (WZ) and their combination with SOM n(z) | `deep/clustering-redshifts-shear-ratio.md` |
-| Title, first author, year of a cited paper | `references/sources.tsv` |
+| Title, first author, year of a cited paper | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

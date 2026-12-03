@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Groups, satellite kinematics, velocity bias | `deep/satellites.md` |
 | Empirical-model fits, SAM tuning, hydro HODs | `deep/empirical-sam-hydro.md` |
 | Concentration measurement, conversion, f_conc | `deep/profiles-concentration.md` |
-| Cited paper's title, first author, year | `references/sources.tsv` |
+| Cited paper's title, first author, year | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

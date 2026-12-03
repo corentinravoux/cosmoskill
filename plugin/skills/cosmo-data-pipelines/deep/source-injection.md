@@ -8,7 +8,7 @@ inputs, and how to choose between the DES, Legacy Surveys, HSC and Rubin
 variants.
 Snapshot: 2026-10-17.
 From: Bosch et al. 2018, Sect. 5; DES (Balrog) and Legacy Surveys (Obiwan)
-validation programmes (copied from `references/subtopics.tsv`).
+validation programmes (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the one-paragraph definition of injection
 as a measured transfer function (`physics-and-methods.md#source-injection-and-end-to-end-simulation-of`),

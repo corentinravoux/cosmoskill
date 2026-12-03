@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Success, purity, residuals, depths/completeness, map noise, supersession | `references/results.md` |
 | Systematic sizes; referee checklist | `references/systematics.md` |
 | Debates, release tensions, forecasts, stale claims | `references/open-questions.md` |
-| Paper title, author, year | `references/sources.tsv` |
+| Paper title, author, year | `references/sources.txt` |
 | Fitter settings, good-redshift cuts, VI/repeats, failure weights | `deep/redshift-fitting.md` |
 | Vetoes, completeness, imaging weights, randoms | `deep/lss-catalogues.md` |
 | Injection-run design | `deep/source-injection.md` |

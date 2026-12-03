@@ -4,12 +4,12 @@
 Fails when a `##` or `###` heading has no key, when a key is malformed or
 repeated in its file, and, with `--against <git ref>`, when a key that
 existed at that ref is gone without an entry in the skill's
-`references/retired-keys.tsv`.
+`references/retired-keys.txt`.
 
     python3 tools/check_keys.py
     python3 tools/check_keys.py --against v0.3.0
 
-`retired-keys.tsv` has one header line and the columns
+`retired-keys.txt` has one header line and the columns
 `file`, `key`, `retired_on`, `replaced_by`, `reason`; `replaced_by` is
 `<file-stem>#<key>` or empty.
 
@@ -57,7 +57,7 @@ def check_tree(root: Path = ROOT) -> list[str]:
 
 
 def retired(root: Path, skill: str) -> set[tuple[str, str]]:
-    path = root / SKILLS / skill / "references" / "retired-keys.tsv"
+    path = root / SKILLS / skill / "references" / "retired-keys.txt"
     if not path.is_file():
         return set()
     lines = path.read_text(encoding="utf-8").splitlines()
@@ -89,7 +89,7 @@ def check_against(ref: str, root: Path = ROOT) -> list[str]:
         gone = retired(root, skill)
         for key in old_keys:
             if key not in new_keys and (stem, key) not in gone:
-                problems.append(f"{name}: key {key} existed at {ref} and is gone; restore it or list it in references/retired-keys.tsv")
+                problems.append(f"{name}: key {key} existed at {ref} and is gone; restore it or list it in references/retired-keys.txt")
     return problems
 
 

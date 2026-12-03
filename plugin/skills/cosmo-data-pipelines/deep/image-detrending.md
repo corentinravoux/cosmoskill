@@ -9,7 +9,7 @@ handled, and how the background is subtracted; compared across HSC, DES,
 Rubin DP1 and Euclid VIS, with the reason given for each choice.
 Snapshot: 2026-10-18.
 From: Bosch et al. 2018 (arXiv:1705.06766), Sects. 3.1–3.2 and 4.1–4.2; DES and Rubin
-data-management groups (copied from `references/subtopics.tsv`).
+data-management groups (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the Rubin DP1 ISR order, the
 brighter-fatter physics and the DECam pixel-shift correction in one

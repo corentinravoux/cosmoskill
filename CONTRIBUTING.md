@@ -33,13 +33,13 @@ a change must pass; the tests check most of them.
    - A statement whose numbers are not values (notation, names, pointers)
      carries `<!-- num: not a value -->`.
 3. **Every identifier you cite has one row in the skill's
-   `references/sources.tsv`, and every row is cited.**
+   `references/sources.txt`, and every row is cited.**
 4. **Superseded values are kept** in the history section of `results.md`,
    marked as superseded, not deleted.
 5. **Forecasts are labelled as forecasts.**
 6. **Section keys.** Never write, rename or remove a `<!-- key: ... -->`
    line by hand; `tools/assign_keys.py` adds keys for new sections. A
-   section you remove goes to `references/retired-keys.tsv`, because a
+   section you remove goes to `references/retired-keys.txt`, because a
    researcher's notes may be attached to it.
 7. **Generality.** The package follows the field's own weights: a subject
    is not built around one group, code or dataset, including yours.

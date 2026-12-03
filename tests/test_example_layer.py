@@ -36,7 +36,7 @@ class ExampleLayerTest(unittest.TestCase):
         notes = "\n".join(path.read_text(encoding="utf-8") for path in EXAMPLE.glob("*/notes.md"))
         for marker in ("mode: override", "mode: suppress", "## general", "private: yes", "base: "):
             self.assertIn(marker, notes)
-        self.assertTrue(list(EXAMPLE.glob("*/sources.tsv")))
+        self.assertTrue(list(EXAMPLE.glob("*/sources.txt")))
         self.assertTrue(list(EXAMPLE.glob("*/deep/*.md")))
 
     def test_home_layer_is_not_a_project_layer(self):

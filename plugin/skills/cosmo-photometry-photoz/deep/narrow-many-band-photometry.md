@@ -12,7 +12,7 @@ S-PLUS and SPHEREx (spectrophotometry, forecasts only here); the band
 counts of each, with paper and place, are in the sections below.
 Snapshot: 2026-10-21.
 From: Newman & Gruen 2022 review (arXiv:2206.13633), Sect. 2.3 and Sect. 3.2; PAU and COSMOS survey
-programmes (copied from `references/subtopics.tsv`).
+programmes (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: survey areas, depths and headline
 precision of COSMOS2020, COSMOS2025, PAUS, miniJPAS, J-PLUS/S-PLUS and

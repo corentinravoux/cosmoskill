@@ -8,7 +8,7 @@ measured from repeats, and how redshift failures become catalogue weights;
 compared across BOSS, eBOSS, DESI and Euclid.
 Snapshot: 2026-10-17.
 From: Guy et al. 2023, Sect. IV.12–IV.13; Bolton et al. 2012; DESI and
-eBOSS survey-validation groups (copied from `references/subtopics.tsv`).
+eBOSS survey-validation groups (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the family of fitters and after-burners
 in one paragraph each

@@ -5,6 +5,17 @@ statements compared at source) and the plans that set each step are kept
 by the maintainers outside the repository since 2026-11-17; paths under
 `docs/` in the entries below refer to the repository before that move.
 
+## 1.3.2 — 2026-12-03
+
+One copy of the plugin's content. Manifest `releases/1.3.2.tsv`, against `v1.3.1`.
+
+- Every table in `plugin/` is a `.txt` file (still tab-separated): `sources`, `subtopics`,
+  `retired-keys`, `sweeps` and the paper index under `references/coverage/`. `directory/` is now
+  `plugin/` without the scripts, nothing renamed or rewritten; it goes once the organisation is
+  verified and `plugin/` can be submitted as it is.
+- Layer tables are `.txt` too (`sources`, `found-via`, `sweeps`). `layers.py` renames a layer's
+  old `.tsv` tables the first time it reads the layer. Test: `tests/test_layers.py`.
+
 ## 1.3.1 — 2026-12-02
 
 For Anthropic's plugin directory, which refused 1.3.0. Manifest `releases/1.3.1.tsv`, against `v1.3.0`.

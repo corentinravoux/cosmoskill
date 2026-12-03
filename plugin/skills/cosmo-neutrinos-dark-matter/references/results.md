@@ -242,7 +242,7 @@ Two JWST lensing numbers circulate (5.6/6.4 keV, arXiv:2511.07765, abstract; 6.5
 |---|---|---|
 | Unidentified line at E = (3.55–3.57) ± 0.03 keV in a stack of 73 clusters; if all dark matter is a 7.1 keV sterile neutrino, sin²(2θ) = 7 × 10⁻¹¹ | Bulbul et al. 2014, arXiv:1402.2301 | [src: abstract] |
 | No line in more than 30 Ms of XMM-Newton blank-sky data; decaying-dark-matter origin stated to be excluded | Dessert, Rodd & Safdi 2018, arXiv:1812.06976 | [src: abstract] |
-| Rebuttals: the limit relaxes by a factor of about 20 (Abazajian 2020, arXiv:2004.06170, abstract) or by more than an order of magnitude (Boyarsky et al. 2020, arXiv:2004.06601) under different background modelling; the original authors replied and maintained the exclusion (reply read this session, not listed in `sources.tsv`) | — | [src] |
+| Rebuttals: the limit relaxes by a factor of about 20 (Abazajian 2020, arXiv:2004.06170, abstract) or by more than an order of magnitude (Boyarsky et al. 2020, arXiv:2004.06601) under different background modelling; the original authors replied and maintained the exclusion (reply read this session, not listed in `sources.txt`) | — | [src] |
 | Structure-formation side: the 7.1 keV sterile neutrino is ruled out for lepton asymmetries L6 > 10 | arXiv:2010.13802 | [src: abstract] |
 
 ## 4. Fuzzy / ultralight dark matter

@@ -26,7 +26,7 @@ enters a manuscript.
 | FP/TF fits, η posteriors, selection | `deep/distance-indicators.md` |
 | Bulk-flow weights, window, χ², mocks | `deep/bulk-flows.md` |
 | SN residuals, covariance, cuts | `deep/supernova-velocities.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

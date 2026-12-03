@@ -11,7 +11,7 @@ A layer holds a `profile.md` and, per skill, notes, papers and dossiers:
 
   <layer>/profile.md
   <layer>/<skill>/notes.md          sections "## <file>#<key>" or "## general"
-  <layer>/<skill>/sources.tsv       the researcher's own papers, same columns
+  <layer>/<skill>/sources.txt       the researcher's own papers, same columns
                                     as the package's bibliography
   <layer>/<skill>/deep/<name>.md    the researcher's own dossiers
   <layer>/<skill>/private/...       the same files, never promoted to the package
@@ -57,8 +57,8 @@ Writing, in the personal layer unless --project is given:
 
 `--via valency|arxiv-mcp|web` on `note`, `override`, `suppress` and `source`
 records how the paper behind an entry was found: a `via:` line in the entry,
-and for `source` a row of `<layer>/<skill>/found-via.tsv` (columns id, via,
-found). `found` records it for a row already in the layer's `sources.tsv`,
+and for `source` a row of `<layer>/<skill>/found-via.txt` (columns id, via,
+found). `found` records it for a row already in the layer's `sources.txt`,
 such as a `doi:` row written by hand.
 
 `source` takes title and first author from arXiv and writes nothing when
@@ -92,16 +92,16 @@ SKILLS = Path(os.environ.get("COSMOSKILL_BASE") or Path(__file__).resolve().pare
 LAYER_DIR = ".cosmoskill"
 PROFILE = "profile.md"
 NOTES = "notes.md"
-SOURCES = "sources.tsv"
+SOURCES = "sources.txt"
 DEEP = "deep"
 PRIVATE = "private"
 MODES = ("add", "override", "suppress")
-RETIRED = "retired-keys.tsv"
+RETIRED = "retired-keys.txt"
 VIA = ("valency", "arxiv-mcp", "web")
-FOUND_VIA = "found-via.tsv"
+FOUND_VIA = "found-via.txt"
 FOUND_VIA_COLUMNS = ["id", "via", "found"]
 PROGRESS = "_progress.md"
-SWEEPS = "sweeps.tsv"
+SWEEPS = "sweeps.txt"
 SWEEP_COLUMNS = ["skill", "swept_to", "adapters", "recorded"]
 HUB = "observational-cosmology"
 SNAPSHOT = re.compile(r"Snapshot (\d{4}-\d{2}-\d{2})")
@@ -153,12 +153,12 @@ The heading names the section of the package the note attaches to, as
 `<file>#<key>`, where the key is the comment under that section's heading in
 the package. `## general` attaches to the skill as a whole.
 
-**Papers**, in `<skill>/sources.tsv`: your own papers and the ones you rely
+**Papers**, in `<skill>/sources.txt`: your own papers and the ones you rely
 on that the package does not cite. Same columns as the package's
 bibliography. Add a row with `layers.py source <skill> <arXiv id> --role
 <role>`: title and author then come from arXiv.
 
-**Provenance**, in `<skill>/found-via.tsv`: how each paper you added was
+**Provenance**, in `<skill>/found-via.txt`: how each paper you added was
 found (`valency`, `arxiv-mcp` or `web`), written by `--via` on `source` or
 by `layers.py found`. A note written with `--via` carries a `via:` line.
 
@@ -194,7 +194,7 @@ Failure modes and the tests that catch them.
 
 ## Reading list
 
-Papers by role, each cited as `arXiv:<id>` with a row in `../sources.tsv`.
+Papers by role, each cited as `arXiv:<id>` with a row in `../sources.txt`.
 
 ## Not verified
 
@@ -245,22 +245,34 @@ def project_layer(start: Path | None = None) -> Path | None:
     return None
 
 
+def migrate(layer: Path) -> Path:
+    """Rename a layer's tables from `.tsv` (before 1.3.2) to `.txt`, once; return the layer."""
+    if layer.is_dir():
+        for name in (SOURCES, FOUND_VIA, SWEEPS):
+            for old in layer.glob(f"*/{Path(name).stem}.tsv"):
+                new = old.with_suffix(".txt")
+                if not new.exists():
+                    old.rename(new)
+                    print(f"renamed {old} to {new.name}", file=sys.stderr)
+    return layer
+
+
 def layers() -> list[tuple[str, Path]]:
     found = []
     project = project_layer()
     if project:
-        found.append(("project", project))
+        found.append(("project", migrate(project)))
     personal = personal_layer()
     if personal.is_dir():
-        found.append(("personal", personal))
+        found.append(("personal", migrate(personal)))
     return found
 
 
 def target_layer(project: bool) -> tuple[str, Path]:
     """The layer a writing command writes to."""
     if project:
-        return "project", project_layer() or Path.cwd() / LAYER_DIR
-    return "personal", personal_layer()
+        return "project", migrate(project_layer() or Path.cwd() / LAYER_DIR)
+    return "personal", migrate(personal_layer())
 
 
 def read_profile(layer: Path) -> dict:
@@ -337,7 +349,7 @@ def read_sources(layer: Path, skill: str) -> tuple[list[dict], list[str]]:
 
 
 def read_found_via(layer: Path, skill: str) -> tuple[list[dict], list[str]]:
-    """Return (rows, problems) of a layer's `found-via.tsv` for a skill; ids are lower-cased."""
+    """Return (rows, problems) of a layer's `found-via.txt` for a skill; ids are lower-cased."""
     rows, problems = [], []
     for folder, private in skill_folders(layer, skill):
         path = folder / FOUND_VIA
@@ -498,7 +510,7 @@ def attached(note: dict, keys: dict[str, set[str]]) -> bool:
 
 
 def retired_keys(skill: str) -> dict[tuple[str, str], dict]:
-    """Return {(file stem, key): row} of a base skill's `references/retired-keys.tsv`."""
+    """Return {(file stem, key): row} of a base skill's `references/retired-keys.txt`."""
     path = SKILLS / skill / "references" / RETIRED
     if not path.is_file():
         return {}

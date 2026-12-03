@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Strings, walls: loop models, harmonic/burst, Gμ limits | `deep/cosmic-defects.md` |
 | f_PBH(M) curves: microlensing, LVK mergers, extended mass functions | `deep/primordial-black-holes.md` |
 | μ, y limits: visibility, FIRAS fit, μ map, forecasts | `deep/spectral-distortions.md` |
-| Source title, author, year | `references/sources.tsv` |
+| Source title, author, year | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

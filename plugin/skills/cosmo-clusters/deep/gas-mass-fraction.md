@@ -509,7 +509,7 @@ simulated relaxed clusters [src: Sect. 3.1, Fig. 3, arXiv:1402.6212].
   the papers read.
 - The source of the W(z) lensing-bias model cited by arXiv:2111.09343:
   not identified in the sections read.
-- The Pierre 2022 review section named in `subtopics.tsv` was not
+- The Pierre 2022 review section named in `subtopics.txt` was not
   re-read for this dossier.
 - Analyses that use published f_gas compilations to test varying
   constants or Ω_m(z) (2026 titles seen in a date-sorted search) and

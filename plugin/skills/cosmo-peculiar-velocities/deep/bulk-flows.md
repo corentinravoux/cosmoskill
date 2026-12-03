@@ -311,4 +311,4 @@ h⁻¹Mpc for the combined sample.
   al. 2011–2012: seen as citations only.
 - The numerical value of σ* adopted by Peery et al. 2018 and Watkins et al. 2023.
 - The form of K_i in Nusser & Tully 2026 (their App. A) and of Ψ∥, Ψ⊥ (their App. B).
-- The Tsagas et al. 2025 review sections named in `subtopics.tsv`.
+- The Tsagas et al. 2025 review sections named in `subtopics.txt`.

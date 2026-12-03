@@ -20,7 +20,7 @@ Read first: `observational-cosmology/references/conventions.md`.
 | Accuracy of approximations; history | `references/results.md` |
 | Convention traps, sizes, referee checklist | `references/systematics.md` |
 | Debates, misconceptions | `references/open-questions.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 | Relativistic counts, magnification, dipole | `deep/relativistic-wide-angle.md` |
 | Computing C_ℓ; Limber and non-Limber | `deep/projected-statistics-limber.md` |
 | halofit, HMcode-2020, halo-model normalisation | `deep/halo-model-nonlinear.md` |

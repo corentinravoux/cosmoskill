@@ -20,7 +20,7 @@ class PromoteTest(unittest.TestCase):
         self.cache = Path(self.tmp.name) / "cache"
         (self.cache / "cosmo-skill-verify").mkdir(parents=True)
         (self.cache / "cosmo-skill-verify" / "arxiv.json").write_text(json.dumps(CACHE), encoding="utf-8")
-        self.table = self.skills / "cosmo-fixture" / "references" / "sources.tsv"
+        self.table = self.skills / "cosmo-fixture" / "references" / "sources.txt"
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -46,7 +46,7 @@ class PromoteTest(unittest.TestCase):
         self.assert_refused("note", "results#optical-depth-tau", reason="private")
 
     def test_a_row_without_a_public_identifier_is_refused(self):
-        rows = self.home / "cosmo-fixture" / "sources.tsv"
+        rows = self.home / "cosmo-fixture" / "sources.txt"
         rows.write_text(rows.read_text(encoding="utf-8") + "Memo2026\tinternal-memo-12\tFixture\t2026\tA group memo\tmethod\n",
                         encoding="utf-8")
         self.assert_refused("source", "Memo2026", reason="no public identifier")
@@ -74,7 +74,7 @@ class PromoteTest(unittest.TestCase):
                          ["Fixture2099", "9999.00011", "Fixture", "2099", "A fixture layer paper", "method"])
         self.assertIn("verify_sources.py plugin/skills/cosmo-fixture", result.stdout)
         self.assert_refused("source", "9999.00011", reason="already in")
-        self.assertTrue((self.home / "cosmo-fixture" / "sources.tsv").read_text(encoding="utf-8").count("9999.00011"))
+        self.assertTrue((self.home / "cosmo-fixture" / "sources.txt").read_text(encoding="utf-8").count("9999.00011"))
 
     def test_source_whose_title_does_not_match_arxiv_is_refused(self):
         (self.cache / "cosmo-skill-verify" / "arxiv.json").write_text(json.dumps(
@@ -127,7 +127,7 @@ class PromoteSweepTest(unittest.TestCase):
 
     def setUp(self):
         self.setUp_package()
-        self.base_sweeps = self.skills / "observational-cosmology" / "references" / "sweeps.tsv"
+        self.base_sweeps = self.skills / "observational-cosmology" / "references" / "sweeps.txt"
 
     def record(self, to, adapters="valency,arxiv-mcp"):
         result = run("layers.py", "sweep", "cosmo-fixture", "--record", "--to", to, "--adapters", adapters,

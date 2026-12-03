@@ -146,7 +146,7 @@ What is shared and what is not.
 - RACS is in "high discordance" with both CatWISE and NVSS in a Bayesian
   tension analysis, which its authors read as "a possible systematic
   difference in the RACS catalogue itself" (Land-Strykowski, Lewis & Murphy
-  2025, abstract read this session; not in `sources.tsv`).
+  2025, abstract read this session; not in `sources.txt`).
 - Whether the radio amplitude depends on frequency is itself disputed:
   increasing with decreasing frequency in arXiv:2010.08366, "no evidence for
   any frequency dependence" in arXiv:2206.05624 [src].

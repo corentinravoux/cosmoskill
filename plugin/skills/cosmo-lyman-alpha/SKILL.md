@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Values, fit details, history, superseded results | `references/results.md` |
 | Systematics: size, mitigation, validation; referee checklist | `references/systematics.md` |
 | Tensions, method debates, forecasts, stale claims | `references/open-questions.md` |
-| Bibliography, roles | `references/sources.tsv` |
+| Bibliography, roles | `references/sources.txt` |
 | Continuum fit, distortion matrix: procedure, alternatives | `deep/continuum-distortion.md` |
 | P1D estimation (FFT, QMLE): corrections, validation | `deep/p1d-estimation.md` |
 | Emulator-based P1D inference: construction, validation | `deep/p1d-emulators.md` |

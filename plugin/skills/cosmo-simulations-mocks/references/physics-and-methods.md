@@ -3,7 +3,7 @@
 Scope: the numerical methods behind simulations and mock catalogues used in survey cosmology, each with its reference paper.
 Snapshot: 2026-10-13
 
-Citation years in this skill are arXiv submission years, as in `sources.tsv`; the journal year is often one later.
+Citation years in this skill are arXiv submission years, as in `sources.txt`; the journal year is often one later.
 
 ## 1. N-body methods and codes
 <!-- key: n-body-methods-and-codes -->

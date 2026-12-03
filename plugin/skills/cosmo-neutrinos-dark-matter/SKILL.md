@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | DM interactions, decays: method | `deep/interacting-decaying-dm.md` |
 | Fuzzy, axion DM: method | `deep/fuzzy-ultralight-dm.md` |
 | Relic-neutrino detection | `deep/relic-neutrino-background.md` |
-| Sources | `references/sources.tsv` |
+| Sources | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

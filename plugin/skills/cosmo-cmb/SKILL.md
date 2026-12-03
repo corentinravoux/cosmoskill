@@ -20,7 +20,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Systematic sizes, referee list | `references/systematics.md` |
 | τ, A_L, CMB–DESI debates; stale claims | `references/open-questions.md` |
 | History of measurements; dipole | `references/history-of-measurements.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 | High-ℓ likelihoods, foregrounds, lite | `deep/high-ell-likelihoods.md` |
 | Lensing reconstruction, biases, null tests | `deep/lensing-reconstruction.md` |
 | Low-ℓ EE and τ likelihoods | `deep/low-ell-polarisation-tau.md` |

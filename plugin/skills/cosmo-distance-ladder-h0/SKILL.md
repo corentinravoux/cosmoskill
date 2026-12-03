@@ -19,7 +19,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Systematics; term-by-term budgets; referee checklist | `references/systematics.md` |
 | Controversies, forecasts, stale claims | `references/open-questions.md` |
 | Quasar, GRB, HII-galaxy Hubble diagrams; redshift drift; lens statistics | `references/alternative-distance-probes.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 | TRGB tip measurement; CCHP, EDD, CATS choices | `deep/trgb.md` |
 | Maser disc fits; why 2026 analyses differ | `deep/megamasers.md` |
 | Lensing H0: delays, κ_ext, kinematics, λ_int | `deep/time-delay-cosmography.md` |

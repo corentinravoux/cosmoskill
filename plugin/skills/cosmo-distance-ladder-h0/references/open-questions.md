@@ -341,7 +341,7 @@ measurement.
 - The H0 preferred by CMB + BAO in w0waCDM, and whether it is lower than in
   LCDM.
 - The M_B prior values to use in place of an H0 prior (the paper proposing
-  them, read this session, is not in `sources.tsv`).
+  them, read this session, is not in `sources.txt`).
 - Claims of anisotropy or redshift evolution ("running") of H0: several 2025-
   2026 preprints were seen in searches and not read.
 - A SH0ES-2026 milestone paper: none was found in date-sorted arXiv searches

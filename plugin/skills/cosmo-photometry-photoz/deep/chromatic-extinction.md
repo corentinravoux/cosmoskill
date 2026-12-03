@@ -8,7 +8,7 @@ passband variations are corrected inside a photo-z code, and how a dust
 map is tested before an analysis uses it.
 Snapshot: 2026-10-19.
 From: Scope file; DES and Rubin calibration programmes; Newman & Gruen
-2022 review, Sect. 4.2.4 (copied from `references/subtopics.tsv`).
+2022 review, Sect. 4.2.4 (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the families of maps and their headline
 properties (`physics-and-methods.md#milky-way-extinction`), the size of

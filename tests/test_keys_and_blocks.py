@@ -68,7 +68,7 @@ class KeysTest(unittest.TestCase):
             problems = self.check.check_against("HEAD", repo)
             self.assertEqual(len(problems), 1)
             self.assertIn("key b existed at HEAD and is gone", problems[0])
-            (skill / "retired-keys.tsv").write_text(
+            (skill / "retired-keys.txt").write_text(
                 "file\tkey\tretired_on\treplaced_by\treason\nresults\tb\t2026-10-12\tresults#a\tmerged\n", encoding="utf-8")
             self.assertEqual(self.check.check_against("HEAD", repo), [])
 
@@ -126,7 +126,7 @@ class AdapterBlockTest(unittest.TestCase):
 
     def test_sweep_line_with_and_without_record(self):
         with tempfile.TemporaryDirectory() as tmp:
-            table = Path(tmp) / "sweeps.tsv"
+            table = Path(tmp) / "sweeps.txt"
             table.write_text("skill\tswept_to\tadapters\trecorded\ncosmo-cmb\t2026-11-10\tvalency,arxiv-mcp\t2026-11-10\n",
                              encoding="utf-8")
             self.assertEqual(self.sync.sweep_line("cosmo-cmb", table),

@@ -2,6 +2,7 @@
 
 import json
 import os
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -35,6 +36,16 @@ class LayersTest(unittest.TestCase):
         self.assertIn("home domain", result.stdout)
         self.assertIn("conventions: k in s/km", result.stdout)
         self.assertNotIn("may be out of date", result.stdout)
+
+    def test_old_tsv_tables_are_renamed_to_txt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp) / "home"
+            shutil.copytree(FIXTURES / "home", home)
+            (home / "cosmo-lyman-alpha" / "sources.txt").rename(home / "cosmo-lyman-alpha" / "sources.tsv")
+            result = run("cosmo-lyman-alpha", home=home, cwd=tmp)
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertTrue((home / "cosmo-lyman-alpha" / "sources.txt").is_file())
+            self.assertFalse((home / "cosmo-lyman-alpha" / "sources.tsv").exists())
 
     def test_plugin_prefix_is_accepted(self):
         result = run("cosmoskill:cosmo-lyman-alpha", home=FIXTURES / "home")
@@ -124,7 +135,7 @@ class LayersTest(unittest.TestCase):
             self.assertNotEqual(no_role.returncode, 0)
             first = source("cosmo-lyman-alpha", "arXiv:9999.00002v3", "--role", "method")
             self.assertEqual(first.returncode, 0, first.stderr)
-            table = home / "cosmo-lyman-alpha" / "sources.tsv"
+            table = home / "cosmo-lyman-alpha" / "sources.txt"
             rows = table.read_text(encoding="utf-8").splitlines()
             self.assertEqual(rows[0].split("\t"), ["key", "id", "first_author", "year", "title", "role"])
             self.assertEqual(rows[1].split("\t"),
@@ -132,7 +143,7 @@ class LayersTest(unittest.TestCase):
             again = source("cosmo-lyman-alpha", "9999.00002", "--role", "method")
             self.assertIn("nothing written", again.stdout)
             self.assertEqual(len(table.read_text(encoding="utf-8").splitlines()), 2)
-            listed = (ROOT / "plugin" / "skills" / "cosmo-lyman-alpha" / "references" / "sources.tsv").read_text(
+            listed = (ROOT / "plugin" / "skills" / "cosmo-lyman-alpha" / "references" / "sources.txt").read_text(
                 encoding="utf-8").splitlines()[1:]
             base = next(row.split("\t")[1] for row in listed if not row.split("\t")[1].startswith("doi:"))
             in_base = source("cosmo-lyman-alpha", base, "--role", "method")

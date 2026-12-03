@@ -9,7 +9,7 @@ standards and in-situ throughput metrology, and how a zero-point error
 propagates into photo-z and n(z).
 Snapshot: 2026-10-21.
 From: Scope file; DES, Rubin LSST and Gaia calibration programmes; Newman &
-Gruen 2022 review, Sect. 1.1 (copied from `references/subtopics.tsv`).
+Gruen 2022 review, Sect. 1.1 (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the headline precision of SDSS ubercal,
 Pan-STARRS1, DES Y3 and Y6 FGCM, J-PLUS/S-PLUS recalibrations, BEST and

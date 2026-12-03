@@ -369,5 +369,5 @@ value "improves the interconversion bounds significantly" [src: Sect. 5.5].
   literature and these values are not quoted in the table.
 - The limits on lifetimes and abundances of decaying relics from
   arXiv:2605.26824 (its Figs. 5–16) were not read.
-- Grohs & Fuller 2023, Sect. 5, named in `subtopics.tsv`, was not read
+- Grohs & Fuller 2023, Sect. 5, named in `subtopics.txt`, was not read
   for this dossier.

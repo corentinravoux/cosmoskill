@@ -3,10 +3,10 @@
 
 For one or more skill directories, verify that
 
-  1. every row of references/sources.tsv with an arXiv ID names a paper that
+  1. every row of references/sources.txt with an arXiv ID names a paper that
      exists, with a matching title and first author;
   2. every ``arXiv:<id>`` or ``doi:<doi>`` cited in the skill's Markdown files
-     has a row in sources.tsv, and every row is cited at least once.
+     has a row in sources.txt, and every row is cited at least once.
 
 A skill without a `references/` directory is a workflow skill with no
 bibliography (`cosmoskill-refine`) and is skipped. Standard library only.
@@ -105,7 +105,7 @@ def cited_ids(skill: Path) -> tuple[dict[str, set[str]], dict[str, set[str]]]:
     files and in its subtopic list, whose `from` column names reviews."""
     arxiv: dict[str, set[str]] = {}
     doi: dict[str, set[str]] = {}
-    for md in sorted(skill.rglob("*.md")) + sorted(skill.glob("references/subtopics.tsv")):
+    for md in sorted(skill.rglob("*.md")) + sorted(skill.glob("references/subtopics.txt")):
         # `_`-prefixed files are working state (an extension run's candidates), not citations
         if any(part.startswith("_") for part in md.relative_to(skill).parts):
             continue
@@ -209,7 +209,7 @@ def fetch(ids: list[str]) -> dict[str, dict]:
 
 
 def check_skill(skill: Path, offline: bool) -> list[str]:
-    sources = skill / "references" / "sources.tsv"
+    sources = skill / "references" / "sources.txt"
     if not sources.is_file():
         return [f"{sources}: missing"]
     rows, problems = read_sources(sources)
@@ -220,10 +220,10 @@ def check_skill(skill: Path, offline: bool) -> list[str]:
 
     for ident, files in sorted(cited_arxiv.items()):
         if ident not in row_arxiv:
-            problems.append(f"{skill.name}: arXiv:{ident} cited in {sorted(files)} has no row in sources.tsv")
+            problems.append(f"{skill.name}: arXiv:{ident} cited in {sorted(files)} has no row in sources.txt")
     for ident, files in sorted(cited_doi.items()):
         if ident not in row_doi:
-            problems.append(f"{skill.name}: doi:{ident} cited in {sorted(files)} has no row in sources.tsv")
+            problems.append(f"{skill.name}: doi:{ident} cited in {sorted(files)} has no row in sources.txt")
     for ident, row in sorted(row_arxiv.items()):
         if ident not in cited_arxiv:
             problems.append(f"{sources}:{row['_line']}: arXiv:{ident} ({row['key']}) is never cited")
@@ -274,7 +274,7 @@ def main() -> int:
             print(f"{skill.name}: workflow skill, no bibliography; skipped")
             continue
         problems = check_skill(skill.resolve(), args.offline)
-        rows = skill / "references" / "sources.tsv"
+        rows = skill / "references" / "sources.txt"
         count = sum(1 for _ in rows.open(encoding="utf-8")) - 1 if rows.is_file() else 0
         for problem in problems:
             print(problem)

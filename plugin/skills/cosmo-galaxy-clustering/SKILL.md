@@ -20,7 +20,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Controversies, method debates, next data, stale claims | `references/open-questions.md` |
 | RSD model history; BOSS and eBOSS models, mock challenges | `references/rsd-modelling.md` |
 | BOSS, eBOSS values and budgets; Euclid spectroscopic plan | `references/boss-eboss-euclid.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 | BAO reconstruction: solver, convention, damping, 1D/2D | `deep/bao-reconstruction-fitting.md` |
 | Full modelling or ShapeFit; EFT codes, bias bases, priors, FS+BAO | `deep/full-shape-modelling.md` |
 | Window matrix, wide-angle terms, integral constraints, normalisation | `deep/estimators-window.md` |

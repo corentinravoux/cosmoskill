@@ -316,7 +316,7 @@ Emulators of N-body outputs (non-linear P(k), halo statistics, baryonic suppress
 - The units returned by jax-cosmo and cloelib were not read.
 - The Vega README gives its first reference as a DOI (`10.1093/mnras/stad1546`,
  "Cuceu et al. 2022"); its identification with arXiv:2209.12931 rests on author, year and subject and was not checked against the journal record.
-- The Landy–Szalay paper (Landy & Szalay 1993, "Bias and variance of angular correlation functions", title and DOI confirmed on Crossref) could not be read: Crossref holds no abstract and the ADS page was blocked; it is named here only through the Corrfunc paper, and has no row in `sources.tsv`.
+- The Landy–Szalay paper (Landy & Szalay 1993, "Bias and variance of angular correlation functions", title and DOI confirmed on Crossref) could not be read: Crossref holds no abstract and the ADS page was blocked; it is named here only through the Corrfunc paper, and has no row in `sources.txt`.
 - DISCO-DJ II (arXiv:2510.05206) has no usable HTML rendering; its body was not read.
 - arXiv:2607.14854 was read in an HTML rendering titled "CAMB 2", an earlier version than the current abstract ("CAMB v2"); section and appendix numbers quoted here (Sect. II–XI, App. B–C) may differ in the current version.
 - The recommended sampler settings of Lemos et al. 2022 (their Table 3) did not render and were not read.

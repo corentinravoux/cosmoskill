@@ -8,7 +8,7 @@ the stated reason for each setting, compared across DESI DR1, eBOSS DR16,
 DES Y3 lenses and the Euclid design.
 Snapshot: 2026-10-21.
 From: Ross et al. 2025 (DESI LSS catalogues); eBOSS and DES clustering
-working groups (copied from `references/subtopics.tsv`).
+working groups (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the definition of a clustering catalogue
 and the mangle mask format

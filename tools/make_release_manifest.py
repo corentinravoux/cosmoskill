@@ -10,13 +10,13 @@
     skill  file  key  change  replaced_by  fingerprint
 
 where `change` is `added`, `changed` (the section's fingerprint differs),
-`moved` (gone, listed in `references/retired-keys.tsv` with a replacement)
+`moved` (gone, listed in `references/retired-keys.txt` with a replacement)
 or `retired` (gone, with no replacement). The fingerprint is the one layer
 entries are stamped with (docs/layers-v1.md): of the section at `--to`, or
 of its replacement for a moved key, empty for a retired one. It tells a
 researcher, before updating, which of their layer entries
 `sync_layers.py` will report. A key gone without a row in
-`retired-keys.tsv` is written as `retired` and reported on stderr: run
+`retired-keys.txt` is written as `retired` and reported on stderr: run
 `tools/check_keys.py --against <ref>` to fix the package first.
 
 Standard library only. An existing manifest is kept unless --force.
@@ -90,7 +90,7 @@ def fingerprints(files: dict[str, str]) -> dict[tuple[str, str], dict[str, str]]
 
 
 def retired_rows(files: dict[str, str], skill: str) -> dict[tuple[str, str], str]:
-    """Return {(file, key): replaced_by} from a skill's retired-keys.tsv."""
+    """Return {(file, key): replaced_by} from a skill's retired-keys.txt."""
     text = files.get(f"skills/{skill}/references/{layers.RETIRED}", "")
     rows = {}
     for line in text.splitlines()[1:]:

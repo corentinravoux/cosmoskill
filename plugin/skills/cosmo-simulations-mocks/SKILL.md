@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Code, emulator, fast-mock accuracy; baryons; mock counts | `references/results.md` |
 | Limits of simulations; referee checklist | `references/systematics.md` |
 | Debates, Stage-IV requirements, misconceptions | `references/open-questions.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 | Fast mocks: COLA, FastPM, EZmocks | `deep/fast-mocks.md` |
 | Light-cones and lensing maps | `deep/light-cones-survey-mocks.md` |
 | Feedback calibration, convergence, variants | `deep/hydro-subgrid-calibration.md` |

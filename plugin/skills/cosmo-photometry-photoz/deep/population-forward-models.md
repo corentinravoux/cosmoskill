@@ -14,7 +14,7 @@ transfer (Euclid) inside SOM calibrations, and sensitivity studies of
 population and SPS choices.
 Snapshot: 2026-10-21.
 From: Newman & Gruen 2022 review (arXiv:2206.13633), Sect. 2.4, Sect. 4.1.3
-and Sect. 5.1; Tortorelli & Grün 2026 review (arXiv:2605.06790), Sect. 3.0.2–3.0.3 (copied from `references/subtopics.tsv`).
+and Sect. 5.1; Tortorelli & Grün 2026 review (arXiv:2605.06790), Sect. 3.0.2–3.0.3 (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: why stacking per-galaxy posteriors is
 biased and the CHIPPR argument

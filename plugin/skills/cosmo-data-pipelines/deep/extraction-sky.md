@@ -11,7 +11,7 @@ papers. 4MOST, PFS and MOONS have no pipeline paper readable on arXiv
 (Not verified).
 Snapshot: 2026-10-21.
 From: Guy et al. 2023, Sect. IV.2–IV.11 (copied from
-`references/subtopics.tsv`).
+`references/subtopics.txt`).
 
 Already in L2, not repeated here: the DESI order of operations, the three
 sky-subtraction families with the DESI sky fit (Guy et al. Eq. 14), the

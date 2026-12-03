@@ -11,7 +11,7 @@ Snapshot: 2026-10-26
 - **Licence** is the SPDX identifier the GitHub API reports, or the licence string of the PyPI record. "custom" means the repository has a licence file that GitHub does not classify; "none detected" means the API reports no licence file. Neither is a legal statement: read the file before redistributing.
 - **Release / activity** gives the latest PyPI release (version, upload date) where the code is on PyPI, and the date of the last push to the GitHub repository (any branch). All were read on 2026-10-11 from the PyPI JSON API (`https://pypi.org/pypi/<name>/json`) and the GitHub REST API; a row whose release cell carries a doc flag was re-read on the date of its flag, and its version, upload and push dates are those of that day. A push date is not a release date.
 - **Users** lists only uses read this session in a cited paper, a docstring or a repository description. An empty cell means "not verified", not "unused".
-- A code without a paper is cited by its repository and has no row in `sources.tsv`.
+- A code without a paper is cited by its repository and has no row in `sources.txt`.
 
 ## 1. Boltzmann solvers and modified-gravity forks
 <!-- key: boltzmann-solvers-and-modified-gravity-forks -->

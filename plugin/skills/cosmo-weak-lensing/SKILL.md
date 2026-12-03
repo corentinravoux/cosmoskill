@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Size of a systematic; what a referee asks | `references/systematics.md` |
 | Estimators, statistics, theory model, covariance, blinding, codes, conventions | `references/physics-and-methods.md` |
 | Area, density, release status; Euclid, Rubin, Roman today | `references/surveys-and-data.md` |
-| Title, first author, year of a cited paper | `references/sources.tsv` |
+| Title, first author, year of a cited paper | `references/sources.txt` |
 | Making m and its prior: metacalibration, metadetection, image simulations | `deep/shear-calibration.md` |
 | Choosing an IA model; building its priors | `deep/intrinsic-alignments.md` |
 | Setting baryon scale cuts or a feedback model; emulators | `deep/baryonic-feedback.md` |

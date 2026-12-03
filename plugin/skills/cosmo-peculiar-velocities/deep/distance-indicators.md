@@ -382,7 +382,7 @@ non-linear velocity that σ_v or σ_u models are meant to absorb.
 - The 6dFGSv f_n details beyond Sect. 4.2 (the mock integration itself) and its App. A
   derivation: outline only.
 - The Tsagas et al. 2025 review Sect. 3.2, the WALLABY pilot TF calibrations and the 4HS FP
-  programme named in `subtopics.tsv`: not read for this dossier.
+  programme named in `subtopics.txt`: not read for this dossier.
 - Whether DESI DR1 applies S_n to the velocity-dispersion cut, as its Sect. 5.2 wording says, or
   only f_n, as SDSS PV does: the two sentences of arXiv:2512.03226 Sect. 5.2 can be read either
   way.

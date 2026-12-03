@@ -25,11 +25,9 @@ class DirectoryCopyTest(unittest.TestCase):
             if p.name != "icon.png":   # the icon is an image; the 256 KiB limit is for text files (as in test_layout)
                 self.assertLess(p.stat().st_size, 262144, p)
 
-    def test_no_tsv_reference_or_key_name(self):
+    def test_no_key_name(self):
         for p in OUT.rglob("*.md"):
-            text = p.read_text(encoding="utf-8")
-            self.assertNotRegex(text, r"\.tsv\b", p)
-            self.assertNotIn("API_KEY", text, p)
+            self.assertNotIn("API_KEY", p.read_text(encoding="utf-8"), p)
 
     def test_index_and_manifest_present(self):
         self.assertTrue((OUT / ".claude-plugin" / "plugin.json").is_file())

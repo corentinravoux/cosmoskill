@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Emulator accuracy, neural-summary gains, SBI outcomes, classifier scores, robustness tests, history | `references/results.md` |
 | Simulator dependence, misspecification, emulator error, overconfidence, training-set bias, reproducibility, blinding; referee list | `references/systematics.md` |
 | Network gains, trust in simulations, interpretability, foundation models, next data, stale claims | `references/open-questions.md` |
-| Cited-paper title, author, year | `references/sources.tsv` |
+| Cited-paper title, author, year | `references/sources.txt` |
 | Emulator design, accuracy requirement, error propagation | `deep/emulators.md` |
 | Generative field models: training, validation, prior or posterior use | `deep/generative-models.md` |
 | Networks correcting fast solvers; super-resolution; baryon painting | `deep/learned-simulation-corrections.md` |

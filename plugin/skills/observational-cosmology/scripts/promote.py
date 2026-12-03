@@ -10,7 +10,7 @@ The entry is read from the personal layer, or from the project layer with
 `--project`. What is promoted goes to the package the layers are read
 against (its own `skills/`, or COSMOSKILL_BASE):
 
-  source    the row is appended to `skills/<skill>/references/sources.tsv`.
+  source    the row is appended to `skills/<skill>/references/sources.txt`.
             It needs a public identifier (arXiv or `doi:`), and an arXiv row
             must match arXiv in title and first author (skipped with
             --offline, which says so).
@@ -18,7 +18,7 @@ against (its own `skills/`, or COSMOSKILL_BASE):
             dossier is private, lacks `Scope:` or `Snapshot:`, a dossier of
             that name exists, or a cited identifier has no row in the
             package (unless --with-sources promotes the layer's rows with
-            it). Prints the file-map row, the subtopics.tsv row and the
+            it). Prints the file-map row, the subtopics.txt row and the
             checks to run.
   note      a note cannot be merged into prose automatically: it is written
             as a proposal, `docs/proposals/<date>_<skill>_<file>_<key>.md`,
@@ -26,7 +26,7 @@ against (its own `skills/`, or COSMOSKILL_BASE):
             to fold in by hand. An entry written with `--via` names how its
             paper was found.
   sweep     the layer's latest sweep record of the skill replaces the
-            skill's row in the hub's `references/sweeps.tsv`, which
+            skill's row in the hub's `references/sweeps.txt`, which
             `tools/sync_blocks.py` renders into the skill's block. Refused
             when the layer has no record or its date is not later than the
             package's.
@@ -209,7 +209,7 @@ def promote_dossier(skill: str, layer: Path, name: str, with_sources: bool, offl
     dossier = next(iter(found.values()))
     print("add to the file map of SKILL.md:\n"
           f"  | {dossier['scope'] or dossier['title']} | `{layers.DEEP}/{name}.md` |")
-    print("add to references/subtopics.tsv (fill the `from` column with the reviews it rests on):\n"
+    print("add to references/subtopics.txt (fill the `from` column with the reviews it rests on):\n"
           f"  {name}\t{dossier['title']}\t\t{layers.DEEP}/{name}.md\tcovered")
     if remove:
         source.unlink()

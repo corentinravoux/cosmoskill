@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Size of a systematic; what a referee asks | `references/systematics.md` |
 | Mass function, mass definitions, likelihoods, lensing calibration, splashback, codes | `references/physics-and-methods.md` |
 | Catalogue sizes, areas, lensing data, simulations, status | `references/surveys-and-data.md` |
-| Cited paper's title, first author, year | `references/sources.tsv` |
+| Cited paper's title, first author, year | `references/sources.txt` |
 | SZ detection, ξ–ζ and optimisation bias, completeness, purity | `deep/sz-selection-function.md` |
 | X-ray selection function: build, validate | `deep/x-ray-selection-function.md` |
 | Cluster clustering: measurement, model | `deep/cluster-clustering.md` |

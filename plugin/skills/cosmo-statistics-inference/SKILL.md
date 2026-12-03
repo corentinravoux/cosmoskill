@@ -18,7 +18,7 @@ Re-verify against the cited paper before a number enters a manuscript.
 | Correction sizes, projection shifts, Δχ² against evidence, metrics | `references/results.md` |
 | Failure modes; referee checklist | `references/systematics.md` |
 | Debates, misconceptions, not verified | `references/open-questions.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 | Building, correcting, validating a covariance; χ² goodness of fit | `deep/covariance-estimation.md` |
 | Computing a profile likelihood | `deep/profile-likelihoods.md` |
 | Computing and choosing a tension metric | `deep/tension-metrics.md` |

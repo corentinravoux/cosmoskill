@@ -241,7 +241,7 @@ postdate the models' training, so without the plugin they abstain.
 
 Each domain skill has the same shape: a `SKILL.md`, five reference files
 (`physics-and-methods`, `surveys-and-data`, `results`, `systematics`,
-`open-questions`), a bibliography `sources.tsv`, and six dossiers in `deep/`.
+`open-questions`), a bibliography `sources.txt`, and six dossiers in `deep/`.
 
 ## Your own layer (Claude Code)
 
@@ -283,8 +283,8 @@ the sections added, changed, moved or retired. Contributions follow
 ## Repository layout
 
 The plugin is in `plugin/` (manifest, skills, licence, scripts). `directory/` is the
-copy submitted to Anthropic's plugin directory, written by `tools/build_directory.py`: it has
-no scripts, and its tables are `.txt` files. The rest of the repository (docs, tests, tools,
+copy submitted to Anthropic's plugin directory, written by `tools/build_directory.py`: it is
+`plugin/` without the scripts, until the organisation is verified. The rest of the repository (docs, tests, tools,
 release manifests) is for maintainers.
 
 ## Licence

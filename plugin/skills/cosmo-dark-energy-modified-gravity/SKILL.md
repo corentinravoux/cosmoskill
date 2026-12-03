@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | `w0`–`wa`, Bayes factors, μ0, Σ0, `f_R0`, `E_G`, history | `references/results.md` |
 | Fake signals, sizes, tests, referee checklist | `references/systematics.md` |
 | Critiques, replies, MG debates, stale claims | `references/open-questions.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 | Reconstructing w(z) | `deep/wz-reconstruction.md` |
 | Interacting dark energy | `deep/interacting-dark-energy.md` |
 | Non-linear scales beyond ΛCDM | `deep/nonlinear-beyond-lcdm.md` |

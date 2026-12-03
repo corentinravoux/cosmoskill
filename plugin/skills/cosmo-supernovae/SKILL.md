@@ -25,7 +25,7 @@ Re-verify against the cited paper before a number enters a manuscript.
 | Covariances, `M` marginalisation, significance, unblinding | `deep/covariance-likelihood-blinding.md` |
 | Cross-calibration fit, validation | `deep/photometric-calibration.md` |
 | Photo-z, classifier calibration, photometric Rubin/Roman Hubble diagrams | `deep/stage-iv-photometric-samples.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

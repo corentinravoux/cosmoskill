@@ -280,7 +280,7 @@ Other dipoles that measure the same velocity.
 In ΛCDM these dipoles should be aligned but need not have equal amplitudes,
 because the intrinsic velocity of a source sample falls with its redshift
 (the argument of Yoo, Magi & Huterer 2025, read in abstract this session;
-not in `sources.tsv`).
+not in `sources.txt`).
 
 ## 7. Large-angle CMB anomalies
 <!-- key: large-angle-cmb-anomalies -->

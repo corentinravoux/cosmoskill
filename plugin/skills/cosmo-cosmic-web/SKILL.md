@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Web fractions, filament statistics, environment, spins, filament gas, baryon census, protoclusters, history | `references/results.md` |
 | Finder, threshold, redshift-space, confounding, alignment, stacking, reconstruction systematics; referee checklist | `references/systematics.md` |
 | Missing baryons, web versus halo mass, spin transition, finder choice, protocluster abundance, stale claims | `references/open-questions.md` |
-| Cited-paper metadata | `references/sources.tsv` |
+| Cited-paper metadata | `references/sources.txt` |
 | Spin–filament alignment measurement | `deep/spin-alignments.md` |
 | Webs from galaxy surveys; finder agreement | `deep/web-classification.md` |
 | Filament-gas stacks: errors, contamination, models | `deep/filament-gas.md` |

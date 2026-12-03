@@ -129,7 +129,7 @@ read it first.
    accepted entry with the usual commands and `--via <how it was found>`:
    `layers.py source <skill> <id> --role <role> --via valency`,
    `layers.py note ... --via arxiv-mcp`. A paper with no arXiv identifier
-   goes into the layer's `sources.tsv` by hand with `doi:<doi>`, then
+   goes into the layer's `sources.txt` by hand with `doi:<doi>`, then
    `layers.py found <skill> doi:<doi> --via <v>` records how it was found.
    Every statement carries its `[src: <place>]`.
 7. **Refusals.** When a tool refuses, try the next tool of its row. When a

@@ -9,7 +9,7 @@ in the fit; with the choices between weighting, removing, cutting and
 modelling.
 Snapshot: 2026-10-19.
 From: DESI 2024 II (arXiv:2411.12020), Sect. 7 (copied from
-`references/subtopics.tsv`).
+`references/subtopics.txt`).
 
 Already in L2 or a sibling, not repeated here: the headline sizes (DR1
 success-rate fluctuations, ELG catastrophic rate and redshift error, DR2

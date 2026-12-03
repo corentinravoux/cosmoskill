@@ -84,13 +84,13 @@ class ProvenanceTest(unittest.TestCase):
         added = self.layers("source", "cosmo-fixture", "arXiv:9999.00002v3", "--role", "method", "--via", "valency",
                             cache=cache)
         self.assertEqual(added.returncode, 0, added.stderr)
-        rows = (self.home / "cosmo-fixture" / "sources.tsv").read_text(encoding="utf-8").splitlines()
+        rows = (self.home / "cosmo-fixture" / "sources.txt").read_text(encoding="utf-8").splitlines()
         self.assertEqual(rows[-1].split("\t")[1], "9999.00002")
-        found = (self.home / "cosmo-fixture" / "found-via.tsv").read_text(encoding="utf-8").splitlines()
+        found = (self.home / "cosmo-fixture" / "found-via.txt").read_text(encoding="utf-8").splitlines()
         self.assertEqual(found, [FOUND_HEADER, f"9999.00002\tvalency\t{TODAY}"])
         again = self.layers("source", "cosmo-fixture", "9999.00002", "--role", "method", "--via", "web", cache=cache)
         self.assertEqual(again.returncode, 0, again.stderr)
-        self.assertEqual((self.home / "cosmo-fixture" / "found-via.tsv").read_text(encoding="utf-8").splitlines(),
+        self.assertEqual((self.home / "cosmo-fixture" / "found-via.txt").read_text(encoding="utf-8").splitlines(),
                          found)
 
     def test_source_refused_writes_no_found_via(self):
@@ -108,8 +108,8 @@ class ProvenanceTest(unittest.TestCase):
                 else:
                     os.environ[name] = value
         self.assertNotEqual(refused.returncode, 0)
-        self.assertFalse((self.fresh / "cosmo-fixture" / "found-via.tsv").exists())
-        self.assertFalse((self.fresh / "cosmo-fixture" / "sources.tsv").exists())
+        self.assertFalse((self.fresh / "cosmo-fixture" / "found-via.txt").exists())
+        self.assertFalse((self.fresh / "cosmo-fixture" / "sources.txt").exists())
 
     def write(self, name, text):
         path = self.fresh / "cosmo-fixture" / name
@@ -121,30 +121,30 @@ class ProvenanceTest(unittest.TestCase):
 
     def test_check_validates_found_via(self):
         doi_row = "Doi2099\tdoi:10.1093/mnras/fixture\tFixture\t2099\tA journal-only fixture paper\tmethod\n"
-        self.write("sources.tsv", SOURCE_HEADER + "\n" + doi_row)
-        self.write("found-via.tsv", "id\thow\tfound\ndoi:10.1093/mnras/fixture\tvalency\t2026-11-10\n")
+        self.write("sources.txt", SOURCE_HEADER + "\n" + doi_row)
+        self.write("found-via.txt", "id\thow\tfound\ndoi:10.1093/mnras/fixture\tvalency\t2026-11-10\n")
         bad_header = self.check()
         self.assertEqual(bad_header.returncode, 1)
-        self.assertIn("found-via.tsv", bad_header.stdout)
-        self.write("found-via.tsv", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tvalency\t2026-11-10\n"
+        self.assertIn("found-via.txt", bad_header.stdout)
+        self.write("found-via.txt", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tvalency\t2026-11-10\n"
                    "9999.00010\tarxiv-mcp\t2026-11-10\n")
         clean = self.check()
         self.assertEqual(clean.returncode, 0, clean.stdout + clean.stderr)
-        self.write("found-via.tsv", FOUND_HEADER + "\n9999.00099\tvalency\t2026-11-10\n")
+        self.write("found-via.txt", FOUND_HEADER + "\n9999.00099\tvalency\t2026-11-10\n")
         unknown = self.check()
         self.assertEqual(unknown.returncode, 1)
         self.assertIn("9999.00099", unknown.stdout)
-        self.write("found-via.tsv", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tinspire\t2026-11-10\n")
+        self.write("found-via.txt", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tinspire\t2026-11-10\n")
         self.assertEqual(self.check().returncode, 1)
-        self.write("found-via.tsv", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tvalency\tyesterday\n")
+        self.write("found-via.txt", FOUND_HEADER + "\ndoi:10.1093/mnras/fixture\tvalency\tyesterday\n")
         self.assertEqual(self.check().returncode, 1)
 
     def test_found_records_a_doi_row_once(self):
         doi_row = "Doi2099\tdoi:10.1093/mnras/fixture\tFixture\t2099\tA journal-only fixture paper\tmethod\n"
-        self.write("sources.tsv", SOURCE_HEADER + "\n" + doi_row)
+        self.write("sources.txt", SOURCE_HEADER + "\n" + doi_row)
         first = self.layers("found", "cosmo-fixture", "doi:10.1093/mnras/fixture", "--via", "valency", home=self.fresh)
         self.assertEqual(first.returncode, 0, first.stderr)
-        path = self.fresh / "cosmo-fixture" / "found-via.tsv"
+        path = self.fresh / "cosmo-fixture" / "found-via.txt"
         recorded = path.read_text(encoding="utf-8")
         self.assertEqual(recorded.splitlines(), [FOUND_HEADER, f"doi:10.1093/mnras/fixture\tvalency\t{TODAY}"])
         again = self.layers("found", "cosmo-fixture", "doi:10.1093/mnras/fixture", "--via", "web", home=self.fresh)
@@ -260,7 +260,7 @@ class SweepTest(unittest.TestCase):
         recorded = self.layers("sweep", "cosmo-fixture", "--record", "--to", "2026-11-01", "--adapters",
                                "valency,arxiv-mcp")
         self.assertEqual(recorded.returncode, 0, recorded.stderr)
-        rows = (self.home / "cosmo-fixture" / "sweeps.tsv").read_text(encoding="utf-8").splitlines()
+        rows = (self.home / "cosmo-fixture" / "sweeps.txt").read_text(encoding="utf-8").splitlines()
         self.assertEqual(rows, [SWEEP_HEADER, f"cosmo-fixture\t2026-11-01\tvalency,arxiv-mcp\t{TODAY}"])
         lines = self.lines(self.layers("sweep", "cosmo-fixture"))
         self.assertIn("personal: 2026-11-01 (valency, arxiv-mcp)", lines)
@@ -275,14 +275,14 @@ class SweepTest(unittest.TestCase):
         self.lines(self.layers("sweep", "cosmo-fixture", "--record", "--to", "2026-11-01", "--adapters", "valency"))
         self.lines(self.layers("sweep", "cosmo-fixture", "--record", "--to", "2026-11-05", "--adapters", "arxiv-mcp",
                                "--project", cwd=self.paper))
-        self.assertTrue((self.paper / ".cosmoskill" / "cosmo-fixture" / "sweeps.tsv").is_file())
+        self.assertTrue((self.paper / ".cosmoskill" / "cosmo-fixture" / "sweeps.txt").is_file())
         lines = self.lines(self.layers("sweep", "cosmo-fixture", cwd=self.paper))
         self.assertIn("project: 2026-11-05 (arxiv-mcp)", lines)
         self.assertIn("personal: 2026-11-01 (valency)", lines)
         self.assertIn("start: 2026-11-05", lines)
 
     def test_base_record_is_read(self):
-        table = self.skills / "observational-cosmology" / "references" / "sweeps.tsv"
+        table = self.skills / "observational-cosmology" / "references" / "sweeps.txt"
         table.parent.mkdir(parents=True)
         table.write_text(SWEEP_HEADER + "\ncosmo-fixture\t2026-11-03\tvalency,arxiv-mcp\t2026-11-04\n",
                          encoding="utf-8")

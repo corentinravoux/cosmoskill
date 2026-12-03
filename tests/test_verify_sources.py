@@ -43,7 +43,7 @@ class CheckerTest(unittest.TestCase):
         skill = self.base / "cosmo-fixture"
         (skill / "references").mkdir(parents=True, exist_ok=True)
         (skill / "SKILL.md").write_text(text, encoding="utf-8")
-        (skill / "references" / "sources.tsv").write_text(sources, encoding="utf-8")
+        (skill / "references" / "sources.txt").write_text(sources, encoding="utf-8")
         return skill
 
     def run_checker(self, skill, *options):

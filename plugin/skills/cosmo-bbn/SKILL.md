@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Code physics: weak-rate corrections, network stages, agreement at aligned inputs | `deep/bbn-codes.md` |
 | ΔN_eff, ξ_ν, thermal or decaying relics in BBN and joint fits | `deep/neff-new-physics.md` |
 | Building and using a BBN Ω_b h² prior for BAO and CMB | `deep/baryon-density.md` |
-| Title, first author, year of a source | `references/sources.tsv` |
+| Title, first author, year of a source | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

@@ -10,7 +10,7 @@ SPT-3G D1 (filter and bin) and Planck HFI 2018 (destriper), with the reason
 given for each setting.
 Snapshot: 2026-10-18.
 From: Planck HFI and LFI data-processing papers (2018); ACT, SPT and Simons
-Observatory map-making papers (copied from `references/subtopics.tsv`).
+Observatory map-making papers (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the linear problem d = P m + n and its
 generalised least-squares solution, the families of map-makers in a table,

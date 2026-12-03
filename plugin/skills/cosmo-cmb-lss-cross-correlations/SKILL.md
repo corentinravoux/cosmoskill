@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | kSZ stack → gas profile: forward model, GNFW, simulations, ratio | `deep/ksz-gas-profiles.md` |
 | ISW: bias, covariance, significance, matched filter | `deep/isw.md` |
 | Moving lens, screening, pSZ, rotational kSZ: estimators, nulls | `deep/other-secondaries.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

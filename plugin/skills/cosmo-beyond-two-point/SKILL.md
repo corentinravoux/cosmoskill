@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Samples, void catalogues, simulation suites, the Beyond-2pt challenge | `references/surveys-and-data.md` |
 | Size of a systematic; referee checklist | `references/systematics.md` |
 | Controversies, forecasts, stale claims, what was not verified | `references/open-questions.md` |
-| Bibliography with roles | `references/sources.tsv` |
+| Bibliography with roles | `references/sources.txt` |
 | How a void size function fit is built | `deep/void-finding-size-function.md` |
 | How a field-level sampler is set up and checked | `deep/field-level-inference.md` |
 | How an SBI analysis is built and checked | `deep/simulation-based-inference.md` |

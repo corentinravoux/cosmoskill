@@ -1,7 +1,7 @@
 # cosmoskill
 
-> This is the copy of cosmoskill for Anthropic's plugin directory: it has no scripts, and its
-> tables are `.txt` files. For the scripts (paper fetching, source checks, personal layers),
+> This is the copy of cosmoskill for Anthropic's plugin directory: it has no scripts. For the
+> scripts (paper fetching, source checks, personal layers),
 > install the plugin from https://github.com/corentinravoux/cosmoskill in Claude Code.
 
 Observational-cosmology skills for Claude Code and the Claude app: one hub

@@ -8,7 +8,7 @@ behave on it, how the scheme is validated, which tests gate unblinding and
 what may still change afterwards), and how to choose between the variants.
 Snapshot: 2026-10-19.
 From: DESI 2024 II (arXiv:2411.12020), Sect. 2.4 (copied from
-`references/subtopics.tsv`).
+`references/subtopics.txt`).
 
 Already in L2 or a sibling, not repeated here: the one-paragraph
 description of the scheme, the DESI DR1 table of what was blinded and the

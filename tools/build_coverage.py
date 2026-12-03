@@ -6,19 +6,19 @@ arXiv metadata of every astro-ph.CO paper (1.3), so an ID can be checked against
     python3 tools/build_coverage.py --check   # exit 1 if a file is stale, missing or left over
 
 One line per arXiv ID, with the columns
-`id`, `first_author`, `year`, `title` (from the first `sources.tsv` that lists the paper, empty if none does)
+`id`, `first_author`, `year`, `title` (from the first `sources.txt` that lists the paper, empty if none does)
 and `places`: the `<skill>/<file>#<key>` whose text cites `arXiv:<id>`, joined by `; `,
 `<file>` being `skill` for a `SKILL.md`, otherwise the path below the skill without `.md`; `#<key>` is
 the key of the section the citation sits in, left out above the first key. Places are listed lowest
 level first (L1 `skill`, L2 `references/`, L3 `deep/`), at most MAX_PLACES of them; the rest are counted
 per skill (`+12 more: cosmo-cmb 9, cosmo-weak-lensing 3`), so a Grep hit stays one short line. A
-paper listed in a `sources.tsv` but cited in no text gets `<skill>/sources` in its places.
+paper listed in a `sources.txt` but cited in no text gets `<skill>/sources` in its places.
 
 Every paper of the arXiv metadata tables `tools/data/arxiv-*.tsv.gz` (CC0, written by
 `tools/harvest_arxiv.py`) gets a line too, with empty places when the skills do not cite it; the
-tables also fill the author, year and title of a cited paper that no `sources.tsv` describes.
+tables also fill the author, year and title of a cited paper that no `sources.txt` describes.
 
-The index is split into `coverage/<prefix>-<n>.tsv` files, each with the header line, because
+The index is split into `coverage/<prefix>-<n>.txt` files, each with the header line, because
 Anthropic's directory refuses files of 256 KiB or more and holds at most 512 files: `old` holds the
 old-style IDs (`astro-ph/0110414`); a new-style ID goes by its first two digits (the year), and a
 year that would pass SHARD_BYTES is cut, in ID order, into the fewest parts of equal line count that
@@ -81,8 +81,8 @@ def cited_places(skill: Path) -> dict[str, list[str]]:
 
 
 def listed(skill: Path) -> dict[str, dict[str, str]]:
-    """{arXiv id: row} from the skill's `references/sources.tsv`; non-arXiv rows are skipped."""
-    table = skill / "references" / "sources.tsv"
+    """{arXiv id: row} from the skill's `references/sources.txt`; non-arXiv rows are skipped."""
+    table = skill / "references" / "sources.txt"
     if not table.is_file():
         return {}
     lines = table.read_text(encoding="utf-8").splitlines()
@@ -167,7 +167,7 @@ def shards(lines: dict[str, str]) -> dict[str, str]:
                 break
             parts += 1
         for n, chunk in enumerate(cut, 1):
-            out[f"{prefix}-{n}.tsv"] = chunk
+            out[f"{prefix}-{n}.txt"] = chunk
     return {name: "\n".join([header] + [lines[i] for i in sorted(ids)]) + "\n" for name, ids in sorted(out.items())}
 
 
@@ -176,7 +176,7 @@ def main() -> int:
     parser.add_argument("--check", action="store_true", help="exit 1 if the coverage directory is stale")
     args = parser.parse_args()
     files = shards(build())
-    present = {p.name: p.read_text(encoding="utf-8") for p in OUT.glob("*.tsv")} if OUT.is_dir() else {}
+    present = {p.name: p.read_text(encoding="utf-8") for p in OUT.glob("*.txt")} if OUT.is_dir() else {}
     if args.check:
         if present != files:
             print(f"{OUT.relative_to(ROOT)}/ is stale: run python3 tools/build_coverage.py", file=sys.stderr)

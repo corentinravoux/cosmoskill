@@ -8,7 +8,7 @@ how each mitigation is validated, and how to choose between completeness
 weights, θ-cut and PIP for a given analysis.
 Snapshot: 2026-10-19.
 From: DESI 2024 II (arXiv:2411.12020), Sect. 5 (copied from
-`references/subtopics.tsv`).
+`references/subtopics.txt`).
 
 Already in L2 or a sibling, not repeated here: the mechanism, DR1/DR2
 completeness per tracer, the BAO and full-shape sizes and the θ-cut

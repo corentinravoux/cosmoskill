@@ -8,7 +8,7 @@ choose between reweighting, stratification and domain adaptation when the
 training set does not represent the target sample.
 Snapshot: 2026-10-19.
 From: Newman & Gruen 2022 review, Sect. 2.2; Tortorelli & Grün 2026
-review, Sect. 2 (copied from `references/subtopics.tsv`).
+review, Sect. 2 (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the families of codes and what each
 paper establishes (`physics-and-methods.md#method-families`); the

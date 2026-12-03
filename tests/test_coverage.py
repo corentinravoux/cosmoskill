@@ -15,7 +15,7 @@ INDEX = SKILLS / "observational-cosmology" / "references" / "coverage"
 
 def rows():
     header, table = None, []
-    for path in sorted(INDEX.glob("*.tsv")):
+    for path in sorted(INDEX.glob("*.txt")):
         lines = path.read_text(encoding="utf-8").splitlines()
         header = lines[0].split("\t")
         table += [dict(zip(header, line.split("\t"))) for line in lines[1:]]
@@ -24,16 +24,16 @@ def rows():
 
 class CoverageIndexTest(unittest.TestCase):
     def test_current(self):
-        present = {p.name: p.read_text(encoding="utf-8") for p in INDEX.glob("*.tsv")}
+        present = {p.name: p.read_text(encoding="utf-8") for p in INDEX.glob("*.txt")}
         self.assertEqual(present, build_coverage.shards(build_coverage.build()),
                          "the coverage directory is stale: run python3 tools/build_coverage.py")
 
     def test_files_within_directory_limit(self):
-        for path in INDEX.glob("*.tsv"):
+        for path in INDEX.glob("*.txt"):
             self.assertLess(path.stat().st_size, 262144, path.name)
 
     def test_each_id_in_its_file(self):
-        for path in INDEX.glob("*.tsv"):
+        for path in INDEX.glob("*.txt"):
             prefix = path.stem.rsplit("-", 1)[0]
             for line in path.read_text(encoding="utf-8").splitlines()[1:]:
                 ident = line.split("\t", 1)[0]
@@ -51,7 +51,7 @@ class CoverageIndexTest(unittest.TestCase):
         indexed = {row["id"] for row in rows()[1]}
         for skill in sorted(p for p in SKILLS.iterdir() if (p / "SKILL.md").is_file()):
             for ident in build_coverage.listed(skill):
-                self.assertIn(ident, indexed, f"{skill.name}/sources.tsv: {ident}")
+                self.assertIn(ident, indexed, f"{skill.name}/sources.txt: {ident}")
             for path in skill.rglob("*.md"):
                 if path.name.startswith("_"):
                     continue
@@ -67,7 +67,7 @@ class CoverageIndexTest(unittest.TestCase):
                 skill, _, rest = place.partition("/")
                 file, _, key = rest.partition("#")
                 if file == "sources":
-                    path = SKILLS / skill / "references" / "sources.tsv"
+                    path = SKILLS / skill / "references" / "sources.txt"
                 else:
                     path = SKILLS / skill / ("SKILL.md" if file == "skill" else f"{file}.md")
                 self.assertTrue(path.is_file(), place)
@@ -110,7 +110,7 @@ class CoverageIndexTest(unittest.TestCase):
         lines.update({f"22{k % 12 + 1:02d}.{k:05d}": "y" * 3000 for k in range(400)})
         files = build_coverage.shards(lines)
         self.assertTrue(all(len(t.encode()) < build_coverage.SHARD_BYTES for t in files.values()))
-        self.assertEqual(sorted(n for n in files if n.startswith("21")), ["21-1.tsv"])
+        self.assertEqual(sorted(n for n in files if n.startswith("21")), ["21-1.txt"])
         need = -(-sum(len(v) + 1 for k, v in lines.items() if k.startswith("22")) // build_coverage.SHARD_BYTES)
         self.assertLessEqual(len([n for n in files if n.startswith("22")]), need + 1)
 

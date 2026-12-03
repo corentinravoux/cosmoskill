@@ -24,7 +24,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | Photon budget: ξ_ion, f_esc, cutoff, clumping | `deep/ionising-photon-budget.md` |
 | 21 cm × galaxies, [CII], kSZ at z > 6 | `deep/eor-cross-correlations.md` |
 | Single-dish HI: calibration to Ω_HI b_HI | `deep/hi-intensity-mapping.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 
 ## What an expert holds in mind
 <!-- key: what-an-expert-holds-in-mind -->

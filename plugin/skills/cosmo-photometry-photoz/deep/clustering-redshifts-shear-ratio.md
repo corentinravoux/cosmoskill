@@ -10,7 +10,7 @@ choices DES, KiDS, HSC, Euclid and the DESI cross-survey calibration
 made and their stated reasons.
 Snapshot: 2026-10-21.
 From: Newman & Gruen 2022 review (arXiv:2206.13633), Sect. 3.3 and Sect. 4.2.6; DES and KiDS redshift
-working groups (copied from `references/subtopics.tsv`).
+working groups (copied from `references/subtopics.txt`).
 
 Already in L2, not repeated here: the principle and Newman's error
 scaling, Ménard's all-scale and cell-by-cell variants, the results table

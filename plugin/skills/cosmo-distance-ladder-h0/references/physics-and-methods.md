@@ -46,7 +46,7 @@ Efstathiou 2026, arXiv:2607.29562) `[src]`.
 Taken from Section 2.1 of Riess et al. (2022, arXiv:2112.04510) `[src]`;
 the equation numbers below are those of that paper. SH0ES cites Leavitt &
 Pickering (1912, Harvard College Observatory Circular 173; no DOI, not in
-`sources.tsv`) for the period-luminosity law and Madore (1982,
+`sources.txt`) for the period-luminosity law and Madore (1982,
 doi:10.1086/159659) for the reddening-free Wesenheit magnitude `[sec]`.
 Review of the methods and their systematics up to 2010: Freedman & Madore
 (arXiv:1004.1856).
@@ -240,7 +240,7 @@ Where each indicator comes from, and how the main analyses define it:
 | | arXiv:2408.06153; arXiv:2502.05259 | bounded above by carbon burning at the base of the envelope, below by the absence of a third dredge-up; JWST box 1.0 < F150W - F277W < 1.5 | [src: Sect. VI.2; Sect. II.4] |
 | Miras | Huang et al. 2018, arXiv:1801.02711 | HST route: 139 oxygen-rich Miras in NGC 4258, scatter ~0.14 mag, mu_4258 - mu_LMC = 10.95 ± 0.01 ± 0.06 mag | [src: abstract] |
 | SBF | Tonry & Schneider 1988, doi:10.1086/114847 | "A new technique for measuring extragalactic distances", cited as the origin by arXiv:2101.02221 and arXiv:2510.23823 | [sec] |
-| Tully-Fisher | Tully & Fisher 1977 (no DOI, not in `sources.tsv`); Kourkchi et al. 2020, arXiv:2009.00733 | HI line width against luminosity, first used for distances in 1977 (arXiv:2510.23823, App. A.6); Cosmicflows-4: 9792 spirals within 15,000 km/s, 75.1 ± 0.2 (stat), systematics up to 3 | [sec] [src] |
+| Tully-Fisher | Tully & Fisher 1977 (no DOI, not in `sources.txt`); Kourkchi et al. 2020, arXiv:2009.00733 | HI line width against luminosity, first used for distances in 1977 (arXiv:2510.23823, App. A.6); Cosmicflows-4: 9792 spirals within 15,000 km/s, 75.1 ± 0.2 (stat), systematics up to 3 | [sec] [src] |
 | Fundamental Plane | Djorgovski & Davis 1987, doi:10.1086/164948; Dressler et al. 1987, doi:10.1086/164947; Said et al. 2024, arXiv:2408.13842 | introduced in 1987 ("a new distance estimator", titles confirmed); DESI fits it from velocity dispersions and Legacy Survey photometry | [sec] [src] |
 
 ### 2.5 Secondary indicators and the Hubble flow
@@ -518,6 +518,6 @@ in `cosmo-software-ecosystem`; none was verified in this session.
 
 - Reference papers of the lens-modelling and TRGB codes. TDCOSMO names glee
   and lenstronomy for lens models and PyCS3 for time delays `[sec]`
-  (arXiv:2506.03023, Sect. 11.1); their papers are not in `sources.tsv`.
+  (arXiv:2506.03023, Sect. 11.1); their papers are not in `sources.txt`.
 - The original Mira period-luminosity paper and Tully & Fisher (1977) were
   not read; Leavitt & Pickering (1912) has no DOI.

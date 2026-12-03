@@ -18,7 +18,7 @@ re-verify against the cited paper before a number enters a manuscript.
 | H0 tables (GW170817, LVK, external, FRB, lensed SNe), `Xi_0`, baryon census, history | `references/results.md` |
 | Size of each systematic; referee checklist | `references/systematics.md` |
 | Controversies, forecasts (labelled), stale claims | `references/open-questions.md` |
-| Bibliography | `references/sources.tsv` |
+| Bibliography | `references/sources.txt` |
 | Siren–galaxy cross-correlation H0: build, tests | `deep/gw-lss-cross-correlation.md` |
 | ET, CE, A#, LISA siren forecasts; error budgets | `deep/next-generation-siren-forecasts.md` |
 | FRB baryon split IGM/haloes; DM–galaxy stacking | `deep/frb-baryon-distribution.md` |

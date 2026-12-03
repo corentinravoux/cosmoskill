@@ -5,8 +5,9 @@
     python3 tools/build_directory.py --check   # exit 1 if directory/ is stale
 
 The directory accepts only Markdown, text, JSON, YAML and images from organisations it has not
-verified, so this copy of `plugin/` has no scripts (`*.py`) and every `.tsv` file is renamed
-`.txt` (still tab-separated), with the references to it in the text rewritten. The skills already
+verified, so this copy is `plugin/` without its scripts (`*.py`); everything else is identical
+apart from a note at the top of the README. Once the organisation is verified, submit `plugin/`
+directly and delete this copy and this script. The skills already
 say what to do when a script cannot run (read the paper with a web tool if there is one), which
 is the case in the Claude app anyway. Claude Code users install `plugin/` from the repository's
 marketplace and keep the scripts. Standard library only.
@@ -14,7 +15,6 @@ marketplace and keep the scripts. Standard library only.
 from __future__ import annotations
 
 import argparse
-import re
 import shutil
 import sys
 from pathlib import Path
@@ -23,10 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "plugin"
 OUT = ROOT / "directory"
 ALLOWED = {".md", ".txt", ".json", ".yaml", ".yml", ".png", ".jpg", ".jpeg", ".gif", ".webp", ".ico", ""}
-TEXT = {".md", ".txt", ".json", ".yaml", ".yml", ""}
-TSV_RE = re.compile(r"\.tsv\b")
-NOTE = ("> This is the copy of cosmoskill for Anthropic's plugin directory: it has no scripts, and its\n"
-        "> tables are `.txt` files. For the scripts (paper fetching, source checks, personal layers),\n"
+NOTE = ("> This is the copy of cosmoskill for Anthropic's plugin directory: it has no scripts. For the\n"
+        "> scripts (paper fetching, source checks, personal layers),\n"
         "> install the plugin from https://github.com/corentinravoux/cosmoskill in Claude Code.\n\n")
 
 
@@ -43,15 +41,11 @@ def build() -> dict[str, bytes]:
         rel = path.relative_to(SRC)
         if path.suffix == ".py" or "__pycache__" in rel.parts:
             continue
-        name = rel.with_suffix(".txt") if path.suffix == ".tsv" else rel
         data = path.read_bytes()
-        if path.suffix in TEXT or path.suffix == ".tsv":
-            text = TSV_RE.sub(".txt", data.decode("utf-8"))
-            if rel.as_posix() == "README.md":
-                lines = text.split("\n", 1)
-                text = lines[0] + "\n\n" + NOTE + (lines[1].lstrip("\n") if len(lines) > 1 else "")
-            data = text.encode("utf-8")
-        files[name.as_posix()] = data
+        if rel.as_posix() == "README.md":
+            title, _, rest = data.decode("utf-8").partition("\n")
+            data = (title + "\n\n" + NOTE + rest.lstrip("\n")).encode("utf-8")
+        files[rel.as_posix()] = data
     return files
 
 
